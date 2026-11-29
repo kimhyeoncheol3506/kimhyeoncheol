@@ -3,6 +3,10 @@ name: "neogul-edit"
 description: "사용자가 \"너굴편집\" 또는 \"너굴경제 스타일로 편집해줘\"라고 하면 실행. 내레이션 음성/대본과 소스(이미지·영상)를 받아 너굴경제 편집 규칙집(인포그래픽 슬라이드, 하단 박스 자막, 빨간 박스 강조, B-roll 줌+분홍 플래시, 마스코트 컷인, 무음 압축, 효과음 자동 배치)대로 Python+ffmpeg로 롱폼 영상을 자동 편집해 mp4로 만든다. \"너굴분석\"이라고 하면 참고 영상의 컷 간격·무음·음량을 같은 방식으로 측정한다."
 ---
 
+<!-- gemini-pro-flow -->
+> **제미나이 프로 우선 (2026-11-29)**: 썸네일·장면 그림은 `gemini-pro-flow` 스킬대로 Pro 계정 Google Flow(Nano Banana Pro, 크레딧 0)로 만든다. AI 영상 컷이 필요하면 Veo 3.1 Lite 8초/Omni 360p→무료 업스케일 순, 크레딧 예산표를 지킨다. 긴 자막·자료 읽기와 리서치는 `agy -p`(Gemini)로 넘겨 클로드 사용량을 아낀다. Claude Code·Orca는 Flow를 직접 못 쓰니 `flow_request.py`로 플로우 큐에 요청한다.
+
+
 # 너굴편집
 
 규칙: `references/규칙집.md` (R-코드). 근거: `references/편집분석집.md`. 수치: `scripts/rules.json`. 편집기: `scripts/neogul_edit.py` (표준 라이브러리만 사용, ffmpeg 필요. PATH에 없으면 WinGet 설치본을 자동으로 찾음).

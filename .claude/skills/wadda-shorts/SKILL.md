@@ -3,6 +3,10 @@ name: "wadda-shorts"
 description: "사용자가 \"와따마 스타일\", \"개그 짤 만들어줘\", \"○○ 짤 만들어줘\"(예: 이수지 짤, 장도연 짤)라고 하면 실행. 유튜브 채널 와따마(@waddama.mp4)처럼 한 연예인의 웃긴 장면을 '주제;' 챕터 4~6개로 짜깁기한 2분 안팎 세로 쇼츠(720x1280, 흰 배경, 가운데 클립 띠, 컬러 자막, 팝 텍스트+펀치 줌, 가짜 댓글 줄)를 Python+ffmpeg로 만든다."
 ---
 
+<!-- gemini-pro-flow -->
+> **제미나이 프로 우선 (2026-11-29)**: 실존 인물 얼굴 썸네일은 지금 방식(본인 프레임)을 유지한다. 대신 배경·소품·타이틀 그래픽, 인물 없는 장면 그림은 `gemini-pro-flow` 스킬대로 Pro 계정 Google Flow(Nano Banana Pro, 크레딧 0)로 만든다. 긴 자막·댓글·기사 읽기와 리서치는 `agy -p`(Gemini)로 넘겨 클로드 사용량을 아낀다.
+
+
 # 와따마 스타일 개그 짤
 
 편집기: `scripts/wadda_edit.py render <project.json>` (표준 라이브러리 + ffmpeg, 폰트 `scripts/fonts`: Black Han Sans, Pretendard).

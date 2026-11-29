@@ -3,6 +3,10 @@ name: "star-compilation-video"
 description: "아이돌/연예인 한 명의 성공 스토리(과거→현재)를 타인 유튜브 영상을 짧게(3~9초) 짜깁기해서 만드는 스토리 영상. 더빙 거의 없이 날짜+한 줄 자막 캡션으로 흐름을 끌고, Statement(NEFFEX) BGM을 3~4배 크게 깐다. '짜깁기 영상', '원이처럼 ○○도 만들어줘', '멤버 짜깁기 스토리' 요청 시 사용. (긴 내레이션 다큐형은 star-story-video)"
 ---
 
+<!-- gemini-pro-flow -->
+> **제미나이 프로 우선 (2026-11-29)**: 실존 인물 얼굴 썸네일은 지금 방식(본인 프레임)을 유지한다. 대신 배경·소품·타이틀 그래픽, 인물 없는 장면 그림은 `gemini-pro-flow` 스킬대로 Pro 계정 Google Flow(Nano Banana Pro, 크레딧 0)로 만든다. 긴 자막·댓글·기사 읽기와 리서치는 `agy -p`(Gemini)로 넘겨 클로드 사용량을 아낀다.
+
+
 # 스타 짜깁기 스토리 영상
 
 첫 완성작: 리센느 원이 「거제소녀원이_짜깁기_Statement.mp4」(4분 31초, 클립 41개) — 사용자 승인 스타일. 예시 EDL: references/woni_edl.json.

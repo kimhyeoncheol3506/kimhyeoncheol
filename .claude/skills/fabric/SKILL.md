@@ -3,6 +3,10 @@ name: "fabric"
 description: "사용자가 \"fabric\", \"패브릭\", \"유튜브 핵심 뽑아줘\", \"영상 요약\"이라고 하거나 유튜브 링크를 주며 핵심/요약/인사이트를 원할 때 실행. danielmiessler/fabric 프롬프트 모음(패턴 265개: extract_wisdom, summarize, extract_insights 등)을 써서 유튜브 영상·글·텍스트에서 핵심만 한국어로 뽑는다."
 ---
 
+<!-- gemini-pro-flow -->
+> **제미나이 프로 우선 (2026-11-29)**: 썸네일·장면 그림은 `gemini-pro-flow` 스킬대로 Pro 계정 Google Flow(Nano Banana Pro, 크레딧 0)로 만든다. AI 영상 컷이 필요하면 Veo 3.1 Lite 8초/Omni 360p→무료 업스케일 순, 크레딧 예산표를 지킨다. 긴 자막·자료 읽기와 리서치는 `agy -p`(Gemini)로 넘겨 클로드 사용량을 아낀다. Claude Code·Orca는 Flow를 직접 못 쓰니 `flow_request.py`로 플로우 큐에 요청한다.
+
+
 # Fabric (프롬프트 모음집)
 
 이 PC에는 Fabric CLI(winget `danielmiessler.Fabric`), yt-dlp, 패턴 265개(`%USERPROFILE%\.config\fabric\patterns`)가 설치돼 있다. 설정 파일 `.config\fabric\.env`의 기본 모델은 로컬 Ollama `qwen3:8b`다(API 키 필요 없음).

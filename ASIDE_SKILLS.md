@@ -95,3 +95,10 @@
 - 목소리 바꾸기: 환경변수 `TTS_VOICE=마포남자` (너굴편집은 `--voice 마포남자`).
 - 모든 목소리는 Voicebox에 보내기 직전에 `ko-tts-pronounce` 발음 사전(`ko_tts.normalize`)을 거친다: 숫자·돈·%·날짜·시각·단위·영어 약어·AI 용어·어려운 한글 발음을 읽는 대로 바꿈. 자막은 원문 그대로.
 - 사전 끄기: `KO_TTS_RAW=1`. 클라우드에서 gTTS 등 다른 TTS를 쓸 때도 `../ko-tts-pronounce/ko_tts.py`의 `normalize()`를 거쳐 읽힌다.
+
+<!-- gemini-pro-flow -->
+## 추가 스킬 (2026-11-29)
+
+| 스킬 | 트리거 | 비고 |
+|---|---|---|
+| gemini-pro-flow | 썸네일, Flow, Veo, Omni, 나노바나나, 제미나이로, 플로우 큐, 크레딧 | 제미나이 프로 요금제 우선. 모든 영상 스킬의 썸네일 단계에 적용 |

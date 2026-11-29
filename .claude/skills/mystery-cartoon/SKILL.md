@@ -3,6 +3,10 @@ name: "mystery-cartoon"
 description: "역사·미스터리 카툰 쇼츠(릭스클립/Ricks Clips 스타일)를 코드로 만든다. 3가지 엔진: A 3D 콩머리 카툰(three.js), B 3D 스틱맨+단어자막(Remotion), C 2D 패럴랙스 카툰(toon2d, 가장 빠름). '미스터리 카툰', '역사 미스터리 영상', '스틱맨 영상', '카툰 쇼츠', '릭스클립 스타일' 요청 시 사용. 한국어 대본+여의도여자 음성+한글 자막 지원."
 ---
 
+<!-- gemini-pro-flow -->
+> **제미나이 프로 우선 (2026-11-29)**: 썸네일·장면 그림은 `gemini-pro-flow` 스킬대로 Pro 계정 Google Flow(Nano Banana Pro, 크레딧 0)로 만든다. AI 영상 컷이 필요하면 Veo 3.1 Lite 8초/Omni 360p→무료 업스케일 순, 크레딧 예산표를 지킨다. 긴 자막·자료 읽기와 리서치는 `agy -p`(Gemini)로 넘겨 클로드 사용량을 아낀다. Claude Code·Orca는 Flow를 직접 못 쓰니 `flow_request.py`로 플로우 큐에 요청한다.
+
+
 # 미스터리 카툰 쇼츠 (A/B/C 3엔진)
 
 출처: ReachMora cartoon-short-kit(A), Jacksons AI 마스터 프롬프트(A의 흰머리 스틱맨 변형), ProvenTube Stick3D-Pack v4(B), mr miro toon2d-shorts 1.1.1(C). 모두 MIT/무료. 키트는 `kits/` 에 한국어 패치된 상태로 있다. 작업은 항상 세션 tmp에 복사해서 한다(스킬 폴더는 읽기 전용 취급).
