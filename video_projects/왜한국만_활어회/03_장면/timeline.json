@@ -1,5 +1,5 @@
 {
- "total": 754.12,
+ "total": 751.2,
  "sections": [
   {
    "id": "sc00",
@@ -11,115 +11,115 @@
    "id": "sc01",
    "name": "자료 설명",
    "kind": "title",
-   "start": 36.24
+   "start": 36.44
   },
   {
    "id": "sc02",
    "name": "활어회·선어회·숙성회·싱싱회",
    "kind": "calc",
-   "start": 79.36
+   "start": 79.09
   },
   {
    "id": "sc03",
    "name": "PART 1 · 광어가 바꾼 횟집",
    "kind": "trick",
-   "start": 123.25
+   "start": 122.48
   },
   {
    "id": "sc04",
    "name": "바다와 어종이 다르다",
    "kind": "calc",
-   "start": 194.05
+   "start": 190.46
   },
   {
    "id": "sc05",
    "name": "PART 2 · 일본은 왜 재워 먹나",
    "kind": "trick",
-   "start": 248.61
+   "start": 244.53
   },
   {
    "id": "sc06",
    "name": "입질의추억: 정답은 없다",
    "kind": "calc",
-   "start": 313.12
+   "start": 309.11
   },
   {
    "id": "sc07",
    "name": "PART 3 · 노량진 데이터",
    "kind": "trick",
-   "start": 338.55
+   "start": 333.83
   },
   {
    "id": "sc08",
    "name": "대표 횟감 6가지: 활어 vs 선어",
    "kind": "table",
-   "start": 377.77
+   "start": 373.55
   },
   {
    "id": "sc09",
    "name": "대체로 3~4배, 광어가 가장 컸다",
    "kind": "calc",
-   "start": 404.93
+   "start": 401.85
   },
   {
    "id": "sc10",
    "name": "반대로, 선어가 주인공인 생선",
    "kind": "calc",
-   "start": 411.94
+   "start": 409.36
   },
   {
    "id": "sc11",
    "name": "광어 4주: 선어만 내렸다",
    "kind": "flow",
-   "start": 450.71
+   "start": 447.62
   },
   {
    "id": "sc12",
    "name": "계산 방법에 따라 4~6배",
    "kind": "calc",
-   "start": 472.76
+   "start": 470.33
   },
   {
    "id": "sc13",
    "name": "살아 있다는 값",
    "kind": "calc",
-   "start": 487.52
+   "start": 485.76
   },
   {
    "id": "sc14",
    "name": "소비자는 활어회를 좋아한다",
    "kind": "calc",
-   "start": 533.76
+   "start": 529.88
   },
   {
    "id": "sc15",
    "name": "PART 4 · 그래서 뭘 고를까",
    "kind": "trick",
-   "start": 567.43
+   "start": 562.23
   },
   {
    "id": "sc16",
    "name": "안전하게 먹는 법",
    "kind": "calc",
-   "start": 608.23
+   "start": 604.14
   },
   {
    "id": "sc17",
    "name": "자주 묻는 질문",
    "kind": "faq",
-   "start": 637.78
+   "start": 631.87
   },
   {
    "id": "sc18",
    "name": "활어회·숙성회·선어 고르는 법",
    "kind": "checklist",
-   "start": 674.82
+   "start": 670.91
   },
   {
    "id": "sc19",
    "name": "마무리",
    "kind": "outro",
-   "start": 701.24
+   "start": 698.37
   }
  ]
 }
