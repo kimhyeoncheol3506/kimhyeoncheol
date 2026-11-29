@@ -1,1 +1,269 @@
 여의도남자: 8문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/8] 00_00 37s  같은 광어인데, 갑씨 여섯 배 넘게 차이 납
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/8] 00_01 35s  이번 주 노량진 새벽 경매에서 살아 있는 광
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/8] 00_02 22s  죽은 광어, 선어는 사천육백 원이었어요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/8] 00_03 23s  차이는 약 육 점 오 배. 살아 있느냐 아니
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/8] 00_04 41s  물차와 수조로 살려서 옮기는 비용, 그리고 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/8] 00_05 42s  반대로 일본은 하루쯤 재운 숙성회를 더 쳐줍
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.36
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 2: 길이 비율 2.34
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/8] 00_06 187s  도매 경락가 기준이에요. 왜 한국만 활어회인
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/8] 00_07 30s  여러분은 활어회파인가요, 숙성회파인가요?
+여의도남자: 108문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/108] 00_00 25s  같은 광어인데, 갑씨 여섯 배 넘게 차이 납
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/108] 00_01 56s  이번 주 노량진 새벽 경매에서 살아 있는 광
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/108] 00_02 31s  차이는 약 육 점 오 배. 같은 생선인데, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/108] 00_03 43s  반면 일본에선 횟감을 구지 살려서 팔지 않아
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/108] 00_04 31s  왜 한국 사람만, 회를 살아 있는 생선으로 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/108] 00_05 47s  오늘은 역사와 유통, 일본과의 차이, 그리고
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/108] 01_00 38s  가격은 노량진수산주식회사의 어종별 경락시세 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/108] 01_01 35s  킬로그램 단위 경매만 모아, 거래량을 반영한
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/108] 01_02 55s  역사와 문화 이야기는 국립수산과학원 논문과 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/108] 01_03 21s  먼저 세 가지를 알아 두세요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/108] 01_04 36s  첫째, 경락가는 도매 낙찰가라서, 가게에서 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/108] 01_05 49s  둘째, 선어는 크기와 상태가 활어와 다를 수
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/108] 01_06 42s  셋째, 어느 쪽이 정답이라는 얘기가 아니에요
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/108] 02_00 33s  먼저 이름부터 정리해 볼게요. 회도 종류가 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/108] 02_01 54s  활어회는 살아 있는 생선을 바로 떠서 먹는 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/108] 02_02 44s  선어회는, 한식진흥원 설명으로 활어로 유통이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/108] 02_03 47s  숙성회는 산 생선을 손질해 살코기만 일정 시
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/108] 02_04 54s  싱싱회라는 말도 있어요. 해양수산부가 이천사
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/108] 02_05 42s  오늘 핵심은, 살아 있는 채로 뜨는 활어회와
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/108] 03_00 30s  첫 번째 이야기, 한국 횟집은 언제부터 수조
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/108] 03_01 44s  회 자체는 오래된 음식이지만, 예전에는 운반
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/108] 03_02 42s  동아대 김승일 교수 글에 따르면, 천구백칠십
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/108] 03_03 22s  흐름을 바꾼 건 양식 광어였어요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/108] 03_04 64s  국립수산과학원 논문을 보면, 넙치 인공 종자
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/108] 03_05 41s  넙치는 지금 우리나라 해면 양식 어류 생산냥
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/108] 03_06 62s  박찬일 셰프는 경향신문 칼럼에서, 산소통을 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/108] 03_07 42s  천구백팔십 년대 들어 광어회를 중심으로, 활
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/108] 03_08 49s  한식진흥원 글을 보면, 천구백팔십에서 구십 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/108] 03_09 34s  수산시장에서 직접 고르고, 위층 식당에서 먹
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/108] 04_00 30s  왜 하필 한국에서, 살려서 파는 방식이 자리
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/108] 04_01 31s  부경대 조영제 명예교수는 바다와 어종의 차이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/108] 04_02 42s  일본은 태평양에 맞닿아, 참치나 방어 같은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/108] 04_03 70s  이런 생선은 움직이는 범위가 넓고 운동량이 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/108] 04_04 53s  반면 한국에서 많이 먹던 넙치와 가자미, 돔
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/108] 04_05 32s  조 교수는 한국을 씹는 맛의 문화, 일본을 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/108] 04_06 45s  한국은 흰살 생선인 광어 양식이 가장 만코,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/108] 04_07 43s  살아 있는 생선의 쫄깃한 식감을 좋아하는 입
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/108] 05_00 25s  두 번째 이야기, 일본은 왜 회를 재워서 먹
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/108] 05_01 53s  민속학자 주강현 씨는 이천오년 서울신문 칼럼
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/108] 05_02 34s  사시미의 나라 일본에도, 살아 있는 물고기만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[41/108] 05_03 31s  열쇠는 이노신산이라는 감칠맛 성분입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[42/108] 05_04 50s  생선은 죽은 뒤 근육 속 에너지 물질이 분해
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[43/108] 05_05 67s  일본 대일본수산회 자료에는, 광어는 죽은 직
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[44/108] 05_06 61s  한국 연구도 있습니다. 천구백구십삼년 한국수
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[45/108] 05_07 43s  다만 쫄깃함은 열 시간쯤까지 활어 수준으로 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[46/108] 05_08 56s  이노신산도 계속 늘지는 안코, 정점을 찍은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[47/108] 06_00 43s  수산 유튜버 입질의추억 김지민 씨는, 활어회
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[48/108] 06_01 42s  숙성회는 즉살 뒤 산소와 온도를 통제해, 일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[49/108] 06_02 28s  결론은, 정답은 없고 일반적인 경향이 있을 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[50/108] 06_03 44s  정리하면, 한국의 활어회는 식감을, 일본의 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[51/108] 07_00 40s  세 번째 이야기, 지금 시장은 어떨까요? 노
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[52/108] 07_01 49s  최근 네 주, 십일월 이일부터 이십팔일까지 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[53/108] 07_02 58s  활어가 육십일만 삼백구십 킬로그램, 선어가 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[54/108] 07_03 60s  선어는 상자 단위로도 많이 거래돼서, 실제 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[55/108] 07_04 49s  같은 기간 활어와 선어로 함께 거래된 품목은
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[56/108] 08_00 41s  활어와 선어가 함께 거래된 대표 횟감 여섯 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[57/108] 08_01 46s  광어는 활어 이만 구천삼백 원, 선어 오천삼
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[58/108] 08_02 29s  참돔은 이만 사백 원과 육천구백 원으로 약 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[59/108] 08_03 27s  농어는 약 삼 점 사 배, 방어는 약 사 점
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[60/108] 08_04 47s  우럭은 약 이 점 이 배, 도다리는 약 삼 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[61/108] 09_00 37s  대체로 활어가 선어의 서너 배였고, 광어는 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[62/108] 10_00 25s  반대로 선어가 주인공인 생선도 있어요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[63/108] 10_01 62s  같은 네 주, 삼치는 킬로그램 단위로 만 칠
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[64/108] 10_02 47s  전어는 선어가 오천칠백육십오 킬로그램, 활어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[65/108] 10_03 40s  민어는 활어와 선어가 비슷하게 거래됐는데, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[66/108] 10_04 60s  살려서 옮기기 어려운 생선일수록 선어로 거래
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[67/108] 11_00 25s  광어만 따로, 네 주 동안 주별로 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[68/108] 11_01 50s  활어 광어는 이만 구천칠백 원, 이만 구천육
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[69/108] 11_02 34s  선어 광어는 칠천삼백 원에서 매주 내려, 이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.54
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[70/108] 11_03 77s  덕분에 차이가 사 점 일 배에서 육 점 오 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[71/108] 12_00 54s  다만 거래량 가중 평균으로 계산하면 이번 주
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[72/108] 12_01 30s  작년 십이월 한 달로 봐도, 광어는 약 사 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[73/108] 13_00 25s  왜 살아 있다는 이유만으로 이렇게 비쌀까요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[74/108] 13_01 56s  조영제 교수는 활어회 문화의 단쩜으로, 유통
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[75/108] 13_02 50s  부경대 연구진의 이천오년 논문에는, 활어차 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[76/108] 13_03 39s  활어도 머리와 내장, 뼈가 절반이라, 실제로
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[77/108] 13_04 45s  물을 싣고 다니는 비용, 산소와 수온 관리,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[78/108] 13_05 48s  반대로 선어는 크기가 작거나 상처가 있는 생
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[79/108] 14_00 66s  소비자는 어떨까요? 한국해양수산개발원 수산업
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[80/108] 14_01 25s  가장 좋아하는 활어회는 넙치, 그러니까 광어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[81/108] 14_02 61s  이천사년에 한 부산 시민 조사에선, 싱싱회가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[82/108] 14_03 35s  조영제 교수는 절믄 층을 중심으로, 숙성회가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[83/108] 15_00 27s  마지막 이야기, 그럼 우리는 뭘 고르면 될까
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[84/108] 15_01 47s  쫄깃한 식감이 좋다면 활어회가 맞아요. 광어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[85/108] 15_02 50s  감칠맛을 원한다면 숙성회도 충분히 좋은 선택
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[86/108] 15_03 40s  식감과 감칠맛 사이를 원하면, 열 시간 안팎
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[87/108] 15_04 52s  선어가 이득인 때도 있습니다. 구이나 조림,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[88/108] 15_05 36s  다만 선어를 회로 먹을 땐, 횟감용으로 손질
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[89/108] 16_00 15s  안전도 짚고 갈게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[90/108] 16_01 54s  식약처와 해양수산부 자료를 인용한 보도에 따
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[91/108] 16_02 49s  고래회충은 섭씨 육십 도에서 일 분 이상 가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[92/108] 16_03 40s  비브리오 예방을 위해선 수돗물로 두세 번 씻
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[93/108] 17_00 20s  자주 받을 만한 질문 세 가지만 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[94/108] 17_01 58s  첫 번째, 숙성회는 오래된 생선 아닌가요? 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[95/108] 17_02 67s  두 번째, 선어가 싼 건 질이 나빠서인가요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[96/108] 17_03 69s  세 번째, 일본엔 활어회가 아예 없나요? 일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[97/108] 18_00 37s  한 장으로 정리합니다. 활어회와 숙성회, 선
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[98/108] 18_01 24s  첫째, 식감이 우선이면 활어회.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[99/108] 18_02 27s  둘째, 감칠맛이 우선이면 숙성회나 싱싱회.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[100/108] 18_03 20s  셋째, 익혀 먹을 거라면 선어.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[101/108] 18_04 33s  넷째, 선어를 회로 먹을 땐 횟감용 손질과 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[102/108] 18_05 35s  다섯째, 갑쓴 토요일 노량진 주간 시세로 그
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[103/108] 19_00 16s  다시 한 번 말씀드립니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[104/108] 19_01 47s  오늘 금액은 모두 노량진 도매 경락가이고, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[105/108] 19_02 46s  역사와 문화 설명은 공개된 논문과 기사, 기
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[106/108] 19_03 76s  제 생각에는, 한국의 활어회는 바다와 어종,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[107/108] 19_04 38s  매주 토요일 노량진 주간 시세도 가치 보시면
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[108/108] 19_05 39s  여러분은 활어회파인가요, 숙성회파인가요? 댓
+VOICE_DONE
