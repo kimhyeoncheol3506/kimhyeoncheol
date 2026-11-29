@@ -6,6 +6,11 @@ import sys, os, json, hashlib, subprocess, glob
 from PIL import Image
 P, mp4, thumb, dst, date = sys.argv[1:6]
 os.makedirs(dst, exist_ok=True)
+# 챕터 검사 (2026-11-30): 번호 중복·시각 순서·같은 이름이면 묶지 않는다. 롱폼은 7~10개·이야기형 이름 경고.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import chapter_lint
+_m0 = json.load(open(os.path.join(P, "upload_meta.json"), encoding="utf-8"))
+chapter_lint.check_or_die("\n".join(f"{int(t)//60:02d}:{int(t)%60:02d} {n}" for t, n in _m0.get("chapters", [])), P, long=True)
 # 트루피크 보정 (2026-11-25, Stickman Video Director b5-sound-qa 참고): -1 dBTP 넘으면 영상은 그대로 두고 소리만 낮춰 다시 묶는다.
 import re as _re
 _e = subprocess.run(["ffmpeg", "-hide_banner", "-i", mp4, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr

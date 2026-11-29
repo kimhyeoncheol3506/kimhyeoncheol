@@ -51,6 +51,9 @@ if "챕터" in desc_md:
     while i < len(desc_md) and re.match(r"\d\d:\d\d ", desc_md[i]):
         chap.append(desc_md[i])
         i += 1
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import chapter_lint  # 2026-11-30: 챕터 번호 중복("5." 두 번) 등 있으면 묶지 않는다
+chapter_lint.check_or_die("\n".join(chap), slug, long=True)
 summary = proj.get("summary", "").strip()
 tags = [t.lstrip("#") for t in proj.get("tags", [])]
 head = [summary, "", "⏱ 챕터"] + chap + [""]
