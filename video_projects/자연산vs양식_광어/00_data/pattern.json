@@ -1,0 +1,12 @@
+{
+ "num": 10,
+ "name": "A vs B 대결",
+ "date": "2026-11-30",
+ "candidates": [
+  10
+ ],
+ "excluded_recent": [
+  7,
+  3
+ ]
+}
