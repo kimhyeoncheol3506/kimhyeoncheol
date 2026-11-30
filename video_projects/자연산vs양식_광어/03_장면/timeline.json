@@ -1,0 +1,107 @@
+{
+ "total": 515.4,
+ "sections": [
+  {
+   "id": "sc00",
+   "name": "반전: 자연산이 더 비싸다?",
+   "kind": "calc",
+   "start": 0.0
+  },
+  {
+   "id": "sc01",
+   "name": "자료 설명",
+   "kind": "title",
+   "start": 39.7
+  },
+  {
+   "id": "sc02",
+   "name": "ROUND 1 · 가격",
+   "kind": "trick",
+   "start": 76.31
+  },
+  {
+   "id": "sc03",
+   "name": "산지별 11월 경락가",
+   "kind": "table",
+   "start": 105.52
+  },
+  {
+   "id": "sc04",
+   "name": "크기별: 작을수록 벌어진다",
+   "kind": "table",
+   "start": 129.57
+  },
+  {
+   "id": "sc05",
+   "name": "계절: 겨울엔 뒤집혔다",
+   "kind": "calc",
+   "start": 158.13
+  },
+  {
+   "id": "sc06",
+   "name": "보도로 본 자연산 값",
+   "kind": "calc",
+   "start": 196.86
+  },
+  {
+   "id": "sc07",
+   "name": "ROUND 1 판정",
+   "kind": "calc",
+   "start": 236.45
+  },
+  {
+   "id": "sc08",
+   "name": "ROUND 2 · 맛 · 식감 · 제철",
+   "kind": "trick",
+   "start": 254.77
+  },
+  {
+   "id": "sc09",
+   "name": "연구로 보면 차이는 작다",
+   "kind": "calc",
+   "start": 297.02
+  },
+  {
+   "id": "sc10",
+   "name": "ROUND 2 판정",
+   "kind": "calc",
+   "start": 322.89
+  },
+  {
+   "id": "sc11",
+   "name": "ROUND 3 · 구별법",
+   "kind": "trick",
+   "start": 336.14
+  },
+  {
+   "id": "sc12",
+   "name": "ROUND 3 판정",
+   "kind": "calc",
+   "start": 387.84
+  },
+  {
+   "id": "sc13",
+   "name": "최종 판정: 같은 돈이면",
+   "kind": "calc",
+   "start": 401.1
+  },
+  {
+   "id": "sc14",
+   "name": "상황별 추천: 회·숙성·매운탕",
+   "kind": "checklist",
+   "start": 417.48
+  },
+  {
+   "id": "sc15",
+   "name": "자주 묻는 질문",
+   "kind": "faq",
+   "start": 442.7
+  },
+  {
+   "id": "sc16",
+   "name": "마무리",
+   "kind": "outro",
+   "start": 474.16
+  }
+ ]
+}

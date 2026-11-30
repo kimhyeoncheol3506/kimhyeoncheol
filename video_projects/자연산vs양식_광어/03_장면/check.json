@@ -1,0 +1,252 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 260 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/자연산vs양식_광어/03_장면/hf/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 19
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 2,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 257.699,
+        "selector": "#sc08-zoomwrap > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 902.75,
+          "top": 36,
+          "right": 1017.25,
+          "bottom": 108,
+          "width": 114.51,
+          "height": 72
+        },
+        "containerSelector": "#sc08-chap > div:nth-of-type(1)",
+        "text": "VS",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc08.html",
+        "bbox": {
+          "x": 902.75,
+          "y": 36,
+          "width": 114.51,
+          "height": 72
+        },
+        "firstSeen": 257.699,
+        "lastSeen": 257.699,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          257.699
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 257.699,
+        "selector": "#sc08-content > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 54,
+          "right": 765.05,
+          "bottom": 88,
+          "width": 695.05,
+          "height": 34
+        },
+        "containerSelector": "#sc08-chap > div:nth-of-type(1)",
+        "text": "자연산 vs 양식 광어 · 노량진 도매 경락가 3라운드",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc08.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 695.05,
+          "height": 34
+        },
+        "firstSeen": 257.699,
+        "lastSeen": 257.699,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          257.699
+        ]
+      }
+    ],
+    "duration": 515.397,
+    "samples": [
+      28.633,
+      85.9,
+      143.166,
+      200.432,
+      257.699,
+      314.965,
+      372.231,
+      429.498,
+      486.764
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      28.633,
+      143.166,
+      257.699,
+      372.231,
+      486.764
+    ],
+    "checked": 52,
+    "passed": 52
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"대표 양식 산지\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "대표 양식 산지",
+        "selector": "#sc03-r0 > td:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc03.html",
+        "bbox": {
+          "x": 160,
+          "y": 300,
+          "width": 120.69,
+          "height": 26
+        },
+        "time": 109.274,
+        "times": [
+          109.274,
+          109.274
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 20.65,
+        "elements": [
+          {
+            "selector": "#sc03-r0 > td:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "대표 양식 산지",
+            "fontPx": 22,
+            "time": 109.274,
+            "seconds": 20.65
+          },
+          {
+            "selector": "#sc03-r2 > td:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "대표 양식 산지",
+            "fontPx": 22,
+            "time": 109.274,
+            "seconds": 20.65
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 9.05 s (503.35–512.40 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 503.351,
+        "seconds": 9.046,
+        "floorSeconds": 3,
+        "until": 512.397
+      }
+    ],
+    "enabled": true,
+    "step": 0.8600000000000136,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "f0e5cd1f-f422-4c66-948f-a3a72023bb78",
+    "revision": null,
+    "report": "/home/user/kimhyeoncheol/video_projects/자연산vs양식_광어/03_장면/hf/.hyperframes/artifacts/checks/f0e5cd1f-f422-4c66-948f-a3a72023bb78.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.8.214",
+    "latestVersion": "0.9.104",
+    "updateAvailable": true
+  }
+}
