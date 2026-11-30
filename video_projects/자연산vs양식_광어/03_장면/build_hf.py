@@ -306,7 +306,7 @@ def hookscale(T):
 
 def trick(T):
     v = V(T); t1 = st(T, v["cards"][0]["sig"][0], v["cards"][0]["sig"][1])
-    kick = f"ALT {v['n']:02d} · 제2의 방어 {v['n']}"
+    kick = v.get("kick") or f"ALT {v['n']:02d} · 제2의 방어 {v['n']}"
     return cards_scene(T, chapter(T, v["n"], v["title"], v["sub"], v["photo"], kick), chap_js(t1))
 
 
