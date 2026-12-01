@@ -1,0 +1,45 @@
+여의도남자: 0문장 생성
+여의도남자: 14문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/14] 14_02 49s  둘째 주엔 대방어와 대게를 피하고, 참돔이나
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/14] 14_03 22s  셋째 주엔 방어 갑씨 다시 내려왔어요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/14] 14_04 45s  크리스마스 주엔 킹크랩, 꽃게, 도다리, 참
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/14] 14_05 28s  연말엔 꽃게 대신, 탕거리는 대구를 추천합니
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/14] 15_00 18s  자주 받을 만한 질문 네 가지입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/14] 15_01 55s  첫째, 경락가가 오르면 가게 값도 그만큼 오
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/14] 15_02 60s  둘째, 그럼 미리 사 두면 되나요? 활어와 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/14] 15_03 52s  셋째, 왜 같은 규격끼리 비교했나요? 작은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/14] 15_04 58s  넷째, 살아 있지 않은 선어 킹크랩은 덜 오
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/14] 16_00 16s  다시 한 번 말씀드려요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/14] 16_01 54s  오늘 금액은 모두 작년 십이월 노량진 도매 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/14] 16_02 37s  제 생각에는 십이월엔 무엇을 사느냐만큼, 언
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/14] 16_03 34s  매주 토요일 노량진 주간 시세에서 올해 값도
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/14] 16_04 38s  여러분은 십이 월에 어떤 해산물을 꼭 사시나
+VOICE_DONE
