@@ -215,6 +215,9 @@ fq = SECS[[x["id"] for x in SECS].index("faq")]
 fq["vis"]["cards"].append(dict(sig=["q", 4], kick="Q4 · 죽은 킹크랩(선어)은 덜 오르나?", lines=[f"선어 킹크랩도 성탄 주 +{FQ['p']}%", f"{C_}12월 첫 주 {FQ['x']:,}원 → {FQ['y']:,}원 · 같은 산지·규격끼리{_C}"], size=48, top=250))
 fq["sentences"].append(S(f"넷째, 살아 있지 않은 선어 킹크랩은 덜 오르나요? 작년엔 선어 킹크랩도 크리스마스 주에 {{pc:{FQ['p']}}} 올라, 피해 가긴 어려웠어요.", q=4))
 fq["sentences"][0] = S("자주 받을 만한 질문 네 가지입니다.", q=1)
+fi = [x["id"] for x in SECS].index("faq")
+SECS.insert(fi + 1, dict(id="faq2", kind="faq", name="자주 묻는 질문 2", vis=dict(cards=fq["vis"]["cards"][2:]), sentences=fq["sentences"][3:]))
+fq["vis"]["cards"] = fq["vis"]["cards"][:2]; fq["sentences"] = fq["sentences"][:3]
 
 NOTE = "\n".join(
   ["- 기준: 2025년 12월 노량진 kg 단위 경매, 같은 (산지, 규격)끼리 주별 수량 가중 평균 → 두 주 모두 있는 규격만 min(물량) 가중, 100원 반올림. 첫 주 12/1~6, 둘째 주 12/8~13, 셋째 주 12/15~20, 성탄 주 12/22~27, 연말 12/29~31"]
