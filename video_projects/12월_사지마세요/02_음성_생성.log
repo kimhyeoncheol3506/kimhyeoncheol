@@ -13,3 +13,197 @@ SoX could not be found!
     If you do (or think that you should) have SoX, double-check your
     path variables.
     
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/8] 00_00 47s  크리스마스 주에 킹크랩 사면, 두 킬로그램 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/8] 00_01 27s  작년 노량진 경락가로, 십이월 첫 주 킹크랩
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/8] 00_02 27s  크리스마스 주엔 팔만 오천이백 원이었어요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/8] 00_03 26s  같은 산지, 같은 규격끼리 비교해서 이십삼 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/8] 00_04 20s  같은 주 대게는 삼 퍼센트 오르는 데 그쳤어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/8] 00_05 26s  크리스마스 킹크랩은 첫 주에 미리, 아니면 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/8] 00_06 39s  도매 경락가, 작년 기준이라 올해는 다를 수
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/8] 00_07 18s  여러분은 크리스마스에 뭐 드시나요?
+여의도남자: 93문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/93] 00_00 22s  십이월에 무심코 샀다가 손해 보기 쉬운 해산
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/93] 00_01 45s  작년 노량진 경락가를 보면, 크리스마스 주 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/93] 00_02 26s  두 킬로그램 한 마리면, 도매가로만 약 삼만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/93] 00_03 39s  오늘은 이렇게 갑씨 뛰었던 다섯 가지와, 같
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/93] 00_04 27s  작년 갑쓸 기준으로 한 이야기라, 올해도 똑
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/93] 01_00 34s  가격은 노량진수산주식회사 어종별 경락시세 일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/93] 01_01 35s  킬로그램 단위로 경매된 물건만 골라, 같은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/93] 01_02 28s  작은 물건이 많이 들어온 주는 평균이 내려가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/93] 01_03 39s  주는 월요일부터 토요일로 나눴고, 크리스마스
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/93] 01_04 32s  경락가는 도매 낙찰가라 가게 값과 다르고, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/93] 02_00 20s  먼저 다섯 가지를 한 장으로 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.54
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/93] 02_01 75s  대방어는 둘째 주에 십오 퍼센트 올랐다가 다
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/93] 02_02 38s  나머지 넷은 크리스마스 주에 몰려서 올랐습니
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/93] 02_03 26s  순위는 킬로그램당 오른 금액이 큰 순서로 매
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/93] 03_00 18s  다섯 번째, 크리스마스 주 참돔입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/93] 03_01 39s  작년 십이월 첫 주 참돔은 킬로그램당 만 구
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/93] 03_02 24s  같은 규격끼리 이천칠백 원, 십사 퍼센트 오
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/93] 03_03 50s  흥미로운 건 경매 물량이에요. 첫 주 만 칠
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/93] 03_04 35s  물량이 늘었는데도 갑씨 올랐다면, 연말 모임
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/93] 03_05 32s  대신 같은 주 광어는 이만 이천삼백 원에서 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/93] 03_06 26s  성탄 주 회는 참돔보다 광어 쪽이 값 부담이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/93] 04_00 24s  네 번째, 십이월 둘째 주 대방어입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/93] 04_01 29s  작년 첫 주 이만 오천사백 원이던 방어가, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/93] 04_02 27s  킬로그램당 삼천팔백 원, 십오 퍼센트 오른 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/93] 04_03 35s  재밌는 건 셋째 주엔 첫 주보다 육 퍼센트 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/93] 04_04 49s  둘째 주엔 경매 물량도 십구 퍼센트 늘었는데
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/93] 04_05 34s  방어를 꼭 먹을 거라면, 작년 흐름으로는 둘
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/93] 04_06 42s  둘째 주에 회가 당긴다면 참돔이 대안입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/93] 04_07 31s  광어도 이만 일천구백 원에서 이만 일천오백 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/93] 05_00 20s  세 번째, 크리스마스 주 도다리입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/93] 05_01 29s  작년 첫 주 육천육백 원이던 도다리가, 크리
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/93] 05_02 39s  금액으로는 사천이백 원이지만, 비율로는 육십
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/93] 05_03 46s  값싼 겨울 횟감으로 보던 참숭어도 같은 주에
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/93] 05_04 33s  대신 같은 주 방어는 이만 오천삼백 원에서 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/93] 05_05 37s  킬로그램당 갑쓴 방어가 비싸지만, 크리스마스
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/93] 06_00 23s  두 번째, 크리스마스 주 암꽃게입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/93] 06_01 33s  작년 첫 주 이만 구백 원이던 암꽃게가, 크
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/93] 06_02 27s  킬로그램당 사천오백 원, 이십이 퍼센트 오른
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/93] 06_03 53s  꽃게는 이유가 좀 달라요. 경매 물량이 첫 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/93] 06_04 37s  들어오는 물건이 줄면서 갑씨 오른 쪽에 가깝
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[41/93] 06_05 47s  탕거리를 찾는다면 대구가 대안이에요. 같은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[42/93] 06_06 25s  다만 대구는 비교한 물량이 적어서, 흐름 정
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[43/93] 07_00 19s  대망의 첫 번째, 크리스마스 주 킹크랩입니다
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[44/93] 07_01 29s  작년 첫 주 육만 구천 원이던 킹크랩이, 크
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[45/93] 07_02 30s  킬로그램당 만 육천이백 원. 다섯 가지 중 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[46/93] 07_03 42s  하루 평균으로 보면 가장 비쌌던 날은 십이월
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[47/93] 07_04 40s  물량도 첫 주보다 육십이 퍼센트 많이 들어왔
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[48/93] 07_05 26s  두 킬로그램 한 마리면 약 삼만 이천 원 차
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[49/93] 07_06 35s  대신 대게가 있어요. 같은 주 대게는 사만 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[50/93] 07_07 29s  단, 대게는 둘째 주에 이십오 퍼센트 뛰었던
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[51/93] 08_00 14s  킹크랩은 하루하루 흐름도 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[52/93] 08_01 23s  십이월 일일 육만 삼천 원에서 출발해, 중순
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[53/93] 08_02 35s  십이월 십팔일엔 구만 사천 원까지 찍었고, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[54/93] 08_03 36s  하루 평균은 그날 들어온 크기에 따라 출렁이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[55/93] 09_00 20s  다섯 가지를 다시 보면, 갑씨 뛴 이유는 크
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[56/93] 09_01 24s  킹크랩, 대방어, 참돔은 경매 물량이 오히려
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[57/93] 09_02 17s  찾는 사람이 더 빨리 늘었다는 뜻일 가능성이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[58/93] 09_03 23s  반대로 암꽃게와 도다리는 들어온 물량이 줄면
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[59/93] 09_04 28s  어느 쪽이든 경매 자료만으로 원인을 단정할 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[60/93] 10_00 15s  대신 살 것도 한 장으로 모았습니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[61/93] 10_01 22s  성탄 주 참돔 대신 광어, 둘째 주 대방어 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[62/93] 10_02 21s  성탄 주 도다리 대신 방어, 꽃게탕 대신 대
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[63/93] 10_03 19s  마지막으로 성탄 주 킹크랩 대신 대게입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[64/93] 10_04 21s  대신 산 쪽은 같은 주에 거의 안 오르거나 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[65/93] 11_00 21s  덤으로, 작년 십이월 내내 갑씨 잠잠했던 두
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[66/93] 11_01 24s  광어는 주마다 첫 주 대비 육 퍼센트 내리거
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[67/93] 11_02 19s  전복도 삼 퍼센트 내림에서 오 퍼센트 오름 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[68/93] 11_03 24s  언제 사도 크게 손해 보지 않았던, 무난한 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[69/93] 12_00 22s  올해도 똑같을까요? 출발점부터 좀 달라요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[70/93] 12_01 28s  십일월 마지막 주 방어는 작년 이만 삼천이백
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[71/93] 12_02 28s  반대로 암꽃게는 작년 만 팔천사백 원, 올해
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[72/93] 12_03 18s  킹크랩은 육만 구천육백 원과 칠만 원으로 거
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[73/93] 12_04 30s  오늘 달력은 언제 오를 수 있는지 방향만 참
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[74/93] 13_00 19s  달력을 보기 전에, 덜 내는 방법을 세 가지
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[75/93] 13_01 38s  첫째, 같은 품목이면 주를 옮기세요. 대방어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[76/93] 13_02 38s  둘째, 같은 주라면 품목을 바꾸세요. 성탄 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[77/93] 13_03 29s  셋째, 올해 갑쓴 매주 확인하세요. 작년과 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[78/93] 14_00 19s  이제 십이월 장보기 달력으로 정리합니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[79/93] 14_01 23s  첫 주엔 킹크랩과 대게가 작년 십이월 중 가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[80/93] 14_02 25s  둘째 주엔 대방어와 대게를 피하고, 참돔이나
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
