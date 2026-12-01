@@ -2178,10 +2178,10 @@
   ]
  },
  "기준": {
-  "count": 32,
+  "count": 33,
   "heard": "각이",
   "say": null,
-  "sentences": 14,
+  "sentences": 15,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [
@@ -4312,10 +4312,10 @@
   ]
  },
  "드림어스컴퍼니": {
-  "count": 21,
+  "count": 29,
   "heard": "머",
   "say": "드리머스컴퍼니",
-  "sentences": 9,
+  "sentences": 10,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -8396,6 +8396,17 @@
   "count": 2,
   "heard": "",
   "say": "삼처노배기시빌",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-01",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "삼천육백구십오": {
+  "count": 3,
+  "heard": "이",
+  "say": "삼처뉵빽꾸시보",
   "sentences": 2,
   "status": "auto",
   "updated": "2026-12-01",
@@ -13607,10 +13618,10 @@
   ]
  },
  "이천이십육": {
-  "count": 24,
-  "heard": "이",
+  "count": 32,
+  "heard": "백",
   "say": "이처니시뷱",
-  "sentences": 10,
+  "sentences": 11,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15114,10 +15125,10 @@
   ]
  },
  "종가": {
-  "count": 127,
+  "count": 130,
   "heard": "과",
   "say": "종까",
-  "sentences": 81,
+  "sentences": 82,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15136,10 +15147,10 @@
   ]
  },
  "주가": {
-  "count": 206,
-  "heard": "과",
+  "count": 214,
+  "heard": "간은",
   "say": "주까",
-  "sentences": 155,
+  "sentences": 156,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15345,10 +15356,10 @@
   ]
  },
  "줄었습니다": {
-  "count": 84,
+  "count": 92,
   "heard": "주랜",
   "say": "주럳씀니다",
-  "sentences": 60,
+  "sentences": 61,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
