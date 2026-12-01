@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CEO 본편 → 약 58초 세로 쇼츠 + 업로드 묶음 (2026-11-25 현철님 지정: 삼성 쇼츠와 같은 형식).
-사용: python3 tools/ceo_short.py <편번호> <본편 유튜브 ID> "<쇼츠 제목(#shorts 포함)>" "<위 큰 글자 1줄>" "<위 큰 글자 2줄>" [시작초] [회사명]
+사용: python3 tools/ceo_short.py <편번호> <본편 유튜브 ID 또는 -(아직 없음)> "<쇼츠 제목(#shorts 포함)>" "<위 큰 글자 1줄>" "<위 큰 글자 2줄>" [시작초] [회사명]
 - 본편: release_upload/ceo/epN 조각을 git 객체에서 이어 붙여 sha256 확인 후 사용(디스크 절약, 끝나면 지움).
 - 길이: 시작초부터 58.5초 안, 48초 이후 마지막 무음(문장 끝)에서 자름.
 - 화면 1080x1920: 흐린 확대 배경 + 가운데 본편(16:9, 자막 포함) + 위 큰 제목 2줄 + 아래 '풀버전은 설명란 링크'.
@@ -87,11 +87,12 @@ run("split", "-b", "90m", "-d", "-a", "3", mp4, os.path.join(dst, "video.mp4.par
 hh = hashlib.sha256(open(mp4, "rb").read()).hexdigest()
 open(os.path.join(dst, "video.mp4.sha256"), "w").write(hh + "\n")
 long_title = json.load(open(os.path.join(REPO, src_dir, "upload.json"), encoding="utf-8"))["long"]["title"]
-desc = (f"풀버전: https://youtu.be/{vid}\n\n{long_title}\n본편에서 CEO 계보와 숫자를 끝까지 정리했습니다.\n\n"
+link = f"풀버전: https://youtu.be/{vid}" if vid != "-" else "풀버전: 채널 영상 목록의 본편(아래 제목)"   # 본편 ID 아직 없으면 "-" (2026-12-02)
+desc = (f"{link}\n\n{long_title}\n본편에서 CEO 계보와 숫자를 끝까지 정리했습니다.\n\n"
         "DART 공시·회사 발표·언론 보도를 바탕으로 한 교양 콘텐츠이며 투자 권유가 아닙니다. 인물은 실제 모습을 그리지 않은 일반 캐릭터입니다.\n\n"
         "#shorts #CEO #기업분석 #주식")
 json.dump({"date": f"ceo-ep{n}-shorts", "long": {"file": "video.mp4", "title": title, "description": desc,
-           "tags": ["shorts", "CEO", "기업분석", "주식"], "thumb": os.path.basename(tp)}},
+           "tags": ["shorts", "CEO", "기업분석", "주식"], "thumb": os.path.basename(tp)}, **({"main_bundle": f"ep{n}", "main_id_pending": True} if vid == "-" else {})},
           open(os.path.join(dst, "upload.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 dd = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4], text=True))
 os.remove(src)
