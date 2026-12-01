@@ -1,0 +1,39 @@
+{
+ "title_top": 185,
+ "title_box": [
+  990,
+  900,
+  "center"
+ ],
+ "size1": 120,
+ "size2": 140,
+ "mascot": null,
+ "type": "A",
+ "brand": "#003876",
+ "bg": "/home/user/kimhyeoncheol/neural-studio/assets/thumb_bg/A_crash.png",
+ "line1": "국민 운동화 회사가",
+ "line2": "{{증권사가 됐다?}}",
+ "stamp": "전말",
+ "big": {
+  "value": "본사 매출 7% 미만",
+  "label": "본사 별도 ÷ 연결 매출 (2025년·DART·계산)",
+  "color": "red",
+  "box": [
+   60,
+   600,
+   1800,
+   230
+  ]
+ },
+ "shade": "linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.15) 40%,rgba(0,0,0,.65) 100%)",
+ "ci": {
+  "png": "/home/user/kimhyeoncheol/neural-studio/assets/ci/lsnetworks_ci.png",
+  "box": [
+   44,
+   52,
+   920,
+   510
+  ],
+  "pad": 0.08
+ }
+}
