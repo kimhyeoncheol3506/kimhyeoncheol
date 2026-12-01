@@ -1,0 +1,39 @@
+{
+ "title_top": 185,
+ "title_box": [
+  990,
+  900,
+  "center"
+ ],
+ "size1": 120,
+ "size2": 140,
+ "mascot": null,
+ "type": "A",
+ "brand": "#272154",
+ "bg": "/home/user/kimhyeoncheol/neural-studio/assets/thumb_bg/A_crash.png",
+ "line1": "교복 주머니 속 그 브랜드",
+ "line2": "{{어디로 갔을까?}}",
+ "stamp": "전말",
+ "big": {
+  "value": "50억 원에 매각",
+  "label": "아이리버 사업부문 양도가 (DART)",
+  "color": "red",
+  "box": [
+   60,
+   600,
+   1800,
+   250
+  ]
+ },
+ "shade": "linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.15) 40%,rgba(0,0,0,.65) 100%)",
+ "ci": {
+  "png": "/home/user/kimhyeoncheol/neural-studio/assets/ci/dreamus_ci.png",
+  "box": [
+   44,
+   52,
+   920,
+   510
+  ],
+  "pad": 0.08
+ }
+}

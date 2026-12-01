@@ -5082,10 +5082,10 @@
   ]
  },
  "매출": {
-  "count": 100,
+  "count": 101,
   "heard": "",
   "say": null,
-  "sentences": 73,
+  "sentences": 74,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [
@@ -13024,10 +13024,10 @@
   ]
  },
  "이천사": {
-  "count": 3,
+  "count": 4,
   "heard": "전",
   "say": null,
-  "sentences": 3,
+  "sentences": 4,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [

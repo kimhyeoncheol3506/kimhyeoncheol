@@ -1,0 +1,3528 @@
+{
+ "title": "아이리버_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "아이리버",
+  "question": "MP3 하면 떠올리던 그 회사는 왜 사라졌고, 지금 어디에?"
+ },
+ "cast": {
+  "ydj": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#33363D",
+   "shirt": "#F2F2F2",
+   "tie": "#7A3FA0",
+   "hair": "short",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "apl": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#2B2B2B",
+   "hair": "short",
+   "hair_col": "#8A8480"
+  },
+  "smg": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#1F3A6B",
+   "shirt": "#F2F2F2",
+   "tie": "#5E8CC8",
+   "hair": "short",
+   "hair_col": "#1E1A18"
+  },
+  "inv": {
+   "skin": "olive",
+   "outfit": "suit",
+   "color": "#5A5A5A",
+   "shirt": "#E8E8E8",
+   "tie": "#E0C020",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "stu": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#2E6FB8",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "bogo": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2A3F5F",
+   "shirt": "#F2F2F2",
+   "tie": "#B61917",
+   "hair": "slick",
+   "hair_col": "#1E1A18"
+  },
+  "skt": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3A3A44",
+   "shirt": "#F2F2F2",
+   "tie": "#E8485A",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "smr": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#6A4C8C",
+   "shirt": "#F2F2F2",
+   "tie": "#F2F2F2",
+   "hair": "bun",
+   "hair_col": "#3A2C22"
+  },
+  "mw": {
+   "skin": "tan",
+   "outfit": "sweater",
+   "color": "#A8743A",
+   "hair": "bald",
+   "glasses": true
+  },
+  "bmf": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E8A030",
+   "hair": "curly",
+   "hair_col": "#1E1A18"
+  },
+  "lee": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#272154",
+   "shirt": "#F2F2F2",
+   "tie": "#F2F2F2",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0,
+    1
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "night",
+   "tag": "2026년 · 서울",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "think",
+     "beats": [
+      {
+       "at": "주식시장",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1450,
+     "y": 760,
+     "s": 0.8,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MP3 1위 그 회사는 어디로?",
+     "at": "+0",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    2
+   ],
+   "count": 22,
+   "emotion": "happy",
+   "set": "street",
+   "tag": "2000년대 초",
+   "labels": [
+    {
+     "text": "교복 주머니 속 음악",
+     "at": "+0.3",
+     "color": "gold",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    3,
+    4
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "label": "그 시절 MP3",
+     "at": "+0.2"
+    },
+    {
+     "name": "trophy",
+     "label": "아이리버",
+     "at": "아이리버입니다"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    5
+   ],
+   "who": "stu",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "celebrate",
+   "bubble": {
+    "who": "stu",
+    "text": "한쪽씩 듣자!",
+    "icon": "heart",
+    "at": "이어폰"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    6
+   ],
+   "value": {
+    "from": 0,
+    "to": 70,
+    "suffix": "%",
+    "at": "+0.3"
+   },
+   "caption": "국내 MP3 시장 점유율, 한때 70%까지 (보도)",
+   "icon": "trophy"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    7
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "inv",
+    "title": "상장 날 줄 선 투자자",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "ydj",
+    "title": "미국에서도 1위 (보도)",
+    "emotion": "confident",
+    "pose": "present",
+    "at": "미국에서도"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    8
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "그 이름은 이제 없다",
+     "at": "남아",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    9,
+    10
+   ],
+   "time": "dusk",
+   "labels": [
+    {
+     "text": "드림어스컴퍼니",
+     "at": "드림어스컴퍼니입니다",
+     "color": "lime",
+     "size": 140
+    },
+    {
+     "text": "음악 앱 '플로' · 코스닥",
+     "at": "플로를",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    11
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "어쩌다?",
+    "at": "어쩌다",
+    "thought": true
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    12
+   ],
+   "number": 4,
+   "text": "전성기 → 실수 → 붕괴 → 지금",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    13
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "target",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "삼성맨 일곱 명의 작은 회사",
+   "sub": "1장",
+   "hold": 1.6
+  },
+  {
+   "kind": "walk",
+   "s": [
+    14,
+    15
+   ],
+   "set": "street",
+   "time": "day",
+   "tag": "1999년",
+   "chars": [
+    {
+     "id": "ydj",
+     "emotion": "confident",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "회사를 세우다",
+     "at": "세웁니다",
+     "color": "gold",
+     "x": 1350,
+     "y": 260
+    }
+   ],
+   "lower_third": {
+    "name": "양덕준",
+    "sub": "창업자 · 삼성전자 20년 (보도)",
+    "at": "양덕준이"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    16
+   ],
+   "hand": "ydj",
+   "items": [
+    {
+     "type": "letter",
+     "title": "1978년 삼성전자 입사 (보도)",
+     "text": "반도체 홍콩지사장 · 수출 담당 이사",
+     "at": "+0.2",
+     "ring_at": "반도체"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    17
+   ],
+   "who": "ydj",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "bubble": {
+    "who": "ydj",
+    "text": "직접 만들자!",
+    "icon": "bulb",
+    "at": "기계를"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    18,
+    19
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "레인콤 (보도)",
+     "rows": [
+      [
+       "자본금",
+       "3억 원"
+      ],
+      [
+       "직원",
+       "7명"
+      ]
+     ],
+     "text": "1999년 출발",
+     "at": "+0.2",
+     "ring_at": "7명이었다고"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    20,
+    21
+   ],
+   "set": "office",
+   "era": "old",
+   "wall": "sand",
+   "time": "day",
+   "tag": "2000년",
+   "chars": [
+    {
+     "id": "ydj",
+     "x": 760,
+     "emotion": "happy",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "세계에서",
+       "pose": "celebrate",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "gift",
+     "x": 1400,
+     "y": 760,
+     "s": 0.8,
+     "at": "세계에서"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MP3 CD 플레이어 세계 첫 출시 (보도)",
+     "at": "세계에서",
+     "color": "gold",
+     "x": 1300,
+     "y": 250,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    22
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "text": "1위",
+     "label": "2001년 MP3 CD 플레이어 세계 점유율 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    23
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "stamp": {
+    "text": "아이리버",
+    "at": "아이리버였습니다",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    24,
+    25
+   ],
+   "places": [
+    {
+     "name": "서울 본사",
+     "x": 1350,
+     "y": 480
+    },
+    {
+     "name": "홍콩 법인 (2002.12)",
+     "x": 760,
+     "y": 760
+    }
+   ],
+   "vehicle": "ship",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "디자인과 기술로 승부",
+     "at": "디자인과",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    26,
+    27
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2002년 9월",
+   "chars": [
+    {
+     "id": "ydj",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "플래시",
+       "pose": "hold",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1400,
+     "y": 760,
+     "s": 0.6,
+     "at": "플래시"
+    }
+   ],
+   "labels": [
+    {
+     "text": "플래시 메모리 MP3",
+     "at": "플래시",
+     "color": "gold",
+     "x": 1300,
+     "y": 250,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    28,
+    29
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "label": "CD도 하드디스크도 없이",
+     "at": "+0.2"
+    },
+    {
+     "name": "gift",
+     "label": "손가락만 한 크기",
+     "at": "흔들려도"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    30
+   ],
+   "count": 24,
+   "emotion": "excited",
+   "set": "street",
+   "labels": [
+    {
+     "text": "갖고 싶은 물건 1순위",
+     "at": "1순위가",
+     "color": "gold",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    31
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "매출 폭발",
+     "at": "폭발합니다",
+     "color": "green",
+     "x": 1350,
+     "y": 860,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    32,
+    33
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     80,
+     534,
+     800,
+     2259
+    ],
+    "labels": [
+     "2000",
+     "2001",
+     "2002",
+     "2003"
+    ],
+    "suffix": "억",
+    "title": "레인콤 매출 (보도)",
+    "show_values": true,
+    "highlight": 3,
+    "trend": "up",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    34
+   ],
+   "value": {
+    "from": 80,
+    "to": 2259,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "매출 2000년 80억 → 2003년 2,259억 원 (보도)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "3년 만에 30배 가까이 (계산)",
+    "icon": "trophy",
+    "at": "30배"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "480대 1의 상장 날",
+   "sub": "2장",
+   "hold": 1.6
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    35
+   ],
+   "time": "day",
+   "tag": "2003년 12월",
+   "labels": [
+    {
+     "text": "코스닥 상장",
+     "at": "코스닥에",
+     "color": "lime",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    36
+   ],
+   "text": "첫 번째 '혹'"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    37
+   ],
+   "value": {
+    "from": 0,
+    "to": 480,
+    "suffix": " 대 1",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "공모 청약 경쟁률 (보도)",
+   "icon": "trophy"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    38
+   ],
+   "count": 30,
+   "emotion": "excited",
+   "set": "street",
+   "labels": [
+    {
+     "text": "청약 자금 3조 원 육박 (보도)",
+     "at": "3조",
+     "color": "gold",
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    39,
+    40
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "상장 첫날 (보도)",
+     "rows": [
+      [
+       "공모가",
+       "4만 7천 원"
+      ],
+      [
+       "시초가",
+       "9만 4천 원"
+      ]
+     ],
+     "text": "공모가의 두 배",
+     "at": "+0.2",
+     "ring_at": "시초가는"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    41,
+    42
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     47000,
+     94000,
+     120000
+    ],
+    "labels": [
+     "공모가",
+     "첫날 시초가",
+     "한 달 뒤 (12만 원대)"
+    ],
+    "suffix": "원",
+    "title": "레인콤 주가 (보도)",
+    "show_values": false,
+    "highlight": 2,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "12만 원대 (보도)",
+     "at": "12만",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    43,
+    44
+   ],
+   "places": [
+    {
+     "name": "한국",
+     "x": 1400,
+     "y": 520
+    },
+    {
+     "name": "미국 시장",
+     "x": 480,
+     "y": 520
+    }
+   ],
+   "vehicle": "ship",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "바다를 건너다",
+     "at": "바다를",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    45
+   ],
+   "text": "두 번째 '혹'"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    46
+   ],
+   "set": "street",
+   "shop": "전자 매장",
+   "time": "day",
+   "tag": "미국",
+   "chars": [
+    {
+     "id": "ydj",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "m1",
+     "x": 1250,
+     "emotion": "shocked",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "진출 6개월 만에 점유율 1위 (보도)",
+     "at": "6개월",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    47
+   ],
+   "value": {
+    "from": 0,
+    "to": 100,
+    "suffix": "만 대+",
+    "at": "+0.3"
+   },
+   "caption": "베스트바이에서 한 제품 판매량 (보도)",
+   "icon": "shopping"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    48,
+    49
+   ],
+   "who": "stu",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "bubble": {
+    "who": "stu",
+    "text": "사 주세요!",
+    "icon": "gift",
+    "at": "조르는"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    50
+   ],
+   "value": {
+    "from": 0,
+    "to": 70,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "국내 시장 점유율, 70%까지 (보도)",
+   "icon": "trophy"
+  },
+  {
+   "kind": "table",
+   "s": [
+    51,
+    52
+   ],
+   "hand": "ydj",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2004년 실적 (보도)",
+     "rows": [
+      [
+       "매출",
+       "4,540억 원"
+      ],
+      [
+       "순이익",
+       "435억 원"
+      ]
+     ],
+     "text": "전성기의 정점",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    53
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "1999년 · 직원 7명",
+    "emotion": "calm",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "ydj",
+    "title": "2004년 · 매출 4,540억",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "4,540억"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    54
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "창업 이후 적자 0번 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    55
+   ],
+   "who": "ydj",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "hips",
+   "stamp": {
+    "text": "한국의 잡스",
+    "at": "스티브",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    56,
+    57
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "진짜 잡스가 같은 시장에",
+     "at": "진짜",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    58,
+    59
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "point",
+   "bubble": {
+    "who": "m1",
+    "text": "1년 만에 적자?",
+    "at": "1년",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "사과 한 알이 떨어진 날",
+   "sub": "3장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    60,
+    61
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "경쟁자 등장",
+   "chars": [
+    {
+     "id": "apl",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    },
+    {
+     "id": "ydj",
+     "x": 1300,
+     "emotion": "nervous",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "애플 아이팟",
+     "at": "아이팟입니다",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    62,
+    63
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "작은 플래시 시장 = 레인콤의 무대",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "애플이 내려온다",
+     "at": "내려옵니다"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    64,
+    65
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "day",
+   "tag": "2005년 9월",
+   "chars": [
+    {
+     "id": "apl",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "쌌습니다",
+       "pose": "point",
+       "emotion": "confident"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1400,
+     "y": 760,
+     "s": 0.5,
+     "at": "나노를"
+    }
+   ],
+   "labels": [
+    {
+     "text": "아이팟 나노 발표",
+     "at": "나노를",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    66,
+    67
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "국내 가격 (보도)",
+     "rows": [
+      [
+       "2기가바이트",
+       "23만 원"
+      ],
+      [
+       "4기가바이트",
+       "29만 원"
+      ]
+     ],
+     "text": "아이팟 나노",
+     "at": "+0.2",
+     "ring_at": "29만"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    68
+   ],
+   "value": {
+    "from": 0,
+    "to": 30,
+    "suffix": "%+",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "기존 제품보다 싸다는 평가 (보도)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    69
+   ],
+   "count": 28,
+   "emotion": "excited",
+   "set": "street",
+   "labels": [
+    {
+     "text": "첫날 예약 250만 대 (보도)",
+     "at": "250만",
+     "color": "gold",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    70
+   ],
+   "text": "세 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    71
+   ],
+   "colors": [
+    "#D8E8F6",
+    "#E6E6E6"
+   ],
+   "left": {
+    "who": "smg",
+    "title": "메모리 대량 공급 (보도)",
+    "emotion": "confident",
+    "pose": "hold",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "apl",
+    "title": "아이팟 나노",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "삼성전자였다고"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    72,
+    73
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2005년 9월 (보도)",
+     "text": "30~40% 싼 값 공급 '의혹'",
+     "at": "+0.2",
+     "stamp": {
+      "text": "확인 안 됨",
+      "at": "확인된"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    74,
+    75
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "핵심 부품 = 메모리",
+     "at": "핵심",
+     "color": "cream",
+     "x": 600,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    76
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "label": "싸게, 많이 사는 쪽이 유리",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    77,
+    79
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "apl",
+     "x": 420,
+     "emotion": "confident",
+     "pose": "point"
+    },
+    {
+     "id": "ydj",
+     "x": 960,
+     "emotion": "nervous",
+     "pose": "stressed",
+     "beats": [
+      {
+       "at": "협공을",
+       "pose": "facepalm",
+       "emotion": "shocked"
+      }
+     ]
+    },
+    {
+     "id": "smg",
+     "x": 1500,
+     "emotion": "confident",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "밖에선 애플, 안에선 삼성",
+     "at": "밖에서는",
+     "color": "red",
+     "x": 960,
+     "y": 230,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    80,
+    81
+   ],
+   "who": "ydj",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "디자인도 가격도 밀린다",
+     "at": "디자인도",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    82,
+    83
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     70,
+     40
+    ],
+    "labels": [
+     "한때",
+     "2005년"
+    ],
+    "suffix": "%대",
+    "title": "레인콤 국내 점유율 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    84
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     3,
+     10
+    ],
+    "labels": [
+     "2005년 1월",
+     "그 뒤"
+    ],
+    "suffix": "%",
+    "title": "애플 국내 점유율 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    85,
+    86
+   ],
+   "hand": "ydj",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2005년 (보도)",
+     "rows": [
+      [
+       "마케팅비",
+       "3배 이상"
+      ],
+      [
+       "제품 가격",
+       "약 20% 하락"
+      ]
+     ],
+     "text": "쓰는 돈은 늘고, 받는 값은 줄고",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    87
+   ],
+   "time": "night",
+   "tag": "2005년",
+   "labels": [
+    {
+     "text": "성적표",
+     "at": "결과가",
+     "color": "red",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    88
+   ],
+   "text": "네 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    89,
+    91
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "2004년 순이익 435억",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "ydj",
+    "title": "2005년 순손실 356억",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "356억"
+   },
+   "stamp": {
+    "text": "영업적자 117억",
+    "at": "117억",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    92,
+    93
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "stamp": {
+    "text": "1년 만에 적자",
+    "at": "1위",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    94,
+    96
+   ],
+   "board": "white",
+   "chart": {
+    "type": "line",
+    "values": [
+     60000,
+     10000
+    ],
+    "labels": [
+     "2004년 (6만 원대)",
+     "2005년 6월 (1만 원대)"
+    ],
+    "title": "레인콤 주가 (무상증자 뒤 · 보도)",
+    "show_values": false,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "무상증자 뒤 기준",
+     "at": "무상증자로",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    97,
+    98
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1424,
+     379
+    ],
+    "labels": [
+     "2004년 3분기",
+     "2006년 1분기"
+    ],
+    "suffix": "억",
+    "title": "분기 매출 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "3분의 1도 안 된다",
+     "at": "3분의",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    99,
+    100
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2006년 1분기 (보도)",
+     "rows": [
+      [
+       "영업손실",
+       "136억 원"
+      ],
+      [
+       "감원",
+       "80여 명"
+      ]
+     ],
+     "text": "구조조정",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    101
+   ],
+   "value": {
+    "from": 0,
+    "to": 6080,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2006년 7월 7일 주가 6,080원 (보도)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "title",
+   "text": "펀드에 넘어간 창업자의 회사",
+   "sub": "4장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    102
+   ],
+   "who": "ydj",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "bubble": {
+    "who": "ydj",
+    "text": "돈이 필요해",
+    "icon": "moneybag",
+    "at": "돈이"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    103
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "tag": "2006년 12월",
+   "chars": [
+    {
+     "id": "bogo",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "보고펀드",
+    "sub": "사모펀드",
+    "at": "보고펀드의"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    104
+   ],
+   "value": {
+    "from": 0,
+    "to": 430,
+    "suffix": "억 원",
+    "at": "+0.3"
+   },
+   "caption": "보고펀드 유상증자 투자 (보도)",
+   "icon": "moneybag"
+  },
+  {
+   "kind": "table",
+   "s": [
+    105,
+    107
+   ],
+   "hand": "bogo",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2007년 2월 최대주주 변경",
+     "text": "양덕준 → 보고펀드 쪽",
+     "at": "+0.2",
+     "stamp": {
+      "text": "주인 교체",
+      "at": "펀드의"
+     }
+    }
+   ],
+   "labels": [
+    {
+     "text": "창업자는 2대 주주로",
+     "at": "2대",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    108,
+    109
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "전자사전",
+     "at": "+0.2"
+    },
+    {
+     "name": "laptop",
+     "label": "멀티미디어 기기",
+     "at": "멀티미디어"
+    },
+    {
+     "name": "phone",
+     "label": "와이브로 단말기",
+     "at": "와이브로"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    110,
+    111
+   ],
+   "time": "dusk",
+   "labels": [
+    {
+     "text": "더 큰 파도",
+     "at": "파도를",
+     "color": "red",
+     "size": 130
+    },
+    {
+     "text": "스마트폰",
+     "at": "스마트폰입니다",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    112,
+    113
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "전화기 하나면 끝",
+     "at": "전화기",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    114,
+    115
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "작은 기계 싸움: 승리",
+    "emotion": "smug",
+    "pose": "hips",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "전화기 안 싸움",
+    "emotion": "confident",
+    "pose": "point",
+    "at": "전화기"
+   }
+  },
+  {
+   "kind": "walk",
+   "s": [
+    116,
+    117
+   ],
+   "set": "street",
+   "time": "dusk",
+   "tag": "2008년",
+   "chars": [
+    {
+     "id": "ydj",
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "창업자, 회사를 떠나다",
+     "at": "떠납니다",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    118,
+    119
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "teal",
+   "time": "day",
+   "tag": "2009년",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "레인콤 → 아이리버",
+     "at": "아이리버로",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    120
+   ],
+   "icons": [
+    {
+     "name": "phone",
+     "label": "2011년 스마트폰 출시",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    121
+   ],
+   "text": "다섯 번째 '혹'"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    122
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     2000,
+     100
+    ],
+    "labels": [
+     "한때 (2,000명+)",
+     "그 뒤 (100명 이하)"
+    ],
+    "suffix": "명",
+    "title": "직원 수 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    123
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "top": "적자",
+     "text": "13",
+     "label": "13분기 연속 적자 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    124,
+    125
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     4540,
+     540
+    ],
+    "labels": [
+     "2004년",
+     "2013년"
+    ],
+    "suffix": "억",
+    "title": "매출 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "8분의 1도 안 된다 (계산)",
+     "at": "8분의",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    126,
+    128
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "마지막 한 수?",
+    "at": "마지막으로",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "70만 원짜리 마지막 승부",
+   "sub": "5장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    129,
+    130
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2012년 10월",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "아스텔앤컨입니다",
+       "pose": "celebrate",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "trophy",
+     "x": 1400,
+     "y": 760,
+     "s": 0.7,
+     "at": "아스텔앤컨입니다"
+    }
+   ],
+   "labels": [
+    {
+     "text": "새 브랜드 '아스텔앤컨'",
+     "at": "아스텔앤컨입니다",
+     "color": "gold",
+     "x": 1300,
+     "y": 250,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    131
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "label": "음악만 듣는 고급 기계",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    132
+   ],
+   "value": {
+    "from": 0,
+    "to": 70,
+    "suffix": "만 원대",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "첫 제품 가격 (2012년 · 보도)",
+   "icon": "moneybag"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    133
+   ],
+   "colors": [
+    "#F6C7B6",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "싸게 많이 → 패배",
+    "emotion": "sad",
+    "pose": "shrug",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "비싸게 조금",
+    "emotion": "confident",
+    "pose": "point",
+    "at": "비싸게"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    134,
+    135
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "아스텔앤컨 (보도)",
+     "rows": [
+      [
+       "연구개발",
+       "1년"
+      ],
+      [
+       "비싼 제품",
+       "300만 원 수준"
+      ]
+     ],
+     "text": "명품 전략",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    136,
+    137
+   ],
+   "count": 16,
+   "emotion": "happy",
+   "set": "street",
+   "labels": [
+    {
+     "text": "의외로 통했다",
+     "at": "통합니다",
+     "color": "green",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    138,
+    139
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "celebrate",
+   "stamp": {
+    "text": "명품",
+    "at": "명품이",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    140
+   ],
+   "value": {
+    "from": 0,
+    "to": 54,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2014년 아스텔앤컨 매출 비중 (보도)",
+   "icon": "chart_up"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    141
+   ],
+   "value": {
+    "from": 0,
+    "to": 15,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2014년 영업이익, 흑자 전환 (보도)",
+   "icon": "trophy"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    142,
+    144
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "tag": "2014년",
+   "chars": [
+    {
+     "id": "skt",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "SK텔레콤",
+    "sub": "새 주인",
+    "at": "SK텔레콤입니다"
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    145
+   ],
+   "text": "여섯 번째 '혹'"
+  },
+  {
+   "kind": "table",
+   "s": [
+    146
+   ],
+   "hand": "skt",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2014년 6월 지분 인수 (보도)",
+     "text": "보고펀드 지분 39.57% → 약 295억 원",
+     "at": "+0.2",
+     "stamp": {
+      "text": "39.57%",
+      "at": "295억"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    147
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "한때 매출 4,540억",
+    "emotion": "happy",
+    "pose": "present",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "skt",
+    "title": "경영권 값 약 295억",
+    "emotion": "calm",
+    "pose": "hold",
+    "at": "300억"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    148,
+    149
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "2014년 12월 (보도)",
+     "text": "SK텔레콤 대상 유상증자 250억 원",
+     "at": "+0.2",
+     "ring_at": "시설과"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    150
+   ],
+   "time": "day",
+   "tag": "2017년",
+   "labels": [
+    {
+     "text": "또 한 번 큰 판",
+     "at": "판이",
+     "color": "gold",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    151,
+    152
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     250,
+     400
+    ],
+    "labels": [
+     "SK텔레콤",
+     "SM엔터테인먼트"
+    ],
+    "suffix": "억",
+    "title": "2017년 유상증자 650억 원 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    153
+   ],
+   "colors": [
+    "#D8E8F6",
+    "#F6E0F0"
+   ],
+   "left": {
+    "who": "skt",
+    "title": "최대주주",
+    "emotion": "confident",
+    "pose": "arms_crossed",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "smr",
+    "title": "2대 주주",
+    "emotion": "happy",
+    "pose": "present",
+    "at": "2대"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    154,
+    155
+   ],
+   "places": [
+    {
+     "name": "아이리버",
+     "x": 1350,
+     "y": 520
+    },
+    {
+     "name": "SM 계열 회사 두 곳",
+     "x": 560,
+     "y": 600
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "기계 → 음악·연예 콘텐츠",
+     "at": "기계",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    156,
+    157
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "그 이름도 오래가지 않는다",
+     "at": "오래가지",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "간판에서 내린 이름",
+   "sub": "6장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    158,
+    159
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2018년 12월",
+   "chars": [
+    {
+     "id": "skt",
+     "x": 760,
+     "emotion": "happy",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "플로입니다",
+       "pose": "celebrate"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1400,
+     "y": 760,
+     "s": 0.7,
+     "at": "플로입니다"
+    }
+   ],
+   "labels": [
+    {
+     "text": "음악 스트리밍 '플로'",
+     "at": "플로입니다",
+     "color": "gold",
+     "x": 1300,
+     "y": 250,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    160,
+    161
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "teal",
+   "time": "day",
+   "tag": "2019년 3월",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "shocked",
+     "pose": "idle",
+     "beats": [
+      {
+       "at": "간판에서",
+       "pose": "facepalm"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "아이리버 → 드림어스컴퍼니",
+     "at": "드림어스컴퍼니로",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 90
+    }
+   ],
+   "stamp": {
+    "text": "간판 교체",
+    "at": "간판에서",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    162
+   ],
+   "places": [
+    {
+     "name": "SK텔레콤",
+     "x": 560,
+     "y": 520
+    },
+    {
+     "name": "드림어스컴퍼니",
+     "x": 1350,
+     "y": 560
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "플로 사업을 붙이다 (보도)",
+     "at": "플로",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    163,
+    164
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "기계 한 번 팔기",
+    "emotion": "calm",
+    "pose": "hold",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "매달 받는 구독",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "매달"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    165
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "bubble": {
+    "who": "m1",
+    "text": "그럴듯한데?",
+    "at": "그럴듯해",
+    "thought": true
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    166,
+    167
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2021년 SK텔레콤 분할",
+     "text": "SK스퀘어의 자회사로 · 2022년 '6년 만에 흑자' (보도)",
+     "at": "+0.2",
+     "ring_at": "6년"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    168,
+    169
+   ],
+   "count": 26,
+   "emotion": "angry",
+   "set": "void",
+   "labels": [
+    {
+     "text": "거대한 경쟁자들",
+     "at": "거대한",
+     "color": "red",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    170,
+    171
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "틀 때마다 나가는 권리료",
+     "at": "권리자에게",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    172,
+    173
+   ],
+   "value": {
+    "from": 0,
+    "to": 2703,
+    "suffix": "억 원",
+    "at": "+0.3"
+   },
+   "caption": "2023년 연결 매출 (DART)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "그런데 영업손실",
+    "icon": "warning",
+    "at": "영업손실이"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    174,
+    175
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2024년 연결 (DART)",
+     "rows": [
+      [
+       "매출 (아이리버 제외)",
+       "2,251억 원"
+      ],
+      [
+       "영업손실",
+       "약 32억 원"
+      ],
+      [
+       "당기순손실",
+       "약 178억 원"
+      ]
+     ],
+     "text": "다시 적자",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    176
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "m1",
+     "emotion": "worried",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "마지막 남은 옛 이름",
+     "at": "옛",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "부동산 회사로 간 국민 브랜드",
+   "sub": "7장",
+   "hold": 1.6
+  },
+  {
+   "kind": "table",
+   "s": [
+    177
+   ],
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "2024.12.30 공시",
+      "영업양도 결정"
+     ],
+     "at": "+0.2"
+    }
+   ],
+   "labels": [
+    {
+     "text": "2024년 12월 30일",
+     "at": "2024년",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    178
+   ],
+   "text": "일곱 번째 '혹'"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    179
+   ],
+   "value": {
+    "from": 0,
+    "to": 50,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "아이리버 사업부문 일체 양도가액 (DART)",
+   "icon": "moneybag"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    180,
+    181
+   ],
+   "set": "street",
+   "shop": "부동산",
+   "time": "day",
+   "chars": [
+    {
+     "id": "mw",
+     "x": 760,
+     "emotion": "calm",
+     "pose": "hold"
+    },
+    {
+     "id": "m1",
+     "x": 1300,
+     "emotion": "shocked",
+     "pose": "facepalm"
+    }
+   ],
+   "labels": [
+    {
+     "text": "사는 곳: 미왕 (부동산 임대업 · DART)",
+     "at": "부동산",
+     "color": "red",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    182,
+    183
+   ],
+   "hand": "mw",
+   "items": [
+    {
+     "type": "contract",
+     "title": "넘어간 것 (보도)",
+     "text": "아이리버 · 아스텔앤컨 · 홍콩 법인 · 중국 법인 2곳",
+     "at": "+0.2",
+     "stamp": {
+      "text": "양도",
+      "at": "넘어갔다고"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    184,
+    185
+   ],
+   "value": {
+    "from": 0,
+    "to": 413,
+    "suffix": "억 원",
+    "at": "+0.3"
+   },
+   "caption": "이 사업부 2023년 매출 · 전체의 15.29% (DART)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    186
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "ydj",
+    "title": "한때 매출 4,540억",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "mw",
+    "title": "양도가 50억",
+    "emotion": "calm",
+    "pose": "hold",
+    "at": "50억"
+   },
+   "stamp": {
+    "text": "국민 브랜드",
+    "at": "국민",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    187
+   ],
+   "who": "lee",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "음악·엔터에 집중 (회사 설명)",
+     "at": "집중하기",
+     "color": "cream",
+     "x": 1350,
+     "y": 860,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    188,
+    189
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "1,699",
+     "label": "반대 주주 매수청구가 1,699원 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "handshake",
+     "label": "2025.2.6 주총 가결 (DART)",
+     "at": "주주총회를"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    190,
+    191
+   ],
+   "value": {
+    "from": -32,
+    "to": 5.9,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2025년 연결 영업이익 약 5억 9천만 원 · 매출 2,250억 (DART)",
+   "icon": "chart_up"
+  },
+  {
+   "kind": "table",
+   "s": [
+    192,
+    193
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "2025년 9월 공시 (DART)",
+     "text": "음악 투자회사 지분 220억 원 처분",
+     "at": "+0.2",
+     "ring_at": "220억"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    194
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "skt",
+     "emotion": "calm",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "이번엔 SK가 떠난다",
+     "at": "떠납니다",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    195
+   ],
+   "text": "여덟 번째 '혹'"
+  },
+  {
+   "kind": "table",
+   "s": [
+    196,
+    197
+   ],
+   "hand": "skt",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2025.10.30 주식양수도 계약 (DART)",
+     "text": "지분 31.3% · 1주 2,368원 · 약 550억 원",
+     "at": "+0.2",
+     "stamp": {
+      "text": "매각",
+      "at": "2,368원"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    198,
+    199
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "bmf",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "비마이프렌즈",
+    "sub": "팬덤 플랫폼 회사",
+    "at": "비마이프렌즈는"
+   },
+   "labels": [
+    {
+     "text": "2024년 매출 133억 · 순손실 120억 (DART)",
+     "at": "133억",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    200,
+    202
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "돈은 어디서?",
+    "at": "마련했느냐입니다",
+    "thought": true
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    203
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     220,
+     330
+    ],
+    "labels": [
+     "자기 돈",
+     "빌린 돈"
+    ],
+    "suffix": "억",
+    "title": "인수 자금 약 550억 원 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    204
+   ],
+   "hand": "bmf",
+   "items": [
+    {
+     "type": "contract",
+     "title": "주식 근질권 (DART)",
+     "text": "산 주식 전부를 빚의 담보로",
+     "at": "+0.2",
+     "stamp": {
+      "text": "담보",
+      "at": "담보로"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    205,
+    207
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2025년 11월 28일",
+   "chars": [
+    {
+     "id": "bmf",
+     "x": 640,
+     "emotion": "happy",
+     "pose": "celebrate"
+    },
+    {
+     "id": "lee",
+     "x": 1300,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "이기영",
+    "sub": "대표이사 (2025.12.15 · DART)",
+    "at": "이기영입니다"
+   },
+   "labels": [
+    {
+     "text": "최대주주 변경",
+     "at": "최대주주가",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    208,
+    209
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 봄 가처분 (DART)",
+     "rows": [
+      [
+       "의결권 행사금지",
+       "취하"
+      ],
+      [
+       "주총 개최금지",
+       "각하"
+      ]
+     ],
+     "text": "회사 공시 기준",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    210
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "5→1",
+     "label": "2026년 8월 주식병합 (DART)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    211,
+    212
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "투자주의 종목 지정 여러 번 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "target",
+     "label": "소수 계좌 거래 집중",
+     "at": "소수"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    213,
+    214
+   ],
+   "value": {
+    "from": 0,
+    "to": 1294,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2026년 1~9월 연결 매출 · 1년 전보다 -21.1% (보도)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "같은 기간 영업이익 11억 원 (보도)",
+    "icon": "coins",
+    "at": "같은"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    215
+   ],
+   "value": {
+    "from": 0,
+    "to": 7680,
+    "suffix": "만 원",
+    "at": "+0.3"
+   },
+   "caption": "2026년 3분기 연결 영업이익 (보도)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "walk",
+   "s": [
+    216,
+    217
+   ],
+   "set": "street",
+   "time": "dusk",
+   "tag": "2020년 6월",
+   "chars": [
+    {
+     "id": "ydj",
+     "emotion": "calm",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "이름은 남았지만",
+     "at": "남았지만",
+     "color": "cream",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "3,695원에 걸린 변수",
+   "sub": "8장",
+   "hold": 1.6
+  },
+  {
+   "kind": "title",
+   "s": [
+    218
+   ],
+   "text": "지금 주가에 걸린 변수"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    219,
+    220
+   ],
+   "value": {
+    "from": 0,
+    "to": 3695,
+    "suffix": "원",
+    "at": "+0.3"
+   },
+   "caption": "2026년 12월 1일 종가 (네이버 증권)",
+   "icon": "calendar",
+   "compare": {
+    "text": "시가총액 약 548억 원 · PBR 0.38배",
+    "icon": "building",
+    "at": "시가총액은"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    221
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "text": "-17",
+     "label": "주당순이익 -17원 (2026.9 · 네이버)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    222,
+    223
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "bmf",
+    "title": "인수가 환산 1만 1,840원 (계산)",
+    "emotion": "calm",
+    "pose": "hold",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "지금 3,695원",
+    "emotion": "worried",
+    "pose": "idle",
+    "at": "지금"
+   },
+   "stamp": {
+    "text": "약 3분의 1",
+    "at": "3분의",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    224
+   ],
+   "number": 1,
+   "text": "다음 실적",
+   "who": "m1",
+   "emotion": "thinking",
+   "badge": "gold"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    225
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "top": "2027",
+     "text": "미정",
+     "label": "2026년 연간 실적 발표일 미공시",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    226
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "지난 2년: 2월 12일 (DART)",
+     "at": "2월",
+     "color": "cream",
+     "x": 600,
+     "y": 860,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    227
+   ],
+   "number": 2,
+   "text": "최대주주의 빚",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "red"
+  },
+  {
+   "kind": "table",
+   "s": [
+    228,
+    229
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "주식 담보 (DART)",
+     "rows": [
+      [
+       "대출",
+       "330억 원"
+      ],
+      [
+       "만기",
+       "2030.11.27"
+      ]
+     ],
+     "text": "주가가 흔들릴 때 주목",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    230
+   ],
+   "number": 3,
+   "text": "줄어드는 매출",
+   "who": "m1",
+   "emotion": "sad",
+   "badge": "sky"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    231,
+    232
+   ],
+   "count": 14,
+   "emotion": "calm",
+   "set": "street",
+   "labels": [
+    {
+     "text": "남은 무기: 음악 서비스 · 음악 사업",
+     "at": "남은",
+     "color": "cream",
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    233
+   ],
+   "text": "체크할 숫자 3"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    234,
+    235
+   ],
+   "value": {
+    "from": 0,
+    "to": 7680,
+    "suffix": "만 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "① 분기 영업이익 · 2026년 3분기 (보도)",
+   "icon": "chart_up"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    236,
+    237
+   ],
+   "value": {
+    "from": 0,
+    "to": -21.1,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "② 누적 매출 증감 · 2026년 1~9월 (보도)",
+   "icon": "target"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    238
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "text": "330억",
+     "label": "③ 최대주주 담보 대출 (DART)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    239
+   ],
+   "places": [
+    {
+     "name": "2004 · MP3 왕국",
+     "x": 520,
+     "y": 600
+    },
+    {
+     "name": "지금 · 음악 앱",
+     "x": 1350,
+     "y": 520
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    240,
+    241
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "calm",
+   "pose": "explain",
+   "stamp": {
+    "text": "메모리 · 스마트폰",
+    "at": "메모리를",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    242,
+    245
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "stu",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "ydj",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "stu",
+    "caption": "주머니 속 MP3의 기억"
+   }
+  }
+ ]
+}
