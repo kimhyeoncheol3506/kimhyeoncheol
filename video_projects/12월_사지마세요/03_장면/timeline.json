@@ -1,5 +1,5 @@
 {
- "total": 553.73,
+ "total": 555.33,
  "sections": [
   {
    "id": "sc00",
@@ -99,9 +99,15 @@
   },
   {
    "id": "sc16",
+   "name": "자주 묻는 질문 2",
+   "kind": "faq",
+   "start": 496.06
+  },
+  {
+   "id": "sc17",
    "name": "마무리",
    "kind": "outro",
-   "start": 514.28
+   "start": 515.88
   }
  ]
 }

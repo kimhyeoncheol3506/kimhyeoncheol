@@ -1,5 +1,5 @@
 {
-  "ok": false,
+  "ok": true,
   "strict": false,
   "browserSkipped": false,
   "lint": {
@@ -25,7 +25,7 @@
         "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
       }
     ],
-    "filesScanned": 19
+    "filesScanned": 20
   },
   "runtime": {
     "ok": true,
@@ -35,49 +35,15 @@
     "findings": []
   },
   "layout": {
-    "ok": false,
-    "errorCount": 1,
+    "ok": true,
+    "errorCount": 0,
     "warningCount": 0,
-    "infoCount": 9,
+    "infoCount": 10,
     "findings": [
-      {
-        "code": "content_overlap",
-        "severity": "error",
-        "time": 466.622,
-        "selector": "#sc14-r4 > div:nth-of-type(2)",
-        "message": "Two text blocks overlap and may render unreadable.",
-        "rect": {
-          "left": 316,
-          "top": 958,
-          "right": 637.89,
-          "bottom": 1080,
-          "width": 321.89,
-          "height": 122
-        },
-        "containerSelector": "#cap253 > span:nth-of-type(1)",
-        "text": "연말 29~31일",
-        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
-        "dataAttributes": {},
-        "sourceFile": "compositions/sc14.html",
-        "bbox": {
-          "x": 316,
-          "y": 958,
-          "width": 321.89,
-          "height": 122
-        },
-        "firstSeen": 466.622,
-        "lastSeen": 467.122,
-        "occurrences": 2,
-        "heldMs": 500,
-        "times": [
-          466.622,
-          467.122
-        ]
-      },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 30.763,
+        "time": 30.851,
         "selector": "#sc01-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -109,18 +75,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 30.763,
-        "lastSeen": 30.763,
+        "firstSeen": 30.851,
+        "lastSeen": 30.851,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          30.763
+          30.851
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 92.288,
+        "time": 92.554,
         "selector": "#sc03-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -152,18 +118,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 92.288,
-        "lastSeen": 92.288,
+        "firstSeen": 92.554,
+        "lastSeen": 92.554,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          92.288
+          92.554
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 153.813,
+        "time": 154.257,
         "selector": "#sc04-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -195,18 +161,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 153.813,
-        "lastSeen": 153.813,
+        "firstSeen": 154.257,
+        "lastSeen": 154.257,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          153.813
+          154.257
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 215.338,
+        "time": 215.96,
         "selector": "#sc06-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -238,18 +204,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 215.338,
-        "lastSeen": 215.338,
+        "firstSeen": 215.96,
+        "lastSeen": 215.96,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          215.338
+          215.96
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 276.863,
+        "time": 277.663,
         "selector": "#sc07-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -281,18 +247,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 276.863,
-        "lastSeen": 276.863,
+        "firstSeen": 277.663,
+        "lastSeen": 277.663,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          276.863
+          277.663
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 338.388,
+        "time": 339.365,
         "selector": "#sc09-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -324,18 +290,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 338.388,
-        "lastSeen": 338.388,
+        "firstSeen": 339.365,
+        "lastSeen": 339.365,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          338.388
+          339.365
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 399.913,
+        "time": 401.068,
         "selector": "#sc12-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -367,18 +333,18 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 399.913,
-        "lastSeen": 399.913,
+        "firstSeen": 401.068,
+        "lastSeen": 401.068,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          399.913
+          401.068
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 461.438,
+        "time": 462.771,
         "selector": "#sc14-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -410,19 +376,52 @@
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 461.438,
-        "lastSeen": 461.438,
+        "firstSeen": 462.771,
+        "lastSeen": 462.771,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          461.438
+          462.771
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 467.971,
+        "selector": "#sc14-r4 > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 316,
+          "top": 958,
+          "right": 637.89,
+          "bottom": 1080,
+          "width": 321.89,
+          "height": 122
+        },
+        "containerSelector": "#cap253 > span:nth-of-type(1)",
+        "text": "연말 29~31일",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc14.html",
+        "bbox": {
+          "x": 316,
+          "y": 958,
+          "width": 321.89,
+          "height": 122
+        },
+        "firstSeen": 467.971,
+        "lastSeen": 467.971,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          467.971
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 522.963,
-        "selector": "#sc16-wipe",
+        "time": 524.474,
+        "selector": "#sc17-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
           "left": 2120,
@@ -432,7 +431,7 @@
           "width": 2320,
           "height": 1080
         },
-        "containerSelector": "#sc16 > div:nth-of-type(1)",
+        "containerSelector": "#sc17 > div:nth-of-type(1)",
         "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
         "containerRect": {
           "left": 0,
@@ -446,33 +445,33 @@
           "right": 2520
         },
         "dataAttributes": {},
-        "sourceFile": "compositions/sc16.html",
+        "sourceFile": "compositions/sc17.html",
         "bbox": {
           "x": 2120,
           "y": 0,
           "width": 2320,
           "height": 1080
         },
-        "firstSeen": 522.963,
-        "lastSeen": 522.963,
+        "firstSeen": 524.474,
+        "lastSeen": 524.474,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          522.963
+          524.474
         ]
       }
     ],
-    "duration": 553.725,
+    "duration": 555.325,
     "samples": [
-      30.763,
-      92.288,
-      153.813,
-      215.338,
-      276.863,
-      338.388,
-      399.913,
-      461.438,
-      522.963
+      30.851,
+      92.554,
+      154.257,
+      215.96,
+      277.663,
+      339.365,
+      401.068,
+      462.771,
+      524.474
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -497,14 +496,14 @@
     "findings": [],
     "enabled": true,
     "samples": [
-      30.763,
-      153.813,
-      276.863,
-      399.913,
-      522.963
+      30.851,
+      154.257,
+      277.663,
+      401.068,
+      524.474
     ],
-    "checked": 38,
-    "passed": 38
+    "checked": 40,
+    "passed": 40
   },
   "craft": {
     "ok": true,
@@ -526,52 +525,52 @@
           "width": 60.34,
           "height": 26
         },
-        "time": 330.016,
+        "time": 330.043,
         "times": [
-          330.016,
-          335.563,
-          335.563,
-          335.563,
-          338.336
+          330.043,
+          335.605,
+          335.605,
+          335.605,
+          338.387
         ],
         "fontPx": 22,
         "floorPx": 28,
-        "seconds": 19.413,
+        "seconds": 18.542,
         "elements": [
           {
             "selector": "#sc09-r4 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "성탄 주",
             "fontPx": 22,
-            "time": 330.016,
-            "seconds": 19.413
+            "time": 330.043,
+            "seconds": 18.542
           },
           {
             "selector": "#sc09-r0 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "성탄 주",
             "fontPx": 22,
-            "time": 335.563,
-            "seconds": 13.866
+            "time": 335.605,
+            "seconds": 12.98
           },
           {
             "selector": "#sc09-r1 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "둘째 주",
             "fontPx": 22,
-            "time": 335.563,
-            "seconds": 13.866
+            "time": 335.605,
+            "seconds": 12.98
           },
           {
             "selector": "#sc09-r2 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "성탄 주",
             "fontPx": 22,
-            "time": 335.563,
-            "seconds": 13.866
+            "time": 335.605,
+            "seconds": 12.98
           },
           {
             "selector": "#sc09-r3 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "성탄 주",
             "fontPx": 22,
-            "time": 338.336,
-            "seconds": 11.093
+            "time": 338.387,
+            "seconds": 10.198
           }
         ]
       },
@@ -589,59 +588,59 @@
           "width": 56.97,
           "height": 26
         },
-        "time": 350.354,
+        "time": 350.439,
         "times": [
-          350.354,
-          352.202,
-          353.127,
-          356.824,
-          360.522
+          350.439,
+          352.293,
+          353.22,
+          356.928,
+          360.637
         ],
         "fontPx": 22,
         "floorPx": 28,
-        "seconds": 17.563,
+        "seconds": 17.614,
         "elements": [
           {
             "selector": "#sc10-r0 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "+14%",
             "fontPx": 22,
-            "time": 350.354,
-            "seconds": 17.563
+            "time": 350.439,
+            "seconds": 17.614
           },
           {
             "selector": "#sc10-r1 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "+15%",
             "fontPx": 22,
-            "time": 352.202,
-            "seconds": 15.715
+            "time": 352.293,
+            "seconds": 15.76
           },
           {
             "selector": "#sc10-r2 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "+62%",
             "fontPx": 22,
-            "time": 353.127,
-            "seconds": 14.79
+            "time": 353.22,
+            "seconds": 14.833
           },
           {
             "selector": "#sc10-r3 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "+22%",
             "fontPx": 22,
-            "time": 356.824,
-            "seconds": 11.093
+            "time": 356.928,
+            "seconds": 11.125
           },
           {
             "selector": "#sc10-r4 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "+23%",
             "fontPx": 22,
-            "time": 360.522,
-            "seconds": 7.395
+            "time": 360.637,
+            "seconds": 7.416
           }
         ]
       },
       {
         "code": "dead_stretch",
         "severity": "warning",
-        "message": "Nothing on screen changes for 9.02 s (541.71–550.73 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "message": "Nothing on screen changes for 9.05 s (543.27–552.33 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "index.html",
@@ -651,14 +650,14 @@
           "width": 0,
           "height": 0
         },
-        "time": 541.708,
-        "seconds": 9.017,
+        "time": 543.273,
+        "seconds": 9.052,
         "floorSeconds": 3,
-        "until": 550.725
+        "until": 552.325
       }
     ],
     "enabled": true,
-    "step": 0.924000000000035,
+    "step": 0.9270000000000067,
     "samples": 599
   },
   "audio": {
@@ -679,14 +678,14 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "574a749f-f57f-4b1a-a176-cf912e8d6d4b",
+    "id": "dfa77de7-f667-4c7f-8701-8734c79ad95e",
     "revision": null,
-    "report": "/home/user/kimhyeoncheol/video_projects/12월_사지마세요/03_장면/hf/.hyperframes/artifacts/checks/574a749f-f57f-4b1a-a176-cf912e8d6d4b.json",
+    "report": "/home/user/kimhyeoncheol/video_projects/12월_사지마세요/03_장면/hf/.hyperframes/artifacts/checks/dfa77de7-f667-4c7f-8701-8734c79ad95e.json",
     "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
-    "latestVersion": "0.9.107",
+    "latestVersion": "0.10.4",
     "updateAvailable": true
   }
 }

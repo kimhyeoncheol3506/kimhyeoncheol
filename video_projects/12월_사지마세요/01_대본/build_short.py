@@ -13,6 +13,6 @@ add(f"같은 주 대게는 {{pc:{DG['p']}}} 오르는 데 그쳤어요.", "d", d
 add("크리스마스 킹크랩은 첫 주에 미리, 아니면 대게로 바꾸는 게 덜 냈던 셈이죠.", "e", dict(kick="작년 기준", big="첫 주에 미리<br>또는 대게", size=130))
 add("도매 경락가, 작년 기준이라 올해는 다를 수 있어요. 다섯 가지 전체는 관련 영상에서 보세요.", "g", dict(t="warn"))
 add("여러분은 크리스마스에 뭐 드시나요?", "ask", dict(t="ask", q="킹크랩?<br>대게?"))
-json.dump(dict(title="short1", hook="크리스마스 주 킹크랩<br>3만 원 더?", market_label="노량진", cards=C, sections=[dict(id="short1", kind="short", name="short1", sentences=SS)]),
+json.dump(dict(title="short1", hook="성탄 주 킹크랩<br>3만 원 더?", market_label="노량진", cards=C, sections=[dict(id="short1", kind="short", name="short1", sentences=SS)]),
           open(f"{HERE}/short1.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for x in SS: print(x[2])
