@@ -165,10 +165,10 @@
   ]
  },
  "각하됐다고": {
-  "count": 14,
+  "count": 22,
   "heard": "",
   "say": "가카됃따고",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -1232,10 +1232,10 @@
   ]
  },
  "공시": {
-  "count": 22,
-  "heard": "식이",
+  "count": 25,
+  "heard": "식",
   "say": null,
-  "sentences": 11,
+  "sentences": 12,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [
@@ -2178,10 +2178,10 @@
   ]
  },
  "기준": {
-  "count": 31,
+  "count": 32,
   "heard": "각이",
   "say": null,
-  "sentences": 13,
+  "sentences": 14,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [
@@ -2409,10 +2409,10 @@
   ]
  },
  "끝냅니다": {
-  "count": 10,
+  "count": 18,
   "heard": "내",
   "say": "끈냄니다",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -3201,10 +3201,10 @@
   ]
  },
  "다섯": {
-  "count": 6,
+  "count": 7,
   "heard": "어떤",
   "say": "다섣",
-  "sentences": 6,
+  "sentences": 7,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -4312,10 +4312,10 @@
   ]
  },
  "드림어스컴퍼니": {
-  "count": 13,
+  "count": 21,
   "heard": "머",
   "say": "드리머스컴퍼니",
-  "sentences": 8,
+  "sentences": 9,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -7997,7 +7997,7 @@
   ]
  },
  "사천오백사십억": {
-  "count": 8,
+  "count": 15,
   "heard": "십",
   "say": "사처노백싸시벅",
   "sentences": 5,
@@ -11869,10 +11869,10 @@
   ]
  },
  "원은": {
-  "count": 11,
+  "count": 14,
   "heard": "오는",
   "say": "워는",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -11891,7 +11891,7 @@
   ]
  },
  "원의": {
-  "count": 69,
+  "count": 77,
   "heard": "이",
   "say": "워늬",
   "sentences": 41,
@@ -11946,10 +11946,10 @@
   ]
  },
  "원입니다": {
-  "count": 60,
+  "count": 63,
   "heard": "",
   "say": "워님니다",
-  "sentences": 34,
+  "sentences": 35,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -13607,10 +13607,10 @@
   ]
  },
  "이천이십육": {
-  "count": 8,
+  "count": 24,
   "heard": "이",
   "say": "이처니시뷱",
-  "sentences": 8,
+  "sentences": 10,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -13915,8 +13915,8 @@
   ]
  },
  "일에": {
-  "count": 11,
-  "heard": "이래",
+  "count": 16,
+  "heard": "위이래",
   "say": "이레",
   "sentences": 8,
   "status": "auto",
@@ -14618,6 +14618,17 @@
    "여의도여자"
   ]
  },
+ "전으로": {
+  "count": 3,
+  "heard": "천",
+  "say": "저느로",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-01",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "전의": {
   "count": 13,
   "heard": "이",
@@ -15103,10 +15114,10 @@
   ]
  },
  "종가": {
-  "count": 121,
+  "count": 127,
   "heard": "과",
   "say": "종까",
-  "sentences": 80,
+  "sentences": 81,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15125,10 +15136,10 @@
   ]
  },
  "주가": {
-  "count": 198,
-  "heard": "간은",
+  "count": 206,
+  "heard": "과",
   "say": "주까",
-  "sentences": 154,
+  "sentences": 155,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15169,10 +15180,10 @@
   ]
  },
  "주로": {
-  "count": 8,
+  "count": 10,
   "heard": "줄",
   "say": null,
-  "sentences": 5,
+  "sentences": 6,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [
@@ -15180,10 +15191,10 @@
   ]
  },
  "주를": {
-  "count": 11,
+  "count": 16,
   "heard": "줄을",
   "say": null,
-  "sentences": 8,
+  "sentences": 9,
   "status": "manual",
   "updated": "2026-12-01",
   "voices": [
@@ -15224,10 +15235,10 @@
   ]
  },
  "주식병합": {
-  "count": 10,
+  "count": 17,
   "heard": "",
   "say": "주식뼝합",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15334,7 +15345,7 @@
   ]
  },
  "줄었습니다": {
-  "count": 83,
+  "count": 84,
   "heard": "주랜",
   "say": "주럳씀니다",
   "sentences": 60,
@@ -16511,10 +16522,10 @@
   ]
  },
  "천팔백사십": {
-  "count": 7,
+  "count": 10,
   "heard": "",
   "say": "천팔백싸십",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -16802,6 +16813,17 @@
   "say": null,
   "sentences": 4,
   "status": "manual",
+  "updated": "2026-12-01",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "취하됐고": {
+  "count": 6,
+  "heard": "야",
+  "say": "취하됃꼬",
+  "sentences": 2,
+  "status": "auto",
   "updated": "2026-12-01",
   "voices": [
    "여의도여자"
