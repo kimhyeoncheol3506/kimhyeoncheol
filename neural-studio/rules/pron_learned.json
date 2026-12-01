@@ -4312,10 +4312,10 @@
   ]
  },
  "드림어스컴퍼니": {
-  "count": 29,
+  "count": 30,
   "heard": "머",
   "say": "드리머스컴퍼니",
-  "sentences": 10,
+  "sentences": 11,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -13134,10 +13134,10 @@
   ]
  },
  "이십일": {
-  "count": 5,
+  "count": 6,
   "heard": "",
   "say": "이시빌",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
@@ -15147,10 +15147,10 @@
   ]
  },
  "주가": {
-  "count": 214,
+  "count": 215,
   "heard": "간은",
   "say": "주까",
-  "sentences": 156,
+  "sentences": 157,
   "status": "auto",
   "updated": "2026-12-01",
   "voices": [
