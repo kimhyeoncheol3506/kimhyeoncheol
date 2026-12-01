@@ -41,7 +41,7 @@ sh("walk", [14, 15], set="street", time="day", tag="1999년", chars=[ch("ydj", 0
 sh("table", 16, hand="ydj", items=[{"type": "letter", "title": "1978년 삼성전자 입사 (보도)", "text": "반도체 홍콩지사장 · 수출 담당 이사", "at": "+0.2", "ring_at": "반도체"}])
 sh("closeup", 17, who="ydj", side="left", set="office", time="day", emotion="smug", pose="point",
    bubble={"who": "ydj", "text": "직접 만들자!", "icon": "bulb", "at": "기계를"})
-sh("table", [18, 19], items=[{"type": "receipt", "title": "레인콤 (보도)", "rows": [["자본금", "3억 원"], ["직원", "7명"]], "text": "1999년 출발", "at": "+0.2", "ring_at": "7명이었다고"}])
+sh("table", [18, 19], items=[{"type": "receipt", "title": "레인콤 (보도)", "rows": [["자본금", "3억 원"], ["직원", "7명"]], "text": "출발", "at": "+0.2", "ring_at": "7명이었다고"}])
 sh("wide", [20, 21], set="office", era="old", wall="sand", time="day", tag="2000년",
    chars=[ch("ydj", 760, "happy", "present", beats=[{"at": "세계에서", "pose": "celebrate", "emotion": "excited"}])],
    props=[{"icon": "gift", "x": 1400, "y": 760, "s": 0.8, "at": "세계에서"}],
@@ -69,7 +69,7 @@ sh("skyline", 35, time="day", tag="2003년 12월", labels=[lab("코스닥 상장
 sh("title", 36, text="첫 번째 '혹'")
 sh("counter", 37, value={"from": 0, "to": 480, "suffix": " 대 1", "at": "+0.3", "color": "gold"}, caption="공모 청약 경쟁률 (보도)", icon="trophy")
 sh("crowd", 38, count=30, emotion="excited", set="street", labels=[lab("청약 자금 3조 원 육박 (보도)", "3조", "gold", size=95)])
-sh("table", [39, 40], items=[{"type": "receipt", "title": "상장 첫날 (보도)", "rows": [["공모가", "4만 7천 원"], ["시초가", "9만 4천 원"]], "text": "공모가의 두 배", "at": "+0.2", "ring_at": "시초가는"}])
+sh("table", [39, 40], items=[{"type": "receipt", "title": "상장 첫날 (보도)", "rows": [["공모가", "4만 7천 원"], ["시초가", "9만 4천 원"]], "text": "2배", "at": "+0.2", "ring_at": "시초가는"}])
 sh("chart", [41, 42], board="white", chart={"type": "bar", "values": [47000, 94000, 120000], "labels": ["공모가", "첫날 시초가", "한 달 뒤 (12만 원대)"], "suffix": "원", "title": "레인콤 주가 (보도)", "show_values": False, "highlight": 2, "trend": "up", "at": "+0.3"},
    labels=[lab("12만 원대 (보도)", "12만", "green")])
 sh("map", [43, 44], places=[{"name": "한국", "x": 1400, "y": 520}, {"name": "미국 시장", "x": 480, "y": 520}], vehicle="ship", at="+0.3",
@@ -82,7 +82,7 @@ sh("counter", 47, value={"from": 0, "to": 100, "suffix": "만 대+", "at": "+0.3
 sh("closeup", [48, 49], who="stu", side="right", set="home", time="day", emotion="excited", pose="point",
    bubble={"who": "stu", "text": "사 주세요!", "icon": "gift", "at": "조르는"})
 sh("counter", 50, value={"from": 0, "to": 70, "suffix": "%", "at": "+0.3", "color": "gold"}, caption="국내 시장 점유율, 70%까지 (보도)", icon="trophy")
-sh("table", [51, 52], hand="ydj", items=[{"type": "receipt", "title": "2004년 실적 (보도)", "rows": [["매출", "4,540억 원"], ["순이익", "435억 원"]], "text": "전성기의 정점", "at": "+0.2"}])
+sh("table", [51, 52], hand="ydj", items=[{"type": "receipt", "title": "2004년 실적 (보도)", "rows": [["매출", "4,540억 원"], ["순이익", "435억 원"]], "text": "정점", "at": "+0.2"}])
 sh("versus", 53, colors=["#E6E6E6", "#D8F0D8"], left={"who": "ydj", "title": "1999년 · 직원 7명", "emotion": "calm", "pose": "idle", "at": "+0.3"},
    right={"who": "ydj", "title": "2004년 · 매출 4,540억", "emotion": "excited", "pose": "celebrate", "at": "4,540억"})
 sh("icon", 54, icons=[{"name": "lock", "label": "창업 이후 적자 0번 (보도)", "at": "+0.2"}])
@@ -103,12 +103,12 @@ sh("wide", [64, 65], set="office", era="modern", wall="grey", time="day", tag="2
    chars=[ch("apl", 960, "smug", "present", beats=[{"at": "쌌습니다", "pose": "point", "emotion": "confident"}])],
    props=[{"icon": "phone", "x": 1400, "y": 760, "s": 0.5, "at": "나노를"}],
    labels=[lab("아이팟 나노 발표", "나노를", "cream", x=960, y=230, size=100)])
-sh("table", [66, 67], items=[{"type": "receipt", "title": "국내 가격 (보도)", "rows": [["2기가바이트", "23만 원"], ["4기가바이트", "29만 원"]], "text": "아이팟 나노", "at": "+0.2", "ring_at": "29만"}])
+sh("table", [66, 67], items=[{"type": "receipt", "title": "국내 가격 (보도)", "rows": [["2기가바이트", "23만 원"], ["4기가바이트", "29만 원"]], "text": "나노", "at": "+0.2", "ring_at": "29만"}])
 sh("counter", 68, value={"from": 0, "to": 30, "suffix": "%+", "at": "+0.3", "color": "red"}, caption="기존 제품보다 싸다는 평가 (보도)", icon="chart_down")
 sh("crowd", 69, count=28, emotion="excited", set="street", labels=[lab("첫날 예약 250만 대 (보도)", "250만", "gold", size=100)])
 sh("title", 70, text="세 번째 '혹'")
 sh("versus", 71, colors=["#D8E8F6", "#E6E6E6"], left={"who": "smg", "title": "메모리 대량 공급 (보도)", "emotion": "confident", "pose": "hold", "at": "+0.3"},
-   right={"who": "apl", "title": "아이팟 나노", "emotion": "happy", "pose": "celebrate", "at": "삼성전자였다고"})
+   right={"who": "apl", "title": "나노", "emotion": "happy", "pose": "celebrate", "at": "삼성전자였다고"})
 sh("table", [72, 73], items=[{"type": "newspaper", "title": "2005년 9월 (보도)", "text": "30~40% 싼 값 공급 '의혹'", "at": "+0.2", "stamp": {"text": "확인 안 됨", "at": "확인된"}}])
 sh("closeup", [74, 75], who="m1", side="right", set="home", time="day", emotion="calm", pose="explain",
    labels=[lab("핵심 부품 = 메모리", "핵심", "cream", x=600, y=860, size=110)])
@@ -120,7 +120,7 @@ sh("closeup", [80, 81], who="ydj", side="left", set="office", time="night", emot
    labels=[lab("디자인도 가격도 밀린다", "디자인도", "red", x=1350, y=860, size=95)])
 sh("chart", [82, 83], board="chalk", chart={"type": "bar", "values": [70, 40], "labels": ["한때", "2005년"], "suffix": "%대", "title": "레인콤 국내 점유율 (보도)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"})
 sh("chart", 84, board="white", chart={"type": "bar", "values": [3, 10], "labels": ["2005년 1월", "그 뒤"], "suffix": "%", "title": "애플 국내 점유율 (보도)", "show_values": True, "highlight": 1, "trend": "up", "at": "+0.3"})
-sh("table", [85, 86], hand="ydj", items=[{"type": "receipt", "title": "2005년 (보도)", "rows": [["마케팅비", "3배 이상"], ["제품 가격", "약 20% 하락"]], "text": "쓰는 돈은 늘고, 받는 값은 줄고", "at": "+0.2"}])
+sh("table", [85, 86], hand="ydj", items=[{"type": "receipt", "title": "2005년 (보도)", "rows": [["마케팅비", "3배 이상"], ["가격 하락", "약 20%"]], "text": "수익 악화", "at": "+0.2"}])
 sh("skyline", 87, time="night", tag="2005년", labels=[lab("성적표", "결과가", "red", size=140)])
 sh("title", 88, text="네 번째 '혹'")
 sh("versus", [89, 91], colors=["#D8F0D8", "#F6C7B6"], left={"who": "ydj", "title": "2004년 순이익 435억", "emotion": "happy", "pose": "celebrate", "at": "+0.3"},
@@ -175,7 +175,7 @@ sh("icon", 131, icons=[{"name": "heart", "label": "음악만 듣는 고급 기�
 sh("counter", 132, value={"from": 0, "to": 70, "suffix": "만 원대", "at": "+0.3", "color": "gold"}, caption="첫 제품 가격 (2012년 · 보도)", icon="moneybag")
 sh("versus", 133, colors=["#F6C7B6", "#FFF3D6"], left={"who": "ydj", "title": "싸게 많이 → 패배", "emotion": "sad", "pose": "shrug", "at": "+0.3"},
    right={"who": "m1", "title": "비싸게 조금", "emotion": "confident", "pose": "point", "at": "비싸게"})
-sh("table", [134, 135], items=[{"type": "receipt", "title": "아스텔앤컨 (보도)", "rows": [["연구개발", "1년"], ["비싼 제품", "300만 원 수준"]], "text": "명품 전략", "at": "+0.2"}])
+sh("table", [134, 135], items=[{"type": "receipt", "title": "아스텔앤컨 (보도)", "rows": [["연구개발", "1년"], ["가격", "300만 원 수준"]], "text": "명품 전략", "at": "+0.2"}])
 sh("crowd", [136, 137], count=16, emotion="happy", set="street", labels=[lab("의외로 통했다", "통합니다", "green", size=120)])
 sh("closeup", [138, 139], who="m1", side="left", set="home", time="day", emotion="happy", pose="celebrate",
    stamp={"text": "명품", "at": "명품이", "color": "red"})
@@ -220,7 +220,7 @@ sh("closeup", [170, 171], who="m1", side="right", set="home", time="night", emot
    labels=[lab("틀 때마다 나가는 권리료", "권리자에게", "red", x=600, y=860, size=85)])
 sh("counter", [172, 173], value={"from": 0, "to": 2703, "suffix": "억 원", "at": "+0.3"}, caption="2023년 연결 매출 (DART)", icon="chart_down",
    compare={"text": "그런데 영업손실", "icon": "warning", "at": "영업손실이"})
-sh("table", [174, 175], items=[{"type": "receipt", "title": "2024년 연결 (DART)", "rows": [["매출 (아이리버 제외)", "2,251억 원"], ["영업손실", "약 32억 원"], ["당기순손실", "약 178억 원"]], "text": "다시 적자", "at": "+0.2"}])
+sh("table", [174, 175], items=[{"type": "receipt", "title": "2024년 연결 (DART)", "rows": [["매출", "2,251억 원"], ["영업손실", "약 32억 원"], ["순손실", "약 178억 원"]], "text": "다시 적자", "at": "+0.2"}])
 sh("walk", 176, set="street", time="night", chars=[ch("m1", 0, "worried", "idle")],
    labels=[lab("마지막 남은 옛 이름", "옛", "red", x=1350, y=260, size=100)])
 
@@ -259,7 +259,7 @@ sh("wide", [205, 207], set="board", time="day", tag="2025년 11월 28일",
    chars=[ch("bmf", 640, "happy", "celebrate"), ch("lee", 1300, "confident", "present", enter="right")],
    lower_third={"name": "이기영", "sub": "대표이사 (2025.12.15 · DART)", "at": "이기영입니다"},
    labels=[lab("최대주주 변경", "최대주주가", "gold", x=960, y=230, size=100)])
-sh("table", [208, 209], items=[{"type": "receipt", "title": "2026년 봄 가처분 (DART)", "rows": [["의결권 행사금지", "취하"], ["주총 개최금지", "각하"]], "text": "회사 공시 기준", "at": "+0.2"}])
+sh("table", [208, 209], items=[{"type": "receipt", "title": "2026년 봄 가처분 (DART)", "rows": [["의결권 행사금지", "취하"], ["주총 개최금지", "각하"]], "text": "공시 기준", "at": "+0.2"}])
 sh("icon", 210, icons=[{"name": "coins", "text": "5→1", "label": "2026년 8월 주식병합 (DART)", "at": "+0.2"}])
 sh("icon", [211, 212], icons=[{"name": "warning", "label": "투자주의 종목 지정 여러 번 (DART)", "at": "+0.2"}, {"name": "target", "label": "소수 계좌 거래 집중", "at": "소수"}])
 sh("counter", [213, 214], value={"from": 0, "to": 1294, "suffix": "억 원", "at": "+0.3", "color": "red"}, caption="2026년 1~9월 연결 매출 · 1년 전보다 -21.1% (보도)", icon="chart_down",
@@ -282,7 +282,7 @@ sh("icon", 225, icons=[{"name": "calendar", "top": "2027", "text": "미정", "la
 sh("closeup", 226, who="m1", side="right", set="home", time="day", emotion="calm", pose="explain",
    labels=[lab("지난 2년: 2월 12일 (DART)", "2월", "cream", x=600, y=860, size=90)])
 sh("list", 227, number=2, text="최대주주의 빚", who="m1", emotion="worried", badge="red")
-sh("table", [228, 229], items=[{"type": "receipt", "title": "주식 담보 (DART)", "rows": [["대출", "330억 원"], ["만기", "2030.11.27"]], "text": "주가가 흔들릴 때 주목", "at": "+0.2"}])
+sh("table", [228, 229], items=[{"type": "receipt", "title": "주식 담보 (DART)", "rows": [["대출", "330억 원"], ["만기", "2030.11.27"]], "text": "주목", "at": "+0.2"}])
 sh("list", 230, number=3, text="줄어드는 매출", who="m1", emotion="sad", badge="sky")
 sh("crowd", [231, 232], count=14, emotion="calm", set="street", labels=[lab("남은 무기: 음악 서비스 · 음악 사업", "남은", "cream", size=85)])
 sh("title", 233, text="체크할 숫자 3")
