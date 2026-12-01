@@ -22,15 +22,21 @@ v = os.path.join(P, "work", "video.mp4")
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", v], capture_output=True, text=True).stdout)
 td = tempfile.mkdtemp(dir=os.path.join(P, "work")); fp = os.path.join(td, "frame.png")
 VP.frame_png(pat["frame"], VP.project_info(P, st)).save(fp)
-inputs = ["-i", v, "-loop", "1", "-i", fp]; fc = []; last = "0:v"
+inputs = ["-i", v]; fc = []; last = "0:v"
 for n, i in enumerate(shots):
     s = tl.shots[i]; t0 = s["f0"] / FPS; t1 = s["f1"] / FPS
     if t0 < 4.0: sys.exit(f"장면 {i}는 여는 도장 구간(4초 안)이라 지원하지 않음")
-    seg = os.path.join(P, "work", SEGS, f"{i:04d}.mp4"); inputs += ["-i", seg]; j = n + 2
-    fc.append(f"[{j}:v]setpts=PTS-STARTPTS+{t0:.4f}/TB,{VP._grade(pat['grade'], dur)}[g{n}];[g{n}][1:v]overlay=0:0:shortest=0[s{n}]")
-    fc.append(f"[{last}][s{n}]overlay=0:0:eof_action=pass:enable='between(t,{t0:.4f},{t1 - 0.5 / FPS:.4f})'[v{n}]"); last = f"v{n}"
-    print(f"장면 {i}: {t0:.2f}~{t1:.2f}초")
+    seg = os.path.join(P, "work", SEGS, f"{i:04d}.mp4"); sk = os.path.join(td, f"sk{n}.mp4")
+    # 1) 장면 하나에 껍데기 입히기(영상 전체 시각 기준 등급 + 액자), 작은 파일로
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", seg, "-loop", "1", "-i", fp, "-filter_complex",
+                    f"[0:v]setpts=PTS-STARTPTS+{t0:.4f}/TB,{VP._grade(pat['grade'], dur)},setpts=PTS-STARTPTS[g];[g][1:v]overlay=0:0:shortest=1",
+                    "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", sk], check=True)
+    inputs += ["-i", sk]; j = n + 1
+    fc.append(f"[{j}:v]setpts=PTS-STARTPTS+{t0:.4f}/TB[s{n}];[{last}][s{n}]overlay=0:0:eof_action=pass:enable='between(t,{t0:.4f},{t1 - 0.5 / FPS:.4f})'[v{n}]"); last = f"v{n}"
+    print(f"장면 {i}: {t0:.2f}~{t1:.2f}초", flush=True)
 tmp = v + ".splice.mp4"
 subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", f"[{last}]", "-t", f"{dur:.3f}", "-an",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], check=True)
-os.replace(tmp, v); os.remove(fp); os.rmdir(td); print("끼워 넣기 완료 ->", v)
+os.replace(tmp, v)
+for f_ in os.listdir(td): os.remove(os.path.join(td, f_))
+os.rmdir(td); print("끼워 넣기 완료 ->", v)
