@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ReachMora 편 문장 다시 녹음 2판(영상은 다시 렌더하지 않음).
-  QWEN_TTS_HOME=... python3 tools/rm_retake.py <P> [--takes 4]
+  QWEN_TTS_HOME=... python3 tools/rm_retake.py <P> [--takes 4] [--model medium]  (받아쓰기 모델, 기본 small)
 <P>/rerecord.json {"say_as": {...}, "sentences": [i, ...]} 의 문장마다
   1) 시드를 바꿔 여러 번 녹음하고(속도 1.15),
   2) 받아쓰기(faster-whisper small)가 대본과 가장 가까운 녹음을 고른다(숫자 오독 거르기),
@@ -25,7 +25,7 @@ sa = P / "say_as.json"
 if sa.exists(): textnorm.SAY_AS.update(json.load(open(sa, encoding="utf-8")))
 textnorm.SAY_AS.update(cfg.get("say_as", {}))
 T = json.load(open(P / "timing.json", encoding="utf-8")); S = {s["i"]: s for s in T["sentences"]}
-W = None if "--overlay-only" in sys.argv else WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
+W = None if "--overlay-only" in sys.argv else WhisperModel(sys.argv[sys.argv.index("--model") + 1] if "--model" in sys.argv else "small", device="cpu", compute_type="int8", cpu_threads=2)
 MAXOVER = 0.38
 
 def norm(s): return re.sub(r"[^가-힣0-9a-zA-Z]", "", s)

@@ -9,7 +9,7 @@ export QWEN_TTS_HOME=$HOME/.cache/yeouido-tts
 log(){ echo "$1 $N $(date -u +%H:%M)" >> $L; }
 fail(){ log "$1"; exit 1; }
 if [ "$2" = retake ]; then
-  nice python3 $NS/tools/rm_retake.py $P --takes 6 > $H/rt_$N.log 2>&1 || fail RETAKE_FAIL
+  nice python3 $NS/tools/rm_retake.py $P --takes ${RT_TAKES:-6} --model ${RT_MODEL:-medium} > $H/rt_$N.log 2>&1 || fail RETAKE_FAIL
   cd $S && nice python3 -m engine audio $P > $H/remix_$N.log 2>&1 && nice python3 -m engine final $P --title v2 >> $H/remix_$N.log 2>&1 || fail RETAKE_FAIL
   log RETAKE_DONE; exit 0
 fi
