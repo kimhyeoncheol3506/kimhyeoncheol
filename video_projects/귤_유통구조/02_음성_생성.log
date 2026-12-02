@@ -13,3 +13,131 @@ SoX could not be found!
     If you do (or think that you should) have SoX, double-check your
     path variables.
     
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/7] 00_00 54s  귤 일 킬로그램, 경매장에선 얼마일까요? 약
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/7] 00_01 41s  최근 네 주 가락시장 감귤 오 킬로그램 상자
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/7] 00_02 33s  작년 같은 주보다 십오 퍼센트 낮은 갑씨에요
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/7] 00_03 42s  한편 공식 유통 조사로는, 소비자가 귤값 만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/7] 00_04 44s  나머지는 선별과 포장, 운송, 경매 수수료,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/7] 00_05 41s  도매 경락가와 공개 통계 기준이에요. 산지부
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/7] 00_06 31s  여러분은 귤을 박스로 사시나요, 봉지로 사시
+여의도남자: 99문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/99] 00_00 32s  귤 한 봉지에 만 원을 냈다면, 그중 귤을 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/99] 00_01 42s  공개된 유통실태 조사로는 약 사천백구십 원,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/99] 00_02 33s  소비자가 내는 갑씨 농가가 받는 값의 약 이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/99] 00_03 39s  오늘은 제주 귤밭에서 가락시장 경매장을 거쳐
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/99] 00_04 36s  어디서 얼마가 붙는지 알고 나면, 겨울 귤을
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/99] 01_00 39s  경매 갑쓴 카미스의 가락시장 경락가격에서 감
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/99] 01_01 46s  산지와 소매, 유통비용은 카미스 유통실태 조
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/99] 01_02 44s  하나 주의할 점이 있어요. 경매는 상자 단위
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/99] 01_03 33s  이 때문에 몇 배인지는 같은 귤을 단계별로 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/99] 02_00 20s  먼저 세 단계를 한 번에 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/99] 02_01 45s  첫째, 산지. 공식 조사로는 소비자가 내는 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/99] 02_02 56s  둘째, 경매. 최근 네 주 가락시장에서 감귤
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.79
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/99] 02_03 61s  킬로그램으로 치면 약 이천팔백 원이죠.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/99] 02_04 40s  셋째, 소매. 십일월 십삼일 노지 감귤 열 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/99] 02_05 20s  이제 한 단계씩 들어가 보겠습니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/99] 03_00 16s  첫 번째 단계, 산지입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/99] 03_01 42s  농촌경제연구원은 올해 노지감귤 생산냥을 사십
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/99] 03_02 31s  생리 낙과와 열매 갈라짐이 줄어서, 단위 면
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/99] 03_03 49s  제주농산물수급관리센터 자료로는 시월 이십오일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/99] 03_04 44s  물건이 많이 풀리니, 올해산 누적 평균 도매
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/99] 03_05 24s  풍년이면 농가 손에 쥐는 갑쓴 오히려 줄기 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/99] 03_06 44s  카미스 유통실태 조사에서 감귤 유통비용률은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/99] 03_07 31s  이 수치는 한 해 전엔 오십구 점 팔 퍼센트
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/99] 04_00 20s  귤이 가락시장까지 오는 길도 짚어 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/99] 04_01 29s  수확한 귤은 먼저 크기와 흠을 골라내는 선별
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/99] 04_02 31s  제주 귤은 여기에 바다를 건너는 운송이 더해
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/99] 04_03 27s  이 출하 단계의 유통비용률은 농산물 전체 기
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/99] 04_04 23s  포장재와 운임, 상하차 같은 비용이 여기서 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/99] 05_00 16s  작년과 올해는 왜 이렇게 다를까요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/99] 05_01 38s  작년 시월엔 가락시장 노지감귤 상품 오 킬로
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/99] 05_02 27s  착색이 늦어 출하가 줄었고, 사과갑씨 오르면
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/99] 05_03 33s  올해는 반대예요. 생산이 늘 것으로 전망됐고
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/99] 05_04 35s  출하가 크게 늘면서 도매가가 내려간 겁니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/99] 06_00 18s  두 번째 단계, 가락시장 경매입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/99] 06_01 35s  농가나 농협이 보낸 귤은 도매시장법인이 경매
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/99] 06_02 38s  도매시장법인이 받는 위탁수수료는 법으로 거래
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/99] 06_03 32s  최근 네 주 가락시장 감귤 오 킬로그램 상자
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/99] 06_04 39s  작년 같은 주엔 만 육천오백 원이었으니, 올
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/99] 07_00 14s  주별로 나눠 보면 이렇습니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/99] 07_01 23s  올해는 킬로그램당 이천오백 원에서 이천구백 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[41/99] 07_02 20s  작년 같은 주는 이천구백 원에서 삼천오백 원
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[42/99] 07_03 21s  네 주 내내 올해가 작년보다 낮았습니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[43/99] 07_04 23s  경매장 기준으로는 올겨울 귤이 작년보다 싸게
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[44/99] 08_00 20s  같은 오 킬로그램 상자라도 등급에 따라 갑씨
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[45/99] 08_01 16s  가장 좋은 특 등급은 킬로그램당 오천 원.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[46/99] 08_02 15s  가장 낮은 하 등급은 천백 원이었어요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[47/99] 08_03 33s  특이 하의 약 사 점 오 배입니다. 맛보다는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[48/99] 08_04 20s  이 차이는 뒤에서 싸게 사는 방법으로 다시 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
