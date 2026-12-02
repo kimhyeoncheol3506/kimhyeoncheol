@@ -968,10 +968,10 @@
   ]
  },
  "계산이었습니다": {
-  "count": 3,
+  "count": 4,
   "heard": "왔",
   "say": "계사니얻씀니다",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -7051,10 +7051,10 @@
   ]
  },
  "보도됐습니다": {
-  "count": 48,
+  "count": 49,
   "heard": "드",
   "say": "보도됃씀니다",
-  "sentences": 44,
+  "sentences": 45,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -8283,7 +8283,7 @@
   ]
  },
  "사천육백억": {
-  "count": 5,
+  "count": 6,
   "heard": "이",
   "say": "사처뉵빼걱",
   "sentences": 2,
@@ -9460,10 +9460,10 @@
   ]
  },
  "순이익": {
-  "count": 47,
+  "count": 57,
   "heard": "",
   "say": "순니익",
-  "sentences": 18,
+  "sentences": 19,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -12386,10 +12386,10 @@
   ]
  },
  "원이었다고": {
-  "count": 31,
+  "count": 36,
   "heard": "였",
   "say": "워니얻따고",
-  "sentences": 12,
+  "sentences": 13,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -15719,10 +15719,10 @@
   ]
  },
  "주가": {
-  "count": 222,
+  "count": 223,
   "heard": "간은",
   "say": "주까",
-  "sentences": 161,
+  "sentences": 162,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -19712,10 +19712,10 @@
   ]
  },
  "해체": {
-  "count": 11,
+  "count": 12,
   "heard": "폐차",
   "say": null,
-  "sentences": 3,
+  "sentences": 4,
   "status": "manual",
   "updated": "2026-12-02",
   "voices": [

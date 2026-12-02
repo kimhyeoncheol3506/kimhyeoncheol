@@ -33,14 +33,26 @@ if os.path.getsize(tp) > 2_000_000: os.remove(tp); tp = os.path.join(dst, "thumb
 m = json.load(open(os.path.join(P, "upload_meta.json"), encoding="utf-8"))
 def ts(s): s = int(s); return f"{s // 60:02d}:{s % 60:02d}"
 desc = m["description"].rstrip() + "\n\n⏱ 챕터\n" + "\n".join(f"{ts(t)} {n}" for t, n in m["chapters"])
-desc += "\n\n📚 출처\n" + "\n".join(f"· {a} {b} 「{c}」 {u}" for a, b, c, u in m["sources"])
-desc += ("\n\n이 영상은 DART 공시와 회사 발표, 언론 보도를 바탕으로 한 교양 콘텐츠입니다. " + m.get("asof", "") +
-         " 기준이며 이후 바뀔 수 있습니다. 특정 종목의 매수·매도를 권하지 않으며 투자 권유가 아닙니다. 인물은 실제 모습을 그리지 않은 일반 캐릭터입니다.")
-desc += "\n\n" + " ".join("#" + t for t in m["tags"])
+# 설명란 5,000바이트 안 (2026-12-02 현철님): 넘치면 출처 제목의 괄호 세부를 빼고, 그래도 넘치면 매체별 날짜 묶음으로 줄이고, 해시태그는 8개까지. 그래도 넘치면 본문을 직접 줄이라고 멈춘다.
+TAIL = ("\n\n이 영상은 DART 공시와 회사 발표, 언론 보도를 바탕으로 한 교양 콘텐츠입니다. " + m.get("asof", "") +
+        " 기준이며 이후 바뀔 수 있습니다. 특정 종목의 매수·매도를 권하지 않으며 투자 권유가 아닙니다. 인물은 실제 모습을 그리지 않은 일반 캐릭터입니다.")
+def _src_full(): return "\n\n📚 출처\n" + "\n".join(f"· {a} {b} 「{c}」 {u}" for a, b, c, u in m["sources"])
+def _src_mid(): return "\n\n📚 출처\n" + "\n".join(f"· {a} {b} 「{_re.sub(r'\\s*\\(.*$', '', c).strip()}」 {u}" for a, b, c, u in m["sources"])
+def _src_short():
+    g = {}
+    for a, b, c, u in m["sources"]: g.setdefault(a.split("(")[0].strip(), []).append(b)
+    return "\n\n📚 출처(매체·날짜)\n" + "\n".join(f"· {a} {', '.join(d for d in ds if d and d != '-')}".rstrip() for a, ds in g.items())
+MAXB = 5000
+for src, ntag in ((_src_full, None), (_src_mid, None), (_src_mid, 8), (_src_short, None), (_src_short, 8)):
+    d = desc + src() + TAIL + "\n\n" + " ".join("#" + t for t in m["tags"][:ntag])
+    if len(d.encode()) <= MAXB: break
+else:
+    raise SystemExit(f"설명란 {len(d.encode())}바이트 > {MAXB}: upload_meta.json 본문(description)을 줄일 것")
+desc = d
 long = {"file": "video.mp4", "title": m["title"], "description": desc, "tags": m["tags"], "thumb": os.path.basename(tp)}
 # 고정 댓글 (2026-11-25, Stickman Video Director thumbnail-publishing-kit 4번): 진짜 토론을 여는 질문 1개, 지어낸 논란 금지.
 if m.get("pinned_comment"):
     long["pinned_comment"] = m["pinned_comment"]
     open(os.path.join(dst, "pinned_comment.txt"), "w", encoding="utf-8").write(m["pinned_comment"] + "\n")
 json.dump({"date": date, "long": long}, open(os.path.join(dst, "upload.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(dst, "조각", len(glob.glob(os.path.join(dst, "video.mp4.part*"))), "sha", h.hexdigest()[:12], "설명란", len(desc), "자")
+print(dst, "조각", len(glob.glob(os.path.join(dst, "video.mp4.part*"))), "sha", h.hexdigest()[:12], "설명란", len(desc), "자", len(desc.encode()), "바이트")
