@@ -1,5 +1,5 @@
 {
- "total": 515.4,
+ "total": 506.02,
  "sections": [
   {
    "id": "sc00",
@@ -77,31 +77,31 @@
    "id": "sc12",
    "name": "ROUND 3 판정",
    "kind": "calc",
-   "start": 387.84
+   "start": 378.47
   },
   {
    "id": "sc13",
    "name": "최종 판정: 같은 돈이면",
    "kind": "calc",
-   "start": 401.1
+   "start": 391.72
   },
   {
    "id": "sc14",
    "name": "상황별 추천: 회·숙성·매운탕",
    "kind": "checklist",
-   "start": 417.48
+   "start": 408.11
   },
   {
    "id": "sc15",
    "name": "자주 묻는 질문",
    "kind": "faq",
-   "start": 442.7
+   "start": 433.32
   },
   {
    "id": "sc16",
    "name": "마무리",
    "kind": "outro",
-   "start": 474.16
+   "start": 464.78
   }
  ]
 }

@@ -11,7 +11,7 @@
       {
         "code": "timeline_track_too_dense",
         "severity": "warning",
-        "message": "Track 1 has 260 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "message": "Track 1 has 255 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "/home/user/kimhyeoncheol/video_projects/자연산vs양식_광어/03_장면/hf/compositions/captions.html",
@@ -38,93 +38,24 @@
     "ok": true,
     "errorCount": 0,
     "warningCount": 0,
-    "infoCount": 2,
-    "findings": [
-      {
-        "code": "text_occluded",
-        "severity": "info",
-        "time": 257.699,
-        "selector": "#sc08-zoomwrap > div:nth-of-type(1)",
-        "message": "Text is hidden beneath an opaque element.",
-        "rect": {
-          "left": 902.75,
-          "top": 36,
-          "right": 1017.25,
-          "bottom": 108,
-          "width": 114.51,
-          "height": 72
-        },
-        "containerSelector": "#sc08-chap > div:nth-of-type(1)",
-        "text": "VS",
-        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
-        "coveredFraction": 1,
-        "dataAttributes": {},
-        "sourceFile": "compositions/sc08.html",
-        "bbox": {
-          "x": 902.75,
-          "y": 36,
-          "width": 114.51,
-          "height": 72
-        },
-        "firstSeen": 257.699,
-        "lastSeen": 257.699,
-        "occurrences": 1,
-        "heldMs": 0,
-        "times": [
-          257.699
-        ]
-      },
-      {
-        "code": "text_occluded",
-        "severity": "info",
-        "time": 257.699,
-        "selector": "#sc08-content > div:nth-of-type(1)",
-        "message": "Text is hidden beneath an opaque element.",
-        "rect": {
-          "left": 70,
-          "top": 54,
-          "right": 765.05,
-          "bottom": 88,
-          "width": 695.05,
-          "height": 34
-        },
-        "containerSelector": "#sc08-chap > div:nth-of-type(1)",
-        "text": "자연산 vs 양식 광어 · 노량진 도매 경락가 3라운드",
-        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
-        "coveredFraction": 1,
-        "dataAttributes": {},
-        "sourceFile": "compositions/sc08.html",
-        "bbox": {
-          "x": 70,
-          "y": 54,
-          "width": 695.05,
-          "height": 34
-        },
-        "firstSeen": 257.699,
-        "lastSeen": 257.699,
-        "occurrences": 1,
-        "heldMs": 0,
-        "times": [
-          257.699
-        ]
-      }
-    ],
-    "duration": 515.397,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 506.02,
     "samples": [
-      28.633,
-      85.9,
-      143.166,
-      200.432,
-      257.699,
-      314.965,
-      372.231,
-      429.498,
-      486.764
+      28.112,
+      84.337,
+      140.561,
+      196.786,
+      253.01,
+      309.234,
+      365.459,
+      421.683,
+      477.908
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
     "tolerance": 2,
-    "totalIssueCount": 2,
+    "totalIssueCount": 0,
     "truncated": false
   },
   "motion": {
@@ -144,14 +75,14 @@
     "findings": [],
     "enabled": true,
     "samples": [
-      28.633,
-      143.166,
-      257.699,
-      372.231,
-      486.764
+      28.112,
+      140.561,
+      253.01,
+      365.459,
+      477.908
     ],
-    "checked": 52,
-    "passed": 52
+    "checked": 47,
+    "passed": 47
   },
   "craft": {
     "ok": true,
@@ -173,35 +104,35 @@
           "width": 120.69,
           "height": 26
         },
-        "time": 109.274,
+        "time": 108.976,
         "times": [
-          109.274,
-          109.274
+          108.976,
+          109.821
         ],
         "fontPx": 22,
         "floorPx": 28,
-        "seconds": 20.65,
+        "seconds": 21.12,
         "elements": [
           {
             "selector": "#sc03-r0 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "대표 양식 산지",
             "fontPx": 22,
-            "time": 109.274,
-            "seconds": 20.65
+            "time": 108.976,
+            "seconds": 21.12
           },
           {
             "selector": "#sc03-r2 > td:nth-of-type(1) > div:nth-of-type(1)",
             "text": "대표 양식 산지",
             "fontPx": 22,
-            "time": 109.274,
-            "seconds": 20.65
+            "time": 109.821,
+            "seconds": 20.275
           }
         ]
       },
       {
         "code": "dead_stretch",
         "severity": "warning",
-        "message": "Nothing on screen changes for 9.05 s (503.35–512.40 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "message": "Nothing on screen changes for 8.83 s (494.19–503.02 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "index.html",
@@ -211,14 +142,14 @@
           "width": 0,
           "height": 0
         },
-        "time": 503.351,
-        "seconds": 9.046,
+        "time": 494.193,
+        "seconds": 8.827,
         "floorSeconds": 3,
-        "until": 512.397
+        "until": 503.02
       }
     ],
     "enabled": true,
-    "step": 0.8600000000000136,
+    "step": 0.8449999999999989,
     "samples": 599
   },
   "audio": {
@@ -239,14 +170,14 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "c8efc9d7-a9e3-4661-b6d7-c4340a94e0b3",
+    "id": "20c4030a-620b-4f7c-933f-18edab8a84a5",
     "revision": null,
-    "report": "/home/user/kimhyeoncheol/video_projects/자연산vs양식_광어/03_장면/hf/.hyperframes/artifacts/checks/c8efc9d7-a9e3-4661-b6d7-c4340a94e0b3.json",
+    "report": "/home/user/kimhyeoncheol/video_projects/자연산vs양식_광어/03_장면/hf/.hyperframes/artifacts/checks/20c4030a-620b-4f7c-933f-18edab8a84a5.json",
     "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
-    "latestVersion": "0.9.107",
+    "latestVersion": "0.10.7",
     "updateAvailable": true
   }
 }
