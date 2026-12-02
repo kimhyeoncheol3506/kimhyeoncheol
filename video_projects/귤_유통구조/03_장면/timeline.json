@@ -1,0 +1,125 @@
+{
+ "total": 627.91,
+ "sections": [
+  {
+   "id": "sc00",
+   "name": "결론: 1만 원 중 농가 몫",
+   "kind": "calc",
+   "start": 0.0
+  },
+  {
+   "id": "sc01",
+   "name": "자료와 읽는 법",
+   "kind": "title",
+   "start": 29.31
+  },
+  {
+   "id": "sc02",
+   "name": "한눈에: 산지 → 경매 → 소매",
+   "kind": "calc",
+   "start": 57.46
+  },
+  {
+   "id": "sc03",
+   "name": "STEP 1 · 산지: 올해는 풍년",
+   "kind": "trick",
+   "start": 91.23
+  },
+  {
+   "id": "sc04",
+   "name": "귤이 경매장까지 오는 길",
+   "kind": "calc",
+   "start": 145.68
+  },
+  {
+   "id": "sc05",
+   "name": "작년과 올해, 왜 이렇게 다를까",
+   "kind": "calc",
+   "start": 170.98
+  },
+  {
+   "id": "sc06",
+   "name": "STEP 2 · 경매: 가락시장",
+   "kind": "trick",
+   "start": 202.58
+  },
+  {
+   "id": "sc07",
+   "name": "주별 경락가: 올해 vs 작년",
+   "kind": "table",
+   "start": 237.08
+  },
+  {
+   "id": "sc08",
+   "name": "같은 상자, 등급별 값",
+   "kind": "table",
+   "start": 256.03
+  },
+  {
+   "id": "sc09",
+   "name": "STEP 3 · 소매: 늦게 따라온다",
+   "kind": "trick",
+   "start": 277.67
+  },
+  {
+   "id": "sc10",
+   "name": "사과는 30% 내렸는데 귤은?",
+   "kind": "calc",
+   "start": 325.59
+  },
+  {
+   "id": "sc11",
+   "name": "왜 차이가 나나: 비용의 정체",
+   "kind": "calc",
+   "start": 345.95
+  },
+  {
+   "id": "sc12",
+   "name": "감귤은 유통비용이 높은 편",
+   "kind": "table",
+   "start": 395.99
+  },
+  {
+   "id": "sc13",
+   "name": "풍년이면 비용률이 오른다?",
+   "kind": "calc",
+   "start": 421.59
+  },
+  {
+   "id": "sc14",
+   "name": "싸게 사는 법 ①: 등급과 크기",
+   "kind": "calc",
+   "start": 449.55
+  },
+  {
+   "id": "sc15",
+   "name": "싸게 사는 법 ②: 언제",
+   "kind": "calc",
+   "start": 494.27
+  },
+  {
+   "id": "sc16",
+   "name": "귤 장보기 체크리스트",
+   "kind": "checklist",
+   "start": 521.43
+  },
+  {
+   "id": "sc17",
+   "name": "자주 묻는 질문",
+   "kind": "faq",
+   "start": 545.23
+  },
+  {
+   "id": "sc18",
+   "name": "자주 묻는 질문 2",
+   "kind": "faq",
+   "start": 573.25
+  },
+  {
+   "id": "sc19",
+   "name": "마무리",
+   "kind": "outro",
+   "start": 586.09
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+여의도남자: 0문장 생성
+여의도남자: 52문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/52] 08_04 48s  이 차이는 뒤에서 싸게 사는 방법으로 다시 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/52] 09_00 20s  세 번째 단계, 소매입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/52] 09_01 67s  시월 삼십일 노지 감귤 엠과 열 개 소매가격
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/52] 09_02 31s  같은 시기 도매가격은 작년보다 낮았는데, 소
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/52] 09_03 53s  다만 그 뒤로 소매도 내려오고 있어요. 십일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/52] 09_04 48s  에이티 주간 동향에선 열 개 삼천오백육십삼 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/52] 09_05 31s  도매가가 먼저 움직이고, 소매가는 시간을 두
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/52] 09_06 58s  다만 소매가와 도매가는 조사 기간과 규격이 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/52] 10_00 25s  다른 과일과 비교해 보면 더 선명해져요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/52] 10_01 46s  같은 날 사과 열 개 소매가격은 만 팔천이백
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/52] 10_02 28s  귤은 일 점 팔육 퍼센트 내리는 데 그쳤습니
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/52] 10_03 40s  귤 도매가가 크게 내린 것에 비하면, 가게 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/52] 11_00 52s  이 차이는 어디로 갈까요? 귤만 따로 나눈 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/52] 11_01 66s  작년 농산물 전체 유통비용률은 사십구 점 이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/52] 11_02 56s  가장 큰 건 소매 단계예요. 임대료와 인건비
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/52] 11_03 58s  비용 성격으로 나누면 운송비와 포장재, 인건
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/52] 11_04 52s  천 원짜리 농산물이라면 유통 주체가 남기는 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/52] 11_05 32s  유통비용이 곧 폭리라고 단정하긴 어렵다는 얘
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/52] 12_00 23s  감귤의 오십팔 점 일 퍼센트는 높은 편일까요
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/52] 12_01 50s  같은 조사에서 유통비용률이 큰 품목은 겨울무
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/52] 12_02 39s  대파 육십 점 육 퍼센트, 방울토마토 오십구
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/52] 12_03 45s  농산물 전체 평균보다는 높지만, 무나 양파처
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/52] 13_00 44s  여기서 하나 더 알아 둘 게 있어요. 유통비
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/52] 13_01 51s  상자갑씨나 운임, 인건비는 귤갑씨 내려도 그
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/52] 13_02 49s  예를 들어 같은 오천 원의 비용이, 만 원짜
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/52] 13_03 40s  올해처럼 풍년인 해엔 비율 숫자만 보고 유통
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/52] 14_00 28s  이제 소비자 입장에서 쓸 수 있는 방법입니다
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/52] 14_01 53s  첫째, 등급을 한 칸 낮춰 보세요. 가락시장
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/52] 14_02 53s  등급 차이는 맛보다 모양과 색, 크기 같은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/52] 14_03 61s  둘째, 못난이나 소과처럼 흠이나 크기 때문에
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/52] 14_04 48s  셋째, 박스로 샀다면 바로 꺼내서 상한 것부
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/52] 14_05 44s  소매 단계 비용에 손실이 들어 있다는 건, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/52] 15_00 16s  언제 사는 게 좋을까요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/52] 15_01 50s  작년 십이월부터 올해 일월까지 가락시장 상 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/52] 15_02 36s  겨울 내내 오르내림은 있었지만, 크게 싸지는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/52] 15_03 43s  올해는 출하량이 크게 늘고 도매가가 낮은 만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/52] 15_04 38s  다만 가능성일 뿐이라, 장 보기 전에 소매 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/52] 16_00 17s  한 장으로 정리합니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/52] 16_01 25s  등급은 집에서 먹을 귤이라면 한 칸 낮춰도 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/52] 16_02 30s  못난이나 소과는 겉모습 갑씨 빠진 대안이에요
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[41/52] 16_03 21s  박스로 샀다면 바로 꺼내 상한 것부터 골라내
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[42/52] 16_04 28s  도매가가 내린 뒤엔 소매가가 따라오는지 시세
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[43/52] 16_05 33s  가격표는 열 개, 킬로그램, 박스처럼 단위를
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[44/52] 17_00 20s  자주 받을 만한 질문 두 가지입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[45/52] 17_01 85s  첫째, 농가 목이 사십일 점 구 퍼센트면 나
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[46/52] 17_02 64s  둘째, 산지 직거래는 무조껀 싼가요? 단계가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[47/52] 18_00 69s  셋째, 경락가가 내리면 가게 값도 바로 싸지
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[48/52] 19_00 17s  다시 한 번 말씀드려요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[49/52] 19_01 69s  오늘 경매 금액은 가락시장 도매 경락가로 가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[50/52] 19_02 52s  제 생각에는 귤값의 절반 이상이 길 위에서 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[51/52] 19_03 24s  가락시장 과일 시세도 계속 정리해 드릴게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[52/52] 19_04 44s  여러분은 귤을 박스로 사시나요, 봉지로 사시
+VOICE_DONE
