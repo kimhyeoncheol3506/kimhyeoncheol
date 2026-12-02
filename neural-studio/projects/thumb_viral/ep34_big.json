@@ -1,0 +1,39 @@
+{
+ "title_top": 185,
+ "title_box": [
+  990,
+  900,
+  "center"
+ ],
+ "size1": 120,
+ "size2": 140,
+ "mascot": null,
+ "type": "A",
+ "brand": "#DA291C",
+ "bg": "/home/user/kimhyeoncheol/neural-studio/assets/thumb_bg/A_crash.png",
+ "line1": "하이마트로 가요~",
+ "line2": "{{그 주가는 어디로?}}",
+ "stamp": "전말",
+ "big": {
+  "value": "주가 -94%",
+  "label": "최고가 9만 5,000원 → 5,120원 (네이버 증권·계산)",
+  "color": "red",
+  "box": [
+   60,
+   600,
+   1800,
+   230
+  ]
+ },
+ "shade": "linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.15) 40%,rgba(0,0,0,.65) 100%)",
+ "ci": {
+  "png": "/home/user/kimhyeoncheol/neural-studio/assets/ci/lottehimart_ci.png",
+  "box": [
+   44,
+   52,
+   920,
+   510
+  ],
+  "pad": 0.08
+ }
+}

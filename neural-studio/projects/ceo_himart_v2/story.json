@@ -1,0 +1,3385 @@
+{
+ "title": "롯데하이마트_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "롯데하이마트",
+  "question": "'하이마트로 가요' 그 회사 주가는 왜 5,000원대가 됐을까?"
+ },
+ "cast": {
+  "sjg": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2F3540",
+   "shirt": "#F2F2F2",
+   "tie": "#1F4E9C",
+   "hair": "short",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "eugene": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#1F3A6B",
+   "shirt": "#F2F2F2",
+   "tie": "#3AA05A",
+   "hair": "slick",
+   "hair_col": "#1E1A18"
+  },
+  "lotte": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3A3A44",
+   "shirt": "#F2F2F2",
+   "tie": "#DA291C",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "pef": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#4A4E5A",
+   "shirt": "#E8E8E8",
+   "tie": "#C8A040",
+   "hair": "slick",
+   "hair_col": "#3A2C22"
+  },
+  "pros": {
+   "skin": "olive",
+   "outfit": "suit",
+   "color": "#1E1A18",
+   "shirt": "#F2F2F2",
+   "tie": "#5E8CC8",
+   "hair": "short",
+   "hair_col": "#1E1A18"
+  },
+  "jdg": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1E1A18",
+   "shirt": "#F2F2F2",
+   "tie": "#1E1A18",
+   "hair": "bald",
+   "glasses": true
+  },
+  "maker": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#1F4E9C",
+   "shirt": "#F2F2F2",
+   "tie": "#F2F2F2",
+   "hair": "bun",
+   "hair_col": "#2A2420"
+  },
+  "ceo": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#DA291C",
+   "hair": "short",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "cust": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E39A3B",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "emp": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#DA291C",
+   "hair": "short",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0,
+    1
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "night",
+   "tag": "2026년 · 서울",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "think",
+     "beats": [
+      {
+       "at": "주가가",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1450,
+     "y": 760,
+     "s": 0.8,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "하이마트로 가요 ♪",
+     "at": "+0",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 90
+    },
+    {
+     "text": "주가는 왜 5,000원대?",
+     "at": "5,000원대까지",
+     "color": "red",
+     "x": 1350,
+     "y": 400,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    2,
+    3
+   ],
+   "count": 24,
+   "emotion": "happy",
+   "set": "street",
+   "tag": "혼수 시즌",
+   "labels": [
+    {
+     "text": "혼수 가전은 여기서",
+     "at": "+0.3",
+     "color": "gold",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    4
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "하이마트",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    5
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     40,
+     60
+    ],
+    "labels": [
+     "하이마트",
+     "나머지"
+    ],
+    "suffix": "%+",
+    "title": "2012년 인수 당시 점유율 40% 이상 (보도)",
+    "show_values": false,
+    "highlight": 0,
+    "trend": "up",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    6
+   ],
+   "value": {
+    "from": 0,
+    "to": 95000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2011년 11월 최고가 (네이버 증권)",
+   "icon": "chart_up"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    7
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "지금 5,120원",
+     "at": "5,120원입니다",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    8
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "lotte",
+    "title": "매출 4조 원대",
+    "emotion": "confident",
+    "pose": "hips",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "lotte",
+    "title": "2조 원대",
+    "emotion": "sad",
+    "pose": "shrug",
+    "at": "2조"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    9
+   ],
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "2026년 1~9월 영업손실 (DART)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    10
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "어쩌다?",
+    "at": "어쩌다",
+    "thought": true
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    11
+   ],
+   "number": 5,
+   "text": "출발 → 전성기 → 사건 → 붕괴 → 지금",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    12
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "target",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "대우의 외상 장부",
+   "sub": "1장",
+   "hold": 1.6
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    13,
+    14
+   ],
+   "time": "day",
+   "tag": "1987년",
+   "labels": [
+    {
+     "text": "대우그룹, 가전 유통에 뛰어들다",
+     "at": "대우그룹은",
+     "color": "lime",
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    15,
+    16
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "1987년 설립",
+     "text": "한국신용유통 = 하이마트의 전신",
+     "at": "+0.2",
+     "ring_at": "전신입니다"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    17,
+    18
+   ],
+   "colors": [
+    "#D8E8F6",
+    "#F6E0D0"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "삼성 대리점",
+    "emotion": "calm",
+    "pose": "present",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "엘지 대리점",
+    "emotion": "calm",
+    "pose": "present",
+    "at": "엘지"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    19
+   ],
+   "set": "street",
+   "shop": "1호점",
+   "time": "day",
+   "tag": "1989년 5월 · 용산",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "point"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "하이마트 1호점 (보도)",
+     "at": "1호점이",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    20
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "emp",
+     "emotion": "nervous",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "집집마다 외상 판매 (보도)",
+     "at": "외상으로",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    21
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "1998년 (보도)",
+     "text": "대우전자 국내 총판 → 경영난",
+     "at": "+0.2",
+     "ring_at": "어려움을"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    22,
+    23
+   ],
+   "time": "night",
+   "tag": "1999년",
+   "labels": [
+    {
+     "text": "대우그룹 해체",
+     "at": "해체됩니다",
+     "color": "red",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    24,
+    26
+   ],
+   "set": "street",
+   "shop": "하이마트",
+   "time": "day",
+   "tag": "1999년",
+   "chars": [
+    {
+     "id": "sjg",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "매장은",
+       "pose": "celebrate",
+       "emotion": "excited"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "하이마트로 새 출발",
+     "at": "하이마트로",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    },
+    {
+     "text": "직영점 200여 개 (리포트)",
+     "at": "200여",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    27,
+    28
+   ],
+   "who": "sjg",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "lower_third": {
+    "name": "선종구",
+    "sub": "대우전자 판매담당 이사 출신 (보도)",
+    "at": "선종구"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    29
+   ],
+   "hand": "sjg",
+   "items": [
+    {
+     "type": "contract",
+     "title": "구조조정 (보도)",
+     "text": "외상 판매 · 물량 공세 정리",
+     "at": "+0.2",
+     "stamp": {
+      "text": "청산",
+      "at": "걷어"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    30
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "2000년 인터넷 쇼핑몰 (회사 연혁)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    31,
+    32
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "sand",
+   "time": "day",
+   "tag": "한 매장에 모든 브랜드",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 640,
+     "emotion": "happy",
+     "pose": "point"
+    },
+    {
+     "id": "emp",
+     "x": 1280,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "props": [
+    {
+     "icon": "shopping",
+     "x": 960,
+     "y": 760,
+     "s": 0.7,
+     "at": "+0.3"
+    }
+   ],
+   "labels": [
+    {
+     "text": "비교해서 고르는 시대",
+     "at": "비교해",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    33,
+    34
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "point",
+   "bubble": {
+    "who": "m1",
+    "text": "어떻게 1위가?",
+    "at": "어떻게",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "오페라를 부른 가전 매장",
+   "sub": "2장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    35
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "답은 노래",
+     "at": "노래에",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    36,
+    37
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2002년 초",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1400,
+     "y": 760,
+     "s": 0.7,
+     "at": "+0.3"
+    }
+   ],
+   "labels": [
+    {
+     "text": "대사 없는 오페라 광고 (보도)",
+     "at": "오페라",
+     "color": "gold",
+     "x": 1300,
+     "y": 250,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    38,
+    39
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "원곡: 베르디 리골레토 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "heart",
+     "label": "첫 편: 교사들의 비밀 연애",
+     "at": "교사"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    40,
+    41
+   ],
+   "text": "하이마트로 가요 ♪"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    42,
+    43
+   ],
+   "count": 28,
+   "emotion": "excited",
+   "set": "street",
+   "labels": [
+    {
+     "text": "국민 가전 매장 (보도)",
+     "at": "국민",
+     "color": "gold",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    44
+   ],
+   "value": {
+    "from": 0,
+    "to": 800,
+    "suffix": "만 명+",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "2007년 포인트카드 회원 (회사 연혁)",
+   "icon": "heart"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    45,
+    46
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "2001년 컴퓨터 판매",
+     "at": "+0.2"
+    },
+    {
+     "name": "phone",
+     "label": "2007년 휴대폰 판매 (회사 연혁)",
+     "at": "2007년에는"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    47
+   ],
+   "value": {
+    "from": 0,
+    "to": 3,
+    "suffix": "조 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2010년 매출 달성 (회사 연혁)",
+   "icon": "chart_up"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    48
+   ],
+   "set": "street",
+   "shop": "300호점",
+   "time": "day",
+   "tag": "2011년",
+   "chars": [
+    {
+     "id": "sjg",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "업계 최초 직영 300호점 (회사 연혁)",
+     "at": "300호점을",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    49
+   ],
+   "time": "day",
+   "tag": "2011년 6월 29일",
+   "labels": [
+    {
+     "text": "코스피 상장",
+     "at": "코스피에",
+     "color": "lime",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    50,
+    51
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     59000,
+     53100
+    ],
+    "labels": [
+     "공모가",
+     "첫날 시초가"
+    ],
+    "suffix": "원",
+    "title": "상장 첫날 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    52
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "분위기 반전",
+     "at": "분위기가",
+     "color": "green",
+     "x": 600,
+     "y": 860,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    53,
+    55
+   ],
+   "value": {
+    "from": 59000,
+    "to": 95000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2011년 11월 최고가 (네이버 증권)",
+   "icon": "trophy",
+   "compare": {
+    "text": "공모가보다 60% 넘게 (계산)",
+    "icon": "chart_up",
+    "at": "공모가보다"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    56,
+    57
+   ],
+   "who": "sjg",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "6년 전의 씨앗",
+     "at": "6년",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "롯데를 막아선 사장님",
+   "sub": "3장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    58,
+    59
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "day",
+   "tag": "2005년",
+   "chars": [
+    {
+     "id": "pef",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "어피니티",
+    "sub": "사모펀드 · 새 주인",
+    "at": "어피니티로"
+   },
+   "labels": [
+    {
+     "text": "차입매수 (엘비오)",
+     "at": "차입매수",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    60,
+    61
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "엘비오 구조",
+     "rows": [
+      [
+       "인수자",
+       "대출"
+      ],
+      [
+       "담보",
+       "회사 재산"
+      ]
+     ],
+     "text": "빚",
+     "at": "+0.2",
+     "ring_at": "집을"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    62,
+    63
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "night",
+   "tag": "하이마트 부동산",
+   "chars": [
+    {
+     "id": "sjg",
+     "x": 760,
+     "emotion": "nervous",
+     "pose": "idle"
+    }
+   ],
+   "props": [
+    {
+     "icon": "lock",
+     "x": 1400,
+     "y": 760,
+     "s": 0.8,
+     "at": "+0.3"
+    }
+   ],
+   "labels": [
+    {
+     "text": "인수 대출의 담보 (보도)",
+     "at": "담보로",
+     "color": "red",
+     "x": 1300,
+     "y": 250,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    64
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "재판의 씨앗",
+     "at": "씨앗이",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    65,
+    66
+   ],
+   "time": "dusk",
+   "tag": "2007년",
+   "labels": [
+    {
+     "text": "하이마트 다시 매물로",
+     "at": "시장에",
+     "color": "lime",
+     "size": 110
+    },
+    {
+     "text": "롯데 · 지에스 · 유진 (보도)",
+     "at": "롯데,",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    67
+   ],
+   "text": "첫 번째 '혹'"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    68,
+    70
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2007년 인수전",
+   "chars": [
+    {
+     "id": "lotte",
+     "x": 640,
+     "emotion": "confident",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "들지",
+       "pose": "shrug",
+       "emotion": "shocked"
+      }
+     ]
+    },
+    {
+     "id": "sjg",
+     "x": 1300,
+     "emotion": "angry",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "최고가 쓰려던 롯데, 명단에서 탈락 (보도)",
+     "at": "명단에도",
+     "color": "red",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    }
+   ],
+   "stamp": {
+    "text": "탈락",
+    "at": "들지",
+    "color": "red"
+   },
+   "bubble": {
+    "who": "sjg",
+    "text": "설 자리가 없다",
+    "at": "설"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    71,
+    72
+   ],
+   "hand": "eugene",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2007년 12월 (보도)",
+     "text": "유진그룹, 하이마트 인수 1조 9,500억 원",
+     "at": "+0.2",
+     "stamp": {
+      "text": "1조 9,500억",
+      "at": "인수"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    73
+   ],
+   "colors": [
+    "#F6C7B6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "lotte",
+    "title": "롯데: 탈락",
+    "emotion": "sad",
+    "pose": "shrug",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "eugene",
+    "title": "유진: 인수",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "유진이"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    74
+   ],
+   "icons": [
+    {
+     "name": "handshake",
+     "text": "19.22%",
+     "label": "선 대표, 자녀 명의로 지분 참여 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    75
+   ],
+   "who": "sjg",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "hips",
+   "labels": [
+    {
+     "text": "경영은 그대로",
+     "at": "경영은",
+     "color": "cream",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    76,
+    77
+   ],
+   "time": "night",
+   "tag": "2008년 무렵",
+   "labels": [
+    {
+     "text": "세계 금융위기",
+     "at": "금융위기가",
+     "color": "red",
+     "size": 130
+    },
+    {
+     "text": "유진, 유동성 위기 (보도)",
+     "at": "유동성",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    78
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "eugene",
+    "title": "돈을 낸 주인",
+    "emotion": "worried",
+    "pose": "think",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "sjg",
+    "title": "회사를 키운 경영자",
+    "emotion": "angry",
+    "pose": "arms_crossed",
+    "at": "경영자"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    79
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "point",
+   "bubble": {
+    "who": "m1",
+    "text": "5년 뒤의 반전?",
+    "at": "5년",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "두 대표의 전쟁",
+   "sub": "4장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    80,
+    81
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "tag": "2011년 10월",
+   "chars": [
+    {
+     "id": "eugene",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    },
+    {
+     "id": "sjg",
+     "x": 1300,
+     "emotion": "angry",
+     "pose": "arms_crossed"
+    }
+   ],
+   "lower_third": {
+    "name": "유경선",
+    "sub": "유진그룹 회장 · 공동대표",
+    "at": "유경선"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    82
+   ],
+   "who": "sjg",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "반발",
+     "at": "반발합니다",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    83,
+    85
+   ],
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "전 직원에게 보낸 이메일 (보도)",
+      "약속을 깼다",
+      "지분 처분·거취도 고민"
+     ],
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    86
+   ],
+   "who": "eugene",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "bubble": {
+    "who": "eugene",
+    "text": "경영 참여는 권리",
+    "at": "권리이자"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    87,
+    88
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     31.3,
+     28
+    ],
+    "labels": [
+     "유진",
+     "선 회장 측"
+    ],
+    "suffix": "%",
+    "title": "2011년 지분 (보도)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "혼자서는 못 이기는 싸움",
+     "at": "혼자서는",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    89,
+    91
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2011년 12월",
+   "chars": [
+    {
+     "id": "eugene",
+     "x": 760,
+     "emotion": "calm",
+     "pose": "present"
+    },
+    {
+     "id": "sjg",
+     "x": 1250,
+     "emotion": "calm",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "함께 지분 매각 합의 (보도)",
+     "at": "팔기로",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 95
+    }
+   ],
+   "stamp": {
+    "text": "매물",
+    "at": "매물이",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    92
+   ],
+   "text": "두 번째 '혹'"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    93
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "night",
+   "tag": "2012년 2월",
+   "chars": [
+    {
+     "id": "pros",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "explain",
+     "enter": "right"
+    }
+   ],
+   "labels": [
+    {
+     "text": "검찰 압수수색 (보도)",
+     "at": "압수수색했다고",
+     "color": "red",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    94
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2012년 4월 16일",
+     "text": "선 회장 배임·횡령 혐의 기소 (보도)",
+     "at": "+0.2",
+     "stamp": {
+      "text": "기소",
+      "at": "재판에"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    95,
+    96
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "한국거래소, 매매거래 정지 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "상장폐지 실질심사 검토 (보도)",
+     "at": "횡령"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    97,
+    98
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "stamp": {
+    "text": "거래 정지",
+    "at": "상장폐지를",
+    "color": "red"
+   },
+   "labels": [
+    {
+     "text": "매각 일정도 연기 (보도)",
+     "at": "미뤄졌다고",
+     "color": "cream",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    99
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "sjg",
+     "emotion": "worried",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "아주 긴 재판",
+     "at": "오래",
+     "color": "cream",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    100,
+    101
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "1·2심 (보도)",
+     "rows": [
+      [
+       "엘비오",
+       "무죄"
+      ],
+      [
+       "2심",
+       "징역 3년"
+      ],
+      [
+       "",
+       "집유 4년"
+      ]
+     ],
+     "text": "집유",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    102,
+    104
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "tag": "2020년 10월 · 대법원",
+   "chars": [
+    {
+     "id": "jdg",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "담보 제공 = 배임, 파기환송",
+     "at": "배임이라며",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 90
+    },
+    {
+     "text": "검찰이 본 손해 약 2,400억 원 (보도)",
+     "at": "2,400억",
+     "color": "red",
+     "x": 960,
+     "y": 380,
+     "size": 75
+    }
+   ],
+   "stamp": {
+    "text": "파기환송",
+    "at": "돌려보냈습니다",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    105,
+    106
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "2022년 3월 대법원 (보도)",
+     "text": "징역 5년 확정",
+     "at": "+0.2",
+     "stamp": {
+      "text": "확정",
+      "at": "확정했다고"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    107,
+    108
+   ],
+   "places": [
+    {
+     "name": "한국",
+     "x": 1350,
+     "y": 420
+    },
+    {
+     "name": "캄보디아",
+     "x": 620,
+     "y": 700
+    }
+   ],
+   "vehicle": "plane",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "2021년 8월 판결 뒤 출국 (보도)",
+     "at": "해외로",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    109,
+    110
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "2025년 1월 체포 → 6월 석방 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "hourglass",
+     "label": "송환 미정 (보도)",
+     "at": "송환은"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "1조 2,480억 원의 쇼핑",
+   "sub": "5장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    111,
+    113
+   ],
+   "who": "lotte",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "hips",
+   "labels": [
+    {
+     "text": "5년 전 그 롯데",
+     "at": "5년",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    114,
+    116
+   ],
+   "hand": "lotte",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2012년 7월 6일 (보도)",
+     "text": "지분 65.25% · 1,540만 주 · 1조 2,480억 원",
+     "at": "+0.2",
+     "stamp": {
+      "text": "주당 8만 1,026원",
+      "at": "한"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    117,
+    118
+   ],
+   "icons": [
+    {
+     "name": "moneybag",
+     "text": "9.44%",
+     "label": "롯데쇼핑 자기자본 대비 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "handshake",
+     "label": "유진·선 전 회장·재무적 투자자",
+     "at": "유진,"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    119
+   ],
+   "time": "day",
+   "tag": "2012년",
+   "labels": [
+    {
+     "text": "롯데하이마트",
+     "at": "롯데하이마트가",
+     "color": "lime",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    120,
+    121
+   ],
+   "set": "street",
+   "shop": "롯데하이마트",
+   "time": "day",
+   "chars": [
+    {
+     "id": "lotte",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "beats": [
+      {
+       "at": "더",
+       "pose": "celebrate",
+       "emotion": "excited"
+      }
+     ]
+    },
+    {
+     "id": "cust",
+     "x": 1300,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "롯데마트 안 가전 매장 → 하이마트 (보도)",
+     "at": "롯데마트",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    122
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "label": "2016년 자체 브랜드",
+     "at": "+0.2"
+    },
+    {
+     "name": "factory",
+     "label": "2017년 온라인 전용 물류센터",
+     "at": "2017년에는"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    123,
+    125
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     40993,
+     41127
+    ],
+    "labels": [
+     "2017년",
+     "2018년"
+    ],
+    "suffix": "억",
+    "title": "매출 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    126,
+    127
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "2,075억",
+     "label": "2017년 영업이익 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "trophy",
+     "text": "1,865억",
+     "label": "2018년 영업이익 (DART)",
+     "at": "1,865억"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    128,
+    129
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2018년 실적 공시 (DART)",
+     "text": "영업권 손상차손 인식",
+     "at": "+0.2",
+     "ring_at": "영업권"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    130,
+    131
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "영업권 = 얹어 준 웃돈",
+     "at": "웃돈입니다",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    132
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "lotte",
+    "title": "매출은 정점",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "lotte",
+    "title": "웃돈은 깎임",
+    "emotion": "worried",
+    "pose": "stressed",
+    "at": "웃돈은"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    133
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "고객은 어디로?",
+    "at": "고객들은",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "삼성스토어에 내준 왕관",
+   "sub": "6장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    134,
+    135
+   ],
+   "who": "cust",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "happy",
+   "pose": "hold",
+   "props": [
+    {
+     "icon": "phone",
+     "x": 700,
+     "y": 700,
+     "s": 0.8,
+     "at": "+0.3"
+    }
+   ],
+   "labels": [
+    {
+     "text": "손바닥 안의 가전 매장",
+     "at": "손바닥",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    136,
+    137
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "cust",
+    "title": "매장: 구경",
+    "emotion": "thinking",
+    "pose": "think",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "cust",
+    "title": "온라인: 결제",
+    "emotion": "happy",
+    "pose": "point",
+    "at": "결제는"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    138
+   ],
+   "count": 30,
+   "emotion": "excited",
+   "set": "void",
+   "labels": [
+    {
+     "text": "가격을 앞세운 이커머스 (보도)",
+     "at": "가격을",
+     "color": "red",
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    139,
+    140
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     54.6,
+     45.4
+    ],
+    "labels": [
+     "온라인",
+     "오프라인"
+    ],
+    "suffix": "%",
+    "title": "2025년 전자제품 판매 비중 (통계청)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    141,
+    143
+   ],
+   "set": "street",
+   "shop": "제조사 매장",
+   "time": "day",
+   "tag": "오프라인의 새 적",
+   "chars": [
+    {
+     "id": "maker",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    },
+    {
+     "id": "lotte",
+     "x": 1300,
+     "emotion": "worried",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "삼성·엘지 직영 매장 확대 (보도)",
+     "at": "삼성전자와",
+     "color": "red",
+     "x": 960,
+     "y": 230,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    144
+   ],
+   "text": "세 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    145,
+    146
+   ],
+   "colors": [
+    "#F6C7B6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "lotte",
+    "title": "하이마트",
+    "emotion": "sad",
+    "pose": "shrug",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "maker",
+    "title": "삼성스토어 1위",
+    "emotion": "smug",
+    "pose": "hips",
+    "at": "삼성스토어에"
+   },
+   "stamp": {
+    "text": "2022년",
+    "at": "2022년",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    147,
+    148
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "매출 (DART)",
+     "rows": [
+      [
+       "2021년",
+       "3조 8,697억"
+      ],
+      [
+       "2022년",
+       "3조 3,368억"
+      ]
+     ],
+     "text": "감소",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    149,
+    151
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1068,
+     -520
+    ],
+    "labels": [
+     "2021년",
+     "2022년"
+    ],
+    "suffix": "억",
+    "title": "영업이익 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "적자 전환",
+     "at": "적자로",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    152,
+    153
+   ],
+   "value": {
+    "from": 0,
+    "to": 5279,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2022년 당기순손실 (DART)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "영업권·유형자산 손상 반영",
+    "icon": "warning",
+    "at": "영업권과"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    154
+   ],
+   "who": "lotte",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "깎여 나간 웃돈",
+     "at": "깎여",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    155,
+    157
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2023년 (DART)",
+     "rows": [
+      [
+       "매출",
+       "2조 6,101억"
+      ],
+      [
+       "감소",
+       "7,000억+"
+      ]
+     ],
+     "text": "급감",
+     "at": "+0.2",
+     "ring_at": "7,000억"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    158,
+    159
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     95000,
+     9950
+    ],
+    "labels": [
+     "2011년 11월 최고",
+     "2023년 6월 말"
+    ],
+    "suffix": "원",
+    "title": "주가 (네이버 증권)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "296개 남은 매장",
+   "sub": "7장",
+   "hold": 1.6
+  },
+  {
+   "kind": "walk",
+   "s": [
+    160
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "emp",
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "점포 효율화 = 매장 정리",
+     "at": "닫는다는",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    161,
+    163
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     466,
+     427,
+     391,
+     336,
+     296
+    ],
+    "labels": [
+     "2019",
+     "2021",
+     "2022",
+     "2023",
+     "2025"
+    ],
+    "suffix": "개",
+    "title": "직영 점포 수 (회사 자료)",
+    "show_values": true,
+    "highlight": 4,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    164,
+    165
+   ],
+   "value": {
+    "from": 0,
+    "to": 170,
+    "suffix": "개",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "6년 동안 사라진 매장 (계산)",
+   "icon": "house",
+   "compare": {
+    "text": "10개 중 3개 넘게 (계산)",
+    "icon": "warning",
+    "at": "10개"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    166
+   ],
+   "icons": [
+    {
+     "name": "factory",
+     "text": "14→11",
+     "label": "물류센터 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    167
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "비용도, 매출도 줄었다",
+     "at": "매출도",
+     "color": "cream",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    168,
+    169
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2024년 (DART)",
+     "rows": [
+      [
+       "매출",
+       "2조 3,567억"
+      ],
+      [
+       "영업익",
+       "17억"
+      ]
+     ],
+     "text": "17억",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    170
+   ],
+   "text": "네 번째 '혹'"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    171,
+    172
+   ],
+   "value": {
+    "from": 0,
+    "to": 3054,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2024년 당기순손실 (DART)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "이번에도 영업권 손상",
+    "icon": "warning",
+    "at": "이번에도"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    173,
+    174
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "lotte",
+    "title": "인수 1조 2,480억",
+    "emotion": "worried",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "lotte",
+    "title": "두 해 순손실 8,333억",
+    "emotion": "sad",
+    "pose": "facepalm",
+    "at": "1조"
+   },
+   "stamp": {
+    "text": "(계산)",
+    "at": "장부에",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    175,
+    176
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     41127,
+     23001
+    ],
+    "labels": [
+     "2018년",
+     "2025년"
+    ],
+    "suffix": "억",
+    "title": "매출 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "44% 넘게 감소 (계산)",
+     "at": "44%",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    177,
+    178
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "300원",
+     "label": "주당 배당 (DART)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    179
+   ],
+   "text": "다섯 번째 '혹'"
+  },
+  {
+   "kind": "table",
+   "s": [
+    180,
+    181
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "배당 공시 (DART)",
+     "text": "재원: 자본준비금 → 이익잉여금 전입",
+     "at": "+0.2",
+     "ring_at": "자본준비금의"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    182,
+    183
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     65.25,
+     34.75
+    ],
+    "labels": [
+     "롯데쇼핑",
+     "그 밖의 주주"
+    ],
+    "suffix": "%",
+    "title": "지분 (보도)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "배당 3분의 2가량 → 롯데쇼핑 (계산)",
+     "at": "3분의",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    184,
+    186
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "teal",
+   "time": "day",
+   "tag": "매장 새 단장",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "happy",
+     "pose": "present"
+    },
+    {
+     "id": "cust",
+     "x": 1300,
+     "emotion": "excited",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "새 단장 22개 점포 매출 +39.2% (리포트)",
+     "at": "22개",
+     "color": "green",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    187,
+    188
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "안심 케어 서비스",
+     "at": "+0.2"
+    },
+    {
+     "name": "gift",
+     "label": "자체 브랜드 플럭스",
+     "at": "플럭스도"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    189
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "sad",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "아직 부족했다",
+     "at": "부족했습니다",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "야놀자에서 온 새 사장",
+   "sub": "8장",
+   "hold": 1.6
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    190
+   ],
+   "time": "night",
+   "tag": "2026년",
+   "labels": [
+    {
+     "text": "다시 나빠진 숫자",
+     "at": "나빠집니다",
+     "color": "red",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    191,
+    192
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 1분기 (DART)",
+     "rows": [
+      [
+       "매출",
+       "4,969억"
+      ],
+      [
+       "영업손실",
+       "148억"
+      ],
+      [
+       "순손실",
+       "204억"
+      ]
+     ],
+     "text": "적자",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    193,
+    194
+   ],
+   "value": {
+    "from": 0,
+    "to": 9,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2026년 2분기 영업이익 (DART)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "1년 전보다 91% 감소 (DART)",
+    "icon": "warning",
+    "at": "91%"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    195,
+    196
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2026년 7월 31일",
+   "chars": [
+    {
+     "id": "ceo",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "김종윤",
+    "sub": "새 대표이사 (DART)",
+    "at": "김종윤"
+   },
+   "stamp": {
+    "text": "대표 교체",
+    "at": "바뀝니다",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    197,
+    199
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "야놀자 클라우드 최고경영자 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "book",
+     "label": "구글 · 맥킨지 경력 (DART)",
+     "at": "구글과"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    200,
+    201
+   ],
+   "who": "ceo",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "ceo",
+    "text": "첫 성적표는?",
+    "at": "성적표가",
+    "thought": true
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    202,
+    203
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2026년 9월 (보도)",
+     "text": "업계 1위의 적자 · 주가 6,000원 붕괴",
+     "at": "+0.2",
+     "stamp": {
+      "text": "6,000원 붕괴",
+      "at": "무너졌다는"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    204
+   ],
+   "value": {
+    "from": 0,
+    "to": 5950,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "9월 23일 주가 (보도)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    205,
+    206
+   ],
+   "count": 22,
+   "emotion": "sad",
+   "set": "street",
+   "labels": [
+    {
+     "text": "개인 투자자 피해 (보도)",
+     "at": "개인",
+     "color": "red",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    207,
+    208
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 3분기 (DART)",
+     "rows": [
+      [
+       "매출",
+       "6,545억"
+      ],
+      [
+       "영업익",
+       "55억"
+      ],
+      [
+       "1년 전",
+       "190억"
+      ]
+     ],
+     "text": "-70%",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    209
+   ],
+   "value": {
+    "from": 0,
+    "to": 84,
+    "suffix": "억 원 손실",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2026년 1~9월 영업손익 (DART)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "1~9월 매출 1조 7,425억 원 (DART)",
+    "icon": "coins",
+    "at": "매출은"
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    210
+   ],
+   "text": "여섯 번째 '혹'"
+  },
+  {
+   "kind": "table",
+   "s": [
+    211,
+    212
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "기업가치 제고 계획 (DART)",
+     "text": "2026년 매출 2조 4,000억 · 영업이익 300억 원 이상",
+     "at": "+0.2",
+     "stamp": {
+      "text": "목표",
+      "at": "목표는"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    213,
+    214
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "ceo",
+    "title": "목표 +300억",
+    "emotion": "worried",
+    "pose": "think",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "ceo",
+    "title": "9월까지 -84억",
+    "emotion": "sad",
+    "pose": "facepalm",
+    "at": "84억"
+   },
+   "stamp": {
+    "text": "4분기 380억+ 필요 (계산)",
+    "at": "380억",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    215,
+    216
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     -163,
+     -87
+    ],
+    "labels": [
+     "2024년 4분기",
+     "2025년 4분기"
+    ],
+    "suffix": "억",
+    "title": "4분기 영업손익 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "5,120원에 걸린 변수",
+   "sub": "9장",
+   "hold": 1.6
+  },
+  {
+   "kind": "title",
+   "s": [
+    217
+   ],
+   "text": "지금 주가에 걸린 변수"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    218,
+    219
+   ],
+   "value": {
+    "from": 0,
+    "to": 5120,
+    "suffix": "원",
+    "at": "+0.3"
+   },
+   "caption": "2026년 12월 2일 종가 (네이버 증권)",
+   "icon": "calendar",
+   "compare": {
+    "text": "시가총액 약 1,209억 원 (계산)",
+    "icon": "building",
+    "at": "시가총액은"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    220
+   ],
+   "icons": [
+    {
+     "name": "chart_down",
+     "text": "4,950원",
+     "label": "52주 최저 (네이버 증권)",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_up",
+     "text": "1만 120원",
+     "label": "52주 최고 (네이버 증권)",
+     "at": "최고"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    221,
+    222
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     95000,
+     81026,
+     5120
+    ],
+    "labels": [
+     "최고가",
+     "롯데 인수가",
+     "12월 2일"
+    ],
+    "suffix": "원",
+    "title": "한 주의 값 (네이버 증권 · 보도)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-94% · -93% (계산)",
+     "at": "94%",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    223
+   ],
+   "text": "일곱 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    224,
+    225
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "lotte",
+    "title": "2012년 1조 2,480억",
+    "emotion": "confident",
+    "pose": "present",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "lotte",
+    "title": "지금 약 788억",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "788억"
+   },
+   "stamp": {
+    "text": "15분의 1 미만 (계산)",
+    "at": "15분의",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    226,
+    228
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "text": "0.13배",
+     "label": "PBR (계산 · BPS 3만 9,406원)",
+     "at": "+0.2"
+    },
+    {
+     "name": "coins",
+     "text": "5.9%",
+     "label": "배당 300원 ÷ 주가 (계산)",
+     "at": "배당"
+    },
+    {
+     "name": "target",
+     "text": "2.64%",
+     "label": "외국인 지분율 (네이버 증권)",
+     "at": "외국인"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    229
+   ],
+   "number": 1,
+   "text": "다음 실적",
+   "who": "m1",
+   "emotion": "thinking",
+   "badge": "gold"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    230,
+    232
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "top": "2027",
+     "text": "미정",
+     "label": "2026년 연간 실적 발표일 미공시",
+     "at": "+0.2"
+    },
+    {
+     "name": "clock",
+     "label": "지난 3년: 1월 하순~2월 초 (DART)",
+     "at": "지난"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    233,
+    234
+   ],
+   "number": 2,
+   "text": "새 대표의 전략",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "sky"
+  },
+  {
+   "kind": "list",
+   "s": [
+    235,
+    236
+   ],
+   "number": 3,
+   "text": "배당의 재원",
+   "who": "m1",
+   "emotion": "sad",
+   "badge": "red"
+  },
+  {
+   "kind": "title",
+   "s": [
+    237
+   ],
+   "text": "체크할 숫자 3"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    238
+   ],
+   "value": {
+    "from": 0,
+    "to": 84,
+    "suffix": "억 원 손실",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "① 2026년 1~9월 영업손익 (DART)",
+   "icon": "target"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    239
+   ],
+   "value": {
+    "from": 0,
+    "to": 300,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "② 2026년 영업이익 목표 (DART)",
+   "icon": "chart_up"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    240
+   ],
+   "value": {
+    "from": 466,
+    "to": 296,
+    "suffix": "개",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "③ 직영 점포 수 · 2025년 말 (회사 자료)",
+   "icon": "house"
+  },
+  {
+   "kind": "map",
+   "s": [
+    241
+   ],
+   "places": [
+    {
+     "name": "1987 대우의 유통회사",
+     "x": 520,
+     "y": 600
+    },
+    {
+     "name": "지금 · 길을 찾는 회사",
+     "x": 1350,
+     "y": 520
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    242,
+    243
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "calm",
+   "pose": "explain",
+   "stamp": {
+    "text": "네 번의 파도",
+    "at": "빚으로",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    244,
+    247
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "emp",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "cust",
+    "caption": "혼수 사러 가던 그 매장"
+   }
+  }
+ ]
+}
