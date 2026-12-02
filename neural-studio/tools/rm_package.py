@@ -31,6 +31,12 @@ open(os.path.join(dst, "video.mp4.sha256"), "w").write(h.hexdigest() + "\n")
 im = Image.open(thumb).convert("RGB").resize((1280, 720), Image.LANCZOS); tp = os.path.join(dst, "thumb.png"); im.save(tp, optimize=True)
 if os.path.getsize(tp) > 2_000_000: os.remove(tp); tp = os.path.join(dst, "thumb.jpg"); im.save(tp, quality=92)
 m = json.load(open(os.path.join(P, "upload_meta.json"), encoding="utf-8"))
+# 설명 첫 2줄 (2026-12-03 현철님, 미업로드분부터): 1줄 '○○ 기억하시나요?' + 2줄 핵심 숫자 1개. 몰락의 전말(생활 추억 브랜드)에 적용
+if "몰락의 전말" in m["title"] and "--skip-desc-check" not in sys.argv:
+    _l = m["description"].split("\n")
+    if "기억하시나요?" not in _l[0]: raise SystemExit("설명 1줄에 '기억하시나요?'가 없음: " + _l[0])
+    if len(_l) < 2 or not _re.search(r"\d", _l[1]): raise SystemExit("설명 2줄에 핵심 숫자가 없음: " + (_l[1] if len(_l) > 1 else ""))
+    if len(_l[0]) > 70 or len(_l[1]) > 90: raise SystemExit(f"설명 첫 2줄이 김(1줄 {len(_l[0])}자, 2줄 {len(_l[1])}자 — 70·90자 이내, 경쟁작처럼 짧게)")
 def ts(s): s = int(s); return f"{s // 60:02d}:{s % 60:02d}"
 desc = m["description"].rstrip() + "\n\n⏱ 챕터\n" + "\n".join(f"{ts(t)} {n}" for t, n in m["chapters"])
 # 설명란 5,000바이트 안 (2026-12-02 현철님): 넘치면 출처 제목의 괄호 세부를 빼고, 그래도 넘치면 매체별 날짜 묶음으로 줄이고, 해시태그는 8개까지. 그래도 넘치면 본문을 직접 줄이라고 멈춘다.

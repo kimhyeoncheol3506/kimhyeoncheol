@@ -5,6 +5,7 @@
 - 길이: 시작초부터 58.5초 안, 48초 이후 마지막 무음(문장 끝)에서 자름.
 - 화면 1080x1920: 흐린 확대 배경 + 가운데 본편(16:9, 자막 포함) + 위 큰 제목 2줄 + 아래 '풀버전은 설명란 링크'.
 - 마지막 2초: "전체 이야기는 / 본편 '<회사명>'에서" 큰 안내(2026-11-27부터, 판 그림은 tools/short_endcard.py card()).
+  34편부터(2026-12-03): 본편 제목 그대로('○○ 몰락의 전말') + '채널에서 검색'(card_search), 아래 띠도 "풀버전은 채널에서 제목 검색".
 - 묶음 release_upload/ceo/epN-shorts/: video.mp4.part000 · video.mp4.sha256 · thumb.png(1080x1920, 2MB 이하) · upload.json.
 - 설명 첫 줄 '풀버전: https://youtu.be/<ID>'. READY 는 만들지 않는다(2026-11-27부터 쇼츠는 PC 스케줄러가 직접 올림)."""
 import sys, os, re, json, hashlib, subprocess, glob
@@ -49,7 +50,7 @@ def ov():
         f = fit(t, 112); w = d.textlength(t, font=f)
         d.text(((1080 - w) / 2, y), t, font=f, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
         y += 150
-    f = ImageFont.truetype(FONT2, 46); t = "풀버전은 설명란 링크에서"
+    f = ImageFont.truetype(FONT2, 46); t = "풀버전은 채널에서 제목 검색" if int(n) >= 34 else "풀버전은 설명란 링크에서"
     w = d.textlength(t, font=f); d.rounded_rectangle(((1080 - w) / 2 - 36, 1500, (1080 + w) / 2 + 36, 1590), 45, fill=(217, 119, 87, 235))
     d.text(((1080 - w) / 2, 1517), t, font=f, fill=(255, 255, 255))
     f = ImageFont.truetype(FONT2, 38); t = "월급쟁이 재테크 스킬 · CEO 계보"
@@ -57,9 +58,12 @@ def ov():
     return im
 ovp = f"{W}/ov{n}.png"; ov().save(ovp)
 # 마지막 2초: "전체 이야기는 / 본편 '<회사명>'에서" 큰 안내 (2026-11-27 현철님 지시 — 쇼츠→본편 전환). 회사명 = 7번째 인자, 없으면 쇼츠 제목 끝 '…, 회사명 #shorts'에서 뽑음
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from short_endcard import card
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from short_endcard import card, card_search, search_name
 company = sys.argv[7] if len(sys.argv) > 7 else re.sub(r"\s*#shorts.*$", "", title).split(",")[-1].strip().split()[-1]
-endcard = lambda: card(company)
+# 34편부터 (2026-12-03): 마지막 2초 = 본편 제목 그대로('○○ 몰락의 전말') + '채널에서 검색'. 33편까지는 예전 안내
+SEARCH = int(n) >= 34
+_long_title = json.load(open(os.path.join(REPO, src_dir, "upload.json"), encoding="utf-8"))["long"]["title"]
+endcard = (lambda: card_search(search_name(_long_title))) if SEARCH else (lambda: card(company))
 endp = f"{W}/end{n}.png"; endcard().save(endp)
 
 # 4) 세로 영상
