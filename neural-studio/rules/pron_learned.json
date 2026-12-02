@@ -967,6 +967,17 @@
    "여의도여자"
   ]
  },
+ "계산이었습니다": {
+  "count": 3,
+  "heard": "왔",
+  "say": "계사니얻씀니다",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-02",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "계산하세": {
   "count": 2,
   "heard": "개선",
@@ -1650,10 +1661,10 @@
   ]
  },
  "국제상사": {
-  "count": 9,
+  "count": 10,
   "heard": "에",
   "say": "국쩨상사",
-  "sentences": 4,
+  "sentences": 5,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -7974,6 +7985,17 @@
    "여의도여자"
   ]
  },
+ "사백십사억": {
+  "count": 7,
+  "heard": "",
+  "say": "사백씹싸억",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-02",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "사분": {
   "count": 2,
   "heard": "이",
@@ -8253,6 +8275,17 @@
   "count": 5,
   "heard": "백십",
   "say": "사처노백싸억",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-02",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "사천육백억": {
+  "count": 5,
+  "heard": "이",
+  "say": "사처뉵빼걱",
   "sentences": 2,
   "status": "auto",
   "updated": "2026-12-02",
@@ -9427,10 +9460,10 @@
   ]
  },
  "순이익": {
-  "count": 39,
+  "count": 47,
   "heard": "",
   "say": "순니익",
-  "sentences": 17,
+  "sentences": 18,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -10087,10 +10120,10 @@
   ]
  },
  "십일": {
-  "count": 17,
+  "count": 18,
   "heard": "",
   "say": "시빌",
-  "sentences": 7,
+  "sentences": 8,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -11176,10 +11209,10 @@
   ]
  },
  "엘에스용산타워": {
-  "count": 3,
+  "count": 4,
   "heard": "선",
   "say": "에레스용산타워",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -11308,10 +11341,10 @@
   ]
  },
  "연간": {
-  "count": 32,
+  "count": 33,
   "heard": "관",
   "say": null,
-  "sentences": 16,
+  "sentences": 17,
   "status": "manual",
   "updated": "2026-12-02",
   "voices": [
@@ -11495,10 +11528,10 @@
   ]
  },
  "영업이익": {
-  "count": 275,
+  "count": 276,
   "heard": "직",
   "say": "영엄니익",
-  "sentences": 184,
+  "sentences": 185,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -12353,10 +12386,10 @@
   ]
  },
  "원이었다고": {
-  "count": 23,
+  "count": 31,
   "heard": "였",
   "say": "워니얻따고",
-  "sentences": 10,
+  "sentences": 12,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -14399,10 +14432,10 @@
   ]
  },
  "일에서": {
-  "count": 12,
+  "count": 13,
   "heard": "했어",
   "say": "이레서",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -15686,10 +15719,10 @@
   ]
  },
  "주가": {
-  "count": 221,
+  "count": 222,
   "heard": "간은",
   "say": "주까",
-  "sentences": 160,
+  "sentences": 161,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -16851,6 +16884,17 @@
    "여의도여자"
   ]
  },
+ "천구백팔십일": {
+  "count": 2,
+  "heard": "백십",
+  "say": "천구백팔씹일",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-02",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "천구십이억": {
   "count": 2,
   "heard": "백학",
@@ -16973,10 +17017,10 @@
   ]
  },
  "천육백": {
-  "count": 8,
+  "count": 9,
   "heard": "이",
   "say": "처뉵빽",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-02",
   "voices": [
@@ -19613,10 +19657,10 @@
   ]
  },
  "해에": {
-  "count": 25,
+  "count": 26,
   "heard": "",
   "say": null,
-  "sentences": 16,
+  "sentences": 17,
   "status": "manual",
   "updated": "2026-12-02",
   "voices": [
