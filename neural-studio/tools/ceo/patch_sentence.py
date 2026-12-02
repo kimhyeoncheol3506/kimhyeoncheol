@@ -109,6 +109,12 @@ nv = np.zeros_like(oldv); s0 = int(0.20 * SR)
 seg = np.stack([x, x], 1)[: len(nv) - s0]; nv[s0:s0 + len(seg)] = seg
 k_ = np.sqrt((oldv ** 2).mean() / ((nv ** 2).mean() + 1e-12)); nv *= k_
 new = bed + nv
+# 순간 최대치를 앞뒤 완성본 수준으로 묶는다(새 녹음이 더 튀면 그 구간만 리미터)
+lim = float(np.abs(AF[max(0, a0 - 10 * SR):a0]).max()); pk_ = np.abs(new).max(1)
+if pk_.max() > lim:
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    gl = np.minimum(1.0, lim / (pk_ + 1e-9)); gl = minimum_filter1d(gl, int(0.008 * SR)); gl = uniform_filter1d(gl, int(0.004 * SR))
+    new = new * np.minimum(gl, 1.0)[:, None]; print(f"리미터: 최대 {pk_.max():.2f} → {np.abs(new).max():.2f} (기준 {lim:.2f})", flush=True)
 fade = int(0.03 * SR); w = np.ones(len(new)); w[:fade] = np.linspace(0, 1, fade); w[-fade:] = np.linspace(1, 0, fade)
 out = AF; out[a0:a1] = AF[a0:a1] * (1 - w[:, None]) + new * w[:, None]
 pk = np.abs(out).max(); print(f"새 녹음 선택: 넘침 {over:+.2f}초, 받아쓰기 '{h}', 크기 배율 {k_:.3f}, 최대 {20 * np.log10(pk):.1f} dBFS", flush=True)

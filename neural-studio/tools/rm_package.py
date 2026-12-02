@@ -37,7 +37,7 @@ desc = m["description"].rstrip() + "\n\n⏱ 챕터\n" + "\n".join(f"{ts(t)} {n}"
 TAIL = ("\n\n이 영상은 DART 공시와 회사 발표, 언론 보도를 바탕으로 한 교양 콘텐츠입니다. " + m.get("asof", "") +
         " 기준이며 이후 바뀔 수 있습니다. 특정 종목의 매수·매도를 권하지 않으며 투자 권유가 아닙니다. 인물은 실제 모습을 그리지 않은 일반 캐릭터입니다.")
 def _src_full(): return "\n\n📚 출처\n" + "\n".join(f"· {a} {b} 「{c}」 {u}" for a, b, c, u in m["sources"])
-def _src_mid(): return "\n\n📚 출처\n" + "\n".join(f"· {a} {b} 「{_re.sub(r'\\s*\\(.*$', '', c).strip()}」 {u}" for a, b, c, u in m["sources"])
+def _src_mid(): return "\n\n📚 출처\n" + "\n".join(f"· {a} {b} 「{_re.sub(r'\s*\(.*$', '', c).strip()}」 {u}" for a, b, c, u in m["sources"])
 def _src_short():
     g = {}
     for a, b, c, u in m["sources"]: g.setdefault(a.split("(")[0].strip(), []).append(b)
