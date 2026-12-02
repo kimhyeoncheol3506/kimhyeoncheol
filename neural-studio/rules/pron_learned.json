@@ -968,7 +968,7 @@
   ]
  },
  "계산이었습니다": {
-  "count": 4,
+  "count": 7,
   "heard": "왔",
   "say": "계사니얻씀니다",
   "sentences": 3,
@@ -15719,8 +15719,8 @@
   ]
  },
  "주가": {
-  "count": 223,
-  "heard": "간은",
+  "count": 226,
+  "heard": "과",
   "say": "주까",
   "sentences": 162,
   "status": "auto",
@@ -19712,7 +19712,7 @@
   ]
  },
  "해체": {
-  "count": 12,
+  "count": 14,
   "heard": "폐차",
   "say": null,
   "sentences": 4,
