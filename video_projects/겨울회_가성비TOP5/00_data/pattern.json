@@ -1,0 +1,12 @@
+{
+ "num": 5,
+ "name": "TOP N 랭킹",
+ "date": "2026-12-03",
+ "candidates": [
+  5
+ ],
+ "excluded_recent": [
+  2,
+  8
+ ]
+}
