@@ -193,7 +193,7 @@ sh("title", 144, text="세 번째 '혹'")
 sh("versus", [145, 146], colors=["#F6C7B6", "#D8E8F6"], left={"who": "lotte", "title": "하이마트", "emotion": "sad", "pose": "shrug", "at": "+0.3"},
    right={"who": "maker", "title": "삼성스토어 1위", "emotion": "smug", "pose": "hips", "at": "삼성스토어에"},
    stamp={"text": "2022년", "at": "2022년", "color": "red"})
-sh("table", [147, 148], items=[{"type": "receipt", "title": "매출 (DART)", "rows": [["2021년", "3조 8,697억"], ["2022년", "3조 3,368억"]], "text": "감소", "at": "+0.2"}])
+sh("table", [147, 148], items=[{"type": "receipt", "title": "매출 (DART)", "rows": [["21년", "3조 8,697억"], ["22년", "3조 3,368억"]], "text": "감소", "at": "+0.2"}])
 sh("chart", [149, 151], board="white", chart={"type": "bar", "values": [1068, -520], "labels": ["2021년", "2022년"], "suffix": "억", "title": "영업이익 (DART)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"},
    labels=[lab("적자 전환", "적자로", "red")])
 sh("counter", [152, 153], value={"from": 0, "to": 5279, "suffix": "억 원", "at": "+0.3", "color": "red"}, caption="2022년 당기순손실 (DART)", icon="chart_down",
@@ -237,7 +237,7 @@ sh("closeup", 189, who="m1", side="left", set="home", time="dusk", emotion="sad"
 # ── 8장 · 야놀자에서 온 새 사장
 chap("야놀자에서 온 새 사장", "8장")
 sh("skyline", 190, time="night", tag="2026년", labels=[lab("다시 나빠진 숫자", "나빠집니다", "red", size=120)])
-sh("table", [191, 192], items=[{"type": "receipt", "title": "2026년 1분기 (DART)", "rows": [["매출", "4,969억"], ["영업손실", "148억"], ["순손실", "204억"]], "text": "적자", "at": "+0.2"}])
+sh("table", [191, 192], items=[{"type": "receipt", "title": "26년 1분기 (DART)", "rows": [["매출", "4,969억"], ["영업손실", "148억"], ["순손실", "204억"]], "text": "적자", "at": "+0.2"}])
 sh("counter", [193, 194], value={"from": 0, "to": 9, "suffix": "억 원", "at": "+0.3", "color": "red"}, caption="2026년 2분기 영업이익 (DART)", icon="chart_down",
    compare={"text": "1년 전보다 91% 감소 (DART)", "icon": "warning", "at": "91%"})
 sh("wide", [195, 196], set="board", time="day", tag="2026년 7월 31일",
@@ -250,7 +250,7 @@ sh("closeup", [200, 201], who="ceo", side="left", set="office", time="day", emot
 sh("table", [202, 203], items=[{"type": "newspaper", "title": "2026년 9월 (보도)", "text": "업계 1위의 적자 · 주가 6,000원 붕괴", "at": "+0.2", "stamp": {"text": "6,000원 붕괴", "at": "무너졌다는"}}])
 sh("counter", 204, value={"from": 0, "to": 5950, "suffix": "원", "at": "+0.3", "color": "red"}, caption="9월 23일 주가 (보도)", icon="chart_down")
 sh("crowd", [205, 206], count=22, emotion="sad", set="street", labels=[lab("개인 투자자 피해 (보도)", "개인", "red", size=100)])
-sh("table", [207, 208], items=[{"type": "receipt", "title": "2026년 3분기 (DART)", "rows": [["매출", "6,545억"], ["영업익", "55억"], ["1년 전", "190억"]], "text": "-70%", "at": "+0.2"}])
+sh("table", [207, 208], items=[{"type": "receipt", "title": "26년 3분기 (DART)", "rows": [["매출", "6,545억"], ["영업익", "55억"], ["1년 전", "190억"]], "text": "-70%", "at": "+0.2"}])
 sh("counter", 209, value={"from": 0, "to": 84, "suffix": "억 원 손실", "at": "+0.3", "color": "red"}, caption="2026년 1~9월 영업손익 (DART)", icon="chart_down",
    compare={"text": "1~9월 매출 1조 7,425억 원 (DART)", "icon": "coins", "at": "매출은"})
 sh("title", 210, text="여섯 번째 '혹'")
