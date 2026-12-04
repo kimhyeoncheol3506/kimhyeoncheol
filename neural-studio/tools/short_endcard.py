@@ -29,9 +29,10 @@ def card(company):
 
 def card_search(name):
     """34편부터 (2026-12-03 현철님): 설명 링크는 쇼츠에서 잘 안 눌린다 → 본편 제목을 그대로 크게 + '채널에서 검색'.
+    12/04 현철님(9일차): 쇼츠 조회는 많은데 구독이 0 → 맨 위 줄을 '구독하면 다음 편 알림'으로 바꾸고 본편 제목을 그 아래에.
     name = 본편 제목의 검색어 부분(예: '프로스펙스 몰락의 전말')."""
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((50, 720, 1030, 1220), 40, fill=(217, 119, 87, 255))
+    d.rounded_rectangle((50, 700, 1030, 1250), 40, fill=(217, 119, 87, 255))
     def outlined(t, y, sz, maxw=920, col=(255, 255, 255, 255)):
         while True:
             f = ImageFont.truetype(FONT, sz)
@@ -40,11 +41,12 @@ def card_search(name):
         w = d.textlength(t, font=f)
         m = Image.new("L", im.size, 0); ImageDraw.Draw(m).text(((1080 - w) / 2, y), t, font=f, fill=255)
         im.paste((0, 0, 0, 255), (0, 0), m.filter(ImageFilter.MaxFilter(11))); im.paste(col, (0, 0), m)
-    outlined("전체 이야기는 본편", 755, 76)
-    outlined(f"'{name}'", 870, 96, col=(255, 228, 92, 255))
-    outlined("채널에서 검색", 1030, 92)
+    outlined("구독하면 다음 편 알림", 735, 92)
+    outlined("본편 제목", 865, 52)
+    outlined(f"'{name}'", 935, 96, col=(255, 228, 92, 255))
+    outlined("채널에서 검색", 1065, 80)
     f = ImageFont.truetype(FONT2, 40); t = "검색창에 위 제목을 그대로 입력하세요"; w = d.textlength(t, font=f)
-    d.text(((1080 - w) / 2, 1150), t, font=f, fill=(255, 255, 255))
+    d.text(((1080 - w) / 2, 1175), t, font=f, fill=(255, 255, 255))
     return im
 
 
