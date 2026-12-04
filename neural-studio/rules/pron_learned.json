@@ -11924,7 +11924,7 @@
   ]
  },
  "영이": {
-  "count": 6,
+  "count": 10,
   "heard": "",
   "say": null,
   "sentences": 4,
@@ -12155,7 +12155,7 @@
   ]
  },
  "오오": {
-  "count": 7,
+  "count": 11,
   "heard": "",
   "say": null,
   "sentences": 7,
@@ -16995,7 +16995,7 @@
   ]
  },
  "차이": {
-  "count": 2,
+  "count": 4,
   "heard": "",
   "say": null,
   "sentences": 2,
@@ -19448,10 +19448,10 @@
   ]
  },
  "퍼센트였습니다": {
-  "count": 50,
-  "heard": "열",
+  "count": 53,
+  "heard": "에",
   "say": "퍼센트엳씀니다",
-  "sentences": 39,
+  "sentences": 40,
   "status": "auto",
   "updated": "2026-12-04",
   "voices": [
@@ -20702,7 +20702,7 @@
   ]
  },
  "환헤지": {
-  "count": 4,
+  "count": 8,
   "heard": "화내",
   "say": null,
   "sentences": 4,
