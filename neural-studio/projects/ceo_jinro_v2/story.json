@@ -1,0 +1,3258 @@
+{
+ "title": "진로_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "진로",
+  "question": "두꺼비 소주 진로는 왜 맥주 회사에 팔렸을까?"
+ },
+ "cast": {
+  "founder": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#3A4A3A",
+   "shirt": "#F2F2F2",
+   "tie": "#2E7D4F",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "jjh": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2F3540",
+   "shirt": "#F2F2F2",
+   "tie": "#C8A040",
+   "hair": "slick",
+   "hair_col": "#1E1A18"
+  },
+  "rival": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "shirt": "#E8E8E8",
+   "tie": "#8C2F2F",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "gs": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1E2A3A",
+   "shirt": "#E8E8E8",
+   "tie": "#5E8CC8",
+   "hair": "slick",
+   "hair_col": "#3A2C22",
+   "glasses": true
+  },
+  "jdg": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1E1A18",
+   "shirt": "#F2F2F2",
+   "tie": "#1E1A18",
+   "hair": "bald",
+   "glasses": true
+  },
+  "park": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#143E8D",
+   "shirt": "#F2F2F2",
+   "tie": "#0096D6",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "ceo2": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2A3A5A",
+   "shirt": "#F2F2F2",
+   "tie": "#0096D6",
+   "hair": "short",
+   "hair_col": "#3A2C22",
+   "glasses": true
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "cust": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E39A3B",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "emp": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#2E7D4F",
+   "hair": "short",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0,
+    1
+   ],
+   "set": "street",
+   "shop": "소주",
+   "time": "night",
+   "tag": "2026년 · 서울",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "think",
+     "beats": [
+      {
+       "at": "맥주",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "gift",
+     "x": 1450,
+     "y": 760,
+     "s": 0.7,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "두꺼비 소주 진로",
+     "at": "+0",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 90
+    },
+    {
+     "text": "왜 맥주 회사에 팔렸을까?",
+     "at": "맥주",
+     "color": "red",
+     "x": 1350,
+     "y": 400,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    2
+   ],
+   "value": {
+    "from": 1900,
+    "to": 1970,
+    "suffix": "년",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "소주 시장 1위 (회사 연혁)",
+   "icon": "trophy"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    3
+   ],
+   "time": "night",
+   "tag": "1997년",
+   "labels": [
+    {
+     "text": "쓰러진 1등",
+     "at": "쓰러졌습니다",
+     "color": "red",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    4,
+    5
+   ],
+   "hand": "park",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2005년 (DART)",
+     "text": "하이트맥주 컨소시엄 인수대금 3조 4,288억 원",
+     "at": "+0.2",
+     "stamp": {
+      "text": "매각",
+      "at": "인수대금은"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "끝이 아니다",
+     "at": "끝나지",
+     "color": "cream",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7,
+    8
+   ],
+   "set": "street",
+   "shop": "진로",
+   "time": "day",
+   "tag": "2019년",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "두꺼비의 귀환",
+     "at": "돌아왔기",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    },
+    {
+     "text": "약 27억 병 (DART · 2026년 9월까지)",
+     "at": "27억",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    9
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     16600,
+     16710
+    ],
+    "labels": [
+     "2018년 말",
+     "2026년 12월 8일"
+    ],
+    "suffix": "원",
+    "title": "하이트진로 주가 (네이버 증권)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    10
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "bubble": {
+    "who": "m1",
+    "text": "왜 팔렸고, 왜 못 지켰나?",
+    "at": "쓰러진",
+    "thought": true
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    11
+   ],
+   "number": 6,
+   "text": "출발 → 전성기 → 부도 → 매각 → 부활 → 지금",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    12
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "target",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "원숭이에서 두꺼비로",
+   "sub": "1장",
+   "hold": 1.6
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    13,
+    14
+   ],
+   "time": "day",
+   "tag": "1924년 · 평남 용강",
+   "labels": [
+    {
+     "text": "진천양조상회 창립 (DART)",
+     "at": "진천양조상회라는",
+     "color": "lime",
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    15,
+    16
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "회사 공시 (DART)",
+     "text": "1924년 소주 진로 탄생 · 진로 = 참 진 + 이슬 로",
+     "at": "+0.2",
+     "ring_at": "참된"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    17
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "이 이름, 기억해 두세요",
+     "at": "중요한",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    18,
+    19
+   ],
+   "places": [
+    {
+     "name": "평남 용강",
+     "x": 620,
+     "y": 380
+    },
+    {
+     "name": "남쪽으로",
+     "x": 1350,
+     "y": 720
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "1951년 동화양조 · 소주 금련 (DART)",
+     "at": "동화양조로",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    20
+   ],
+   "set": "street",
+   "shop": "진로",
+   "time": "day",
+   "tag": "1954년 · 서울",
+   "chars": [
+    {
+     "id": "founder",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "lower_third": {
+    "name": "창업주 집안",
+    "sub": "진로의 시작",
+    "at": "서울로"
+   },
+   "labels": [
+    {
+     "text": "진로라는 이름을 되찾다 (DART)",
+     "at": "되찾습니다",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    21
+   ],
+   "text": "첫 번째 '혹'"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    22,
+    23
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "label": "처음 마스코트는 원숭이 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    24
+   ],
+   "value": {
+    "from": 1924,
+    "to": 1954,
+    "suffix": "년 7월",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "원숭이 → 두꺼비 (보도)",
+   "icon": "gift"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    25
+   ],
+   "who": "founder",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "hips",
+   "labels": [
+    {
+     "text": "70년 넘게 회사의 얼굴",
+     "at": "70년",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    26,
+    28
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "rival",
+    "title": "1960년대 강자 삼학",
+    "emotion": "confident",
+    "pose": "hips",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "founder",
+    "title": "1970년 진로 1위",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "제치고"
+   },
+   "stamp": {
+    "text": "1위",
+    "at": "1위에",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    29
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "회사 연혁",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    30,
+    31
+   ],
+   "time": "day",
+   "tag": "1973년",
+   "labels": [
+    {
+     "text": "기업공개 (회사 연혁)",
+     "at": "기업공개로",
+     "color": "lime",
+     "size": 120
+    },
+    {
+     "text": "영등포 본사 사옥 (DART)",
+     "at": "영등포에",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    32
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "1975년 (DART)",
+     "text": "상호 변경: 주식회사 진로",
+     "at": "+0.2",
+     "ring_at": "주식회사"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    33
+   ],
+   "count": 24,
+   "emotion": "happy",
+   "set": "street",
+   "labels": [
+    {
+     "text": "1등 소주 · 상장 회사 · 두꺼비",
+     "at": "+0.3",
+     "color": "gold",
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    34,
+    35
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "어디서 금이 갔을까?",
+    "at": "단단해",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "소주 밖으로 뻗은 다리",
+   "sub": "2장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    36
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "답은 소주 밖",
+     "at": "소주",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    37,
+    38
+   ],
+   "set": "office",
+   "era": "old",
+   "wall": "sand",
+   "time": "day",
+   "tag": "1988년",
+   "chars": [
+    {
+     "id": "jjh",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "장진호",
+    "sub": "진로그룹 회장 (1988년 취임, 보도)",
+    "at": "장진호"
+   },
+   "labels": [
+    {
+     "text": "서른여섯 살 회장 (보도)",
+     "at": "서른여섯",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    39,
+    40
+   ],
+   "hand": "jjh",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "취임 한 달 (보도)",
+     "text": "술을 넘어 유통으로",
+     "at": "+0.2",
+     "stamp": {
+      "text": "선언",
+      "at": "선언했다고"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    41
+   ],
+   "text": "두 번째 '혹'"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    42,
+    44
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "1992년",
+   "chars": [
+    {
+     "id": "jjh",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "happy",
+     "pose": "point"
+    }
+   ],
+   "props": [
+    {
+     "icon": "factory",
+     "x": 1500,
+     "y": 720,
+     "s": 0.7,
+     "at": "쿠어스와"
+    }
+   ],
+   "labels": [
+    {
+     "text": "진로쿠어스맥주 설립 (보도)",
+     "at": "진로쿠어스맥주를",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 90
+    },
+    {
+     "text": "1994년 그 맥주 = 카스 (보도)",
+     "at": "카스였다고",
+     "color": "red",
+     "x": 960,
+     "y": 380,
+     "size": 80
+    }
+   ],
+   "stamp": {
+    "text": "맥주까지",
+    "at": "카스였다고",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    45
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "소주 1등이 맥주까지",
+     "at": "넘본",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    46,
+    47
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     4100,
+     35000
+    ],
+    "labels": [
+     "1987년",
+     "1996년"
+    ],
+    "suffix": "억",
+    "title": "진로그룹 매출 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    48,
+    50
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "text": "19위",
+     "label": "재계 순위 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "building",
+     "text": "24개",
+     "label": "1996년 계열·방계 회사 (보도)",
+     "at": "24개였다고"
+    },
+    {
+     "name": "shopping",
+     "text": "백화점",
+     "label": "건설 · 화장품 · 광고 (보도)",
+     "at": "백화점과"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    51,
+    52
+   ],
+   "count": 26,
+   "emotion": "excited",
+   "set": "void",
+   "highlight": "jjh",
+   "at": "문어발식",
+   "labels": [
+    {
+     "text": "문어발식 확장 (보도)",
+     "at": "문어발식",
+     "color": "gold",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    53
+   ],
+   "who": "jjh",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "빚으로 지은 집",
+     "at": "빚으로",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    54,
+    55
+   ],
+   "value": {
+    "from": 0,
+    "to": 60000,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "1995년 진로인더스트리즈 부채비율 (보도)",
+   "icon": "warning",
+   "compare": {
+    "text": "자기 돈 1원에 빚 600원 (계산)",
+    "icon": "coins",
+    "at": "자기"
+   }
+  },
+  {
+   "kind": "walk",
+   "s": [
+    56
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "emp",
+     "emotion": "tired",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "소주로 번 돈 → 계열사로",
+     "at": "계열사를",
+     "color": "cream",
+     "x": 1350,
+     "y": 260,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    57,
+    58
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "1998년 9월 계열사 지원 (보도)",
+     "rows": [
+      [
+       "대여금",
+       "1조 3,262억"
+      ],
+      [
+       "지급보증",
+       "7,482억"
+      ]
+     ],
+     "text": "2조 1,952억",
+     "at": "+0.2",
+     "ring_at": "지급보증이"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    59
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "두꺼비가 번 돈",
+    "emotion": "tired",
+    "pose": "push",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "jjh",
+    "title": "그룹 전체의 빚",
+    "emotion": "worried",
+    "pose": "stressed",
+    "at": "떠받치는"
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    60,
+    61
+   ],
+   "time": "night",
+   "tag": "1997년",
+   "labels": [
+    {
+     "text": "외환위기",
+     "at": "외환위기가",
+     "color": "red",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "396억 원짜리 어음",
+   "sub": "3장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    62
+   ],
+   "who": "jjh",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "바닥난 자금 (보도)",
+     "at": "바닥을",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    63,
+    64
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "1997년 4월 21일 (DART)",
+     "text": "부도방지협약 정상화 대상 기업 선정",
+     "at": "+0.2",
+     "stamp": {
+      "text": "유예",
+      "at": "시간을"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    65
+   ],
+   "value": {
+    "from": 0,
+    "to": 4.3,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "그룹 자기자본비율 (보도)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "table",
+   "s": [
+    66,
+    67
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "1997년 4월 채권단 (보도)",
+     "rows": [
+      [
+       "계열 5개사 지원",
+       "804억"
+      ],
+      [
+       "회수 유예",
+       "7월까지"
+      ]
+     ],
+     "text": "시간 벌기",
+     "at": "+0.2",
+     "ring_at": "7월까지"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    68,
+    70
+   ],
+   "who": "jjh",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "어음 396억 원 부도 (보도)",
+     "at": "어음을",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 95
+    }
+   ],
+   "stamp": {
+    "text": "부도",
+    "at": "부도",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    71,
+    73
+   ],
+   "set": "office",
+   "era": "old",
+   "wall": "blue",
+   "time": "day",
+   "tag": "1997년 9월 · 서울지방법원",
+   "chars": [
+    {
+     "id": "jdg",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "화의 신청 (DART)",
+     "at": "화의를",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    },
+    {
+     "text": "경영권은 그대로, 빚만 다시",
+     "at": "경영권은",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    74,
+    75
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "1998년 3월 (DART)",
+     "text": "화의 인가",
+     "at": "+0.2",
+     "stamp": {
+      "text": "인가",
+      "at": "인가했다고"
+     }
+    },
+    {
+     "type": "newspaper",
+     "title": "같은 달 (보도)",
+     "text": "핵심 계열사 6개 법정관리",
+     "at": "핵심"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    76
+   ],
+   "text": "세 번째 '혹'"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    77,
+    78
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "1998년",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "props": [
+    {
+     "icon": "gift",
+     "x": 1400,
+     "y": 760,
+     "s": 0.7,
+     "at": "+0.3"
+    }
+   ],
+   "labels": [
+    {
+     "text": "참이슬 탄생 (회사 연혁)",
+     "at": "참이슬을",
+     "color": "gold",
+     "x": 1300,
+     "y": 250,
+     "size": 100
+    },
+    {
+     "text": "대나무 숯 여과",
+     "at": "대나무",
+     "color": "cream",
+     "x": 1300,
+     "y": 400,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    79
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "founder",
+    "title": "진로 = 참 진 + 이슬 로",
+    "emotion": "smile",
+    "pose": "present",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "emp",
+    "title": "참이슬",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "우리말로"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    80
+   ],
+   "count": 22,
+   "emotion": "happy",
+   "set": "street",
+   "labels": [
+    {
+     "text": "소주는 계속 팔렸다",
+     "at": "계속",
+     "color": "gold",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    81,
+    82
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1000,
+     17000
+    ],
+    "labels": [
+     "연평균 영업이익",
+     "남은 빚"
+    ],
+    "suffix": "억",
+    "title": "화의 뒤 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    83
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "label": "장사는 된다",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "빚이 너무 크다",
+     "at": "빚이"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    84,
+    85
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "왜 지키지 못했을까?",
+    "at": "장사가",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "채권자가 된 자문사",
+   "sub": "4장",
+   "hold": 1.6
+  },
+  {
+   "kind": "table",
+   "s": [
+    86,
+    87
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "부실 채권",
+     "rows": [
+      [
+       "외환위기 뒤",
+       "헐값 매물"
+      ]
+     ],
+     "text": "빚 문서",
+     "at": "+0.2",
+     "ring_at": "헐값에"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    88,
+    89
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "day",
+   "tag": "외환위기 뒤",
+   "chars": [
+    {
+     "id": "gs",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "골드만삭스",
+    "sub": "미국 투자은행",
+    "at": "골드만삭스였습니다"
+   },
+   "labels": [
+    {
+     "text": "자문사가 채권자로? (진로 측 주장, 보도)",
+     "at": "자문을",
+     "color": "red",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    90,
+    91
+   ],
+   "value": {
+    "from": 0,
+    "to": 5400,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "액면 4억 4,900만 달러 (블룸버그 인용 보도)",
+   "icon": "moneybag"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    92,
+    93
+   ],
+   "icons": [
+    {
+     "name": "moneybag",
+     "text": "1.9~2.4조",
+     "label": "골드만삭스 측이 본 진로 가치 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_down",
+     "text": "절반",
+     "label": "진로가 매긴 가치는 그 절반? (보도)",
+     "at": "절반에"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    94,
+    95
+   ],
+   "colors": [
+    "#D8E8F6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "jjh",
+    "title": "외자 1조 600억으로 버티기",
+    "emotion": "confident",
+    "pose": "explain",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "gs",
+    "title": "대주주를 위한 계획",
+    "emotion": "angry",
+    "pose": "arms_crossed",
+    "at": "반박했다고"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    96,
+    97
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "2003년 4월 3일 (DART)",
+     "text": "회사정리절차 개시 신청 = 법정관리",
+     "at": "+0.2",
+     "ring_at": "법정관리라고"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    98,
+    99
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "신청인: 채권자 세나 인베스트먼츠 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "골드만삭스 측 신청 (보도)",
+     "at": "언론은"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    100
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "tag": "2003년 5월 14일",
+   "chars": [
+    {
+     "id": "jdg",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "법정관리 개시 결정 (DART)",
+     "at": "개시를",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    }
+   ],
+   "stamp": {
+    "text": "개시",
+    "at": "결정합니다",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    101
+   ],
+   "text": "네 번째 '혹'"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    102,
+    103
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     64,
+     36
+    ],
+    "labels": [
+     "반대",
+     "그 밖"
+    ],
+    "suffix": "%",
+    "title": "법정관리 개시에 대한 채권자 (보도)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "그래도 법원은 개시",
+     "at": "그래도",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    104,
+    105
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "jjh",
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "창업 79년 만에 집안의 손을 떠나다 (계산)",
+     "at": "79년",
+     "color": "cream",
+     "x": 1350,
+     "y": 260,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    106,
+    108
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2003년 (보도)",
+     "text": "장진호 회장 사기대출 등 혐의 구속",
+     "at": "+0.2"
+    },
+    {
+     "type": "receipt",
+     "title": "2004년 선고 (보도)",
+     "rows": [
+      [
+       "징역",
+       "2년 6개월"
+      ],
+      [
+       "집행유예",
+       "5년"
+      ]
+     ],
+     "text": "유죄",
+     "at": "형량은"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    109,
+    110
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "영화 '소주전쟁' (2025년)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "영화는 각색 · 실제 사실과 다름",
+     "at": "각색된"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    111
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "2004년 4월 (DART)",
+     "text": "정리계획안 인가",
+     "at": "+0.2",
+     "stamp": {
+      "text": "인가",
+      "at": "인가했다고"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    112
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "새 주인을 찾는 매물",
+     "at": "매물이",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "맥주 회사의 3조 원 베팅",
+   "sub": "5장",
+   "hold": 1.6
+  },
+  {
+   "kind": "table",
+   "s": [
+    113,
+    114
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2004년 진로 (보도)",
+     "rows": [
+      [
+       "매출",
+       "6,900억"
+      ],
+      [
+       "영업이익",
+       "1,930억"
+      ]
+     ],
+     "text": "알짜",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    115,
+    116
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     55.3,
+     92.7
+    ],
+    "labels": [
+     "전국",
+     "수도권"
+    ],
+    "suffix": "%",
+    "title": "진로 소주 점유율 2004년 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    117
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "hips",
+   "labels": [
+    {
+     "text": "빚만 빼면 알짜",
+     "at": "빚만",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    118,
+    120
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2005년 4월 1일",
+   "chars": [
+    {
+     "id": "park",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "left"
+    },
+    {
+     "id": "emp",
+     "x": 1300,
+     "emotion": "nervous",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "우선협상대상자: 하이트맥주 컨소시엄 (DART)",
+     "at": "우선협상대상자로",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    },
+    {
+     "text": "1996년 맥주 1위 탈환 (회사 연혁)",
+     "at": "되찾은",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 75
+    }
+   ],
+   "stamp": {
+    "text": "맥주 1등 vs 소주 1등",
+    "at": "사려는",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    121,
+    122
+   ],
+   "who": "park",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "lower_third": {
+    "name": "박문덕",
+    "sub": "당시 하이트맥주 회장 (2000년 취임)",
+    "at": "박문덕"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    123,
+    124
+   ],
+   "hand": "park",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2005년 (DART)",
+     "text": "계약금 3,428억 → 8월 3일 인수대금 3조 4,288억 원 완납",
+     "at": "+0.2",
+     "stamp": {
+      "text": "완납",
+      "at": "모두"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    125
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "text": "3조 4,100억",
+     "label": "보도마다 다른 금액",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    126,
+    127
+   ],
+   "time": "day",
+   "tag": "2005년 9월 27일",
+   "labels": [
+    {
+     "text": "회사정리절차 종결 (DART)",
+     "at": "끝났다고",
+     "color": "lime",
+     "size": 100
+    },
+    {
+     "text": "부도 8년 만 (계산)",
+     "at": "8년",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    128
+   ],
+   "text": "다섯 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    129,
+    130
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "m1",
+    "title": "적정가 3조 원 (보도)",
+    "emotion": "calm",
+    "pose": "explain",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "park",
+    "title": "실제 3조 4,288억",
+    "emotion": "nervous",
+    "pose": "stressed",
+    "at": "4,000억"
+   },
+   "stamp": {
+    "text": "+4,000억 넘게 (계산)",
+    "at": "4,000억",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    131
+   ],
+   "who": "park",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "오래 남은 청구서",
+     "at": "청구서로",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    132,
+    133
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "재무적 투자자 약정 (보도)",
+     "text": "지분 되사 주기 3,545억 원 (2009년)",
+     "at": "+0.2",
+     "stamp": {
+      "text": "청구서",
+      "at": "3,545억"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    134
+   ],
+   "count": 18,
+   "emotion": "nervous",
+   "set": "void",
+   "labels": [
+    {
+     "text": "비싸게 샀다? (보도)",
+     "at": "비싸게",
+     "color": "red",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    135,
+    137
+   ],
+   "time": "day",
+   "tag": "2009~2011년",
+   "labels": [
+    {
+     "text": "2009년 10월 재상장 (보도)",
+     "at": "상장했다고",
+     "color": "lime",
+     "size": 95
+    },
+    {
+     "text": "2011년 9월 1일 합병 → 하이트진로 (DART)",
+     "at": "하이트진로가",
+     "color": "gold",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    138
+   ],
+   "value": {
+    "from": 0,
+    "to": 17279,
+    "suffix": "억 원+",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "합병 회사 연 매출 (보도)",
+   "icon": "building"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    139
+   ],
+   "colors": [
+    "#D8E8F6",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "park",
+    "title": "하이트",
+    "emotion": "confident",
+    "pose": "hips",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "founder",
+    "title": "진로",
+    "emotion": "sad",
+    "pose": "shrug",
+    "at": "맨"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    140,
+    141
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "point",
+   "bubble": {
+    "who": "m1",
+    "text": "제값을 했을까?",
+    "at": "제값을",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "돌아온 두꺼비",
+   "sub": "6장",
+   "hold": 1.6
+  },
+  {
+   "kind": "walk",
+   "s": [
+    142,
+    143
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "founder",
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "무대 뒤의 두꺼비",
+     "at": "무대",
+     "color": "cream",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    144
+   ],
+   "value": {
+    "from": 0,
+    "to": 200,
+    "suffix": "억 병",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "참이슬 누적 판매 · 2012년 (회사 연혁)",
+   "icon": "trophy"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    145,
+    147
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     18902,
+     18856
+    ],
+    "labels": [
+     "2016년",
+     "2018년"
+    ],
+    "suffix": "억",
+    "title": "연결 매출 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "제자리걸음",
+     "at": "제자리걸음이었습니다",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    148
+   ],
+   "who": "park",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "2018년 영업이익 904억 (DART)",
+     "at": "904억",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    149
+   ],
+   "value": {
+    "from": 0,
+    "to": 16600,
+    "suffix": "원",
+    "at": "+0.3"
+   },
+   "caption": "2018년 마지막 거래일 주가 (네이버 증권)",
+   "icon": "calendar"
+  },
+  {
+   "kind": "table",
+   "s": [
+    150,
+    152
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2019년 카드 1 (보도)",
+     "text": "새 맥주 테라 · 101일 만에 1억 병+",
+     "at": "+0.2",
+     "ring_at": "101일"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    153,
+    155
+   ],
+   "set": "street",
+   "shop": "진로",
+   "time": "day",
+   "tag": "2019년 4월",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 640,
+     "emotion": "excited",
+     "pose": "point"
+    },
+    {
+     "id": "emp",
+     "x": 1280,
+     "emotion": "happy",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "카드 2: 두꺼비의 귀환",
+     "at": "두꺼비",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    },
+    {
+     "text": "진로이즈백 · 뉴트로 (보도)",
+     "at": "뉴트로",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 80
+    }
+   ],
+   "stamp": {
+    "text": "귀환",
+    "at": "진로이즈백이라고",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    156
+   ],
+   "text": "여섯 번째 '혹'"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    157,
+    158
+   ],
+   "value": {
+    "from": 0,
+    "to": 1104,
+    "suffix": "만 병",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "출시 72일 만 (보도)",
+   "icon": "gift",
+   "compare": {
+    "text": "1년 목표 1,000만 병을 두 달여 만에",
+    "icon": "target",
+    "at": "목표였던"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    159,
+    160
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1104,
+     10053
+    ],
+    "labels": [
+     "72일",
+     "7개월"
+    ],
+    "suffix": "만 병",
+    "title": "진로 누적 판매 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    161
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "m1",
+    "title": "30~40대: 추억",
+    "emotion": "smile",
+    "pose": "hold",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "cust",
+    "title": "젊은 층: 새로움",
+    "emotion": "excited",
+    "pose": "point",
+    "at": "젊은"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    162,
+    163
+   ],
+   "count": 28,
+   "emotion": "excited",
+   "set": "street",
+   "labels": [
+    {
+     "text": "병 밖으로 나온 두꺼비",
+     "at": "뛰쳐나왔습니다",
+     "color": "gold",
+     "size": 100
+    },
+    {
+     "text": "굿즈 · 글로벌 모델 광고 (DART)",
+     "at": "굿즈와",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    164,
+    165
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     66.1,
+     14.9
+    ],
+    "labels": [
+     "하이트진로",
+     "2위 회사"
+    ],
+    "suffix": "%",
+    "title": "2022년 소주 내수 점유율 (보도)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    166
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "숫자도 따라왔다",
+     "at": "따라왔습니다",
+     "color": "green",
+     "x": 600,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    167,
+    168
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2020년 연결 (DART)",
+     "rows": [
+      [
+       "매출",
+       "2조 2,563억"
+      ],
+      [
+       "영업이익",
+       "1,985억"
+      ]
+     ],
+     "text": "2배+",
+     "at": "+0.2",
+     "ring_at": "두"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    169,
+    171
+   ],
+   "value": {
+    "from": 16600,
+    "to": 47050,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2020년 6월 장중 고점 (네이버 증권 월봉)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "세 배 가까이 (계산)",
+    "icon": "trophy",
+    "at": "세"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    172
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "teal",
+   "time": "day",
+   "chars": [
+    {
+     "id": "founder",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "다시 일어선 두꺼비?",
+     "at": "일으킨",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "줄지 않은 배당, 줄어든 이익",
+   "sub": "7장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    173
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "다시 무거워진 숫자",
+     "at": "무거워집니다",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    174,
+    176
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     22563,
+     22029,
+     24976
+    ],
+    "labels": [
+     "2020",
+     "2021",
+     "2022"
+    ],
+    "suffix": "억",
+    "title": "연결 매출 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "2023년 영업이익 1,239억 (DART)",
+     "at": "1,239억",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    177,
+    179
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "text": "2조 5,992억",
+     "label": "2024년 매출 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "trophy",
+     "text": "최대",
+     "label": "최근 10년 매출 (DART 계산)",
+     "at": "10년"
+    },
+    {
+     "name": "coins",
+     "text": "2,081억",
+     "label": "2024년 영업이익 (DART)",
+     "at": "2,081억"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    180
+   ],
+   "time": "night",
+   "tag": "2025년",
+   "labels": [
+    {
+     "text": "꺾인 숫자",
+     "at": "꺾입니다",
+     "color": "red",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    181,
+    183
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2025년 연결 (DART)",
+     "rows": [
+      [
+       "매출",
+       "2조 4,986억 -3.9%"
+      ],
+      [
+       "영업이익",
+       "1,723억 -17.2%"
+      ],
+      [
+       "순이익",
+       "411억 -57.1%"
+      ]
+     ],
+     "text": "급감",
+     "at": "+0.2",
+     "ring_at": "순이익은"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    184,
+    185
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "무형자산 손상 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_down",
+     "label": "고물가 · 소비 위축 · 가볍게 마시기 (DART)",
+     "at": "고물가와"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    186
+   ],
+   "text": "일곱 번째 '혹'"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    187
+   ],
+   "who": "ceo2",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "hips",
+   "labels": [
+    {
+     "text": "배당은 그대로",
+     "at": "줄지",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    188,
+    190
+   ],
+   "value": {
+    "from": 0,
+    "to": 117.9,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2025년 배당성향 (DART)",
+   "icon": "coins",
+   "compare": {
+    "text": "주당 700원 · 총 489억 원 (DART)",
+    "icon": "moneybag",
+    "at": "700원"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    191,
+    192
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     50.86,
+     49.14
+    ],
+    "labels": [
+     "하이트진로홀딩스",
+     "그 밖의 주주"
+    ],
+    "suffix": "%",
+    "title": "보통주 지분 (DART)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "배당 절반가량 → 지주회사 (계산)",
+     "at": "절반가량은",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    193,
+    195
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2025년 12월 30일",
+   "chars": [
+    {
+     "id": "ceo2",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    }
+   ],
+   "lower_third": {
+    "name": "장인섭",
+    "sub": "새 대표이사 (DART)",
+    "at": "장인섭"
+   },
+   "labels": [
+    {
+     "text": "내부 출신 부사장 (DART)",
+     "at": "내부",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 95
+    }
+   ],
+   "stamp": {
+    "text": "대표 교체",
+    "at": "물러나고",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    196,
+    198
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "label": "2026년 8월 테라 스파클링 품귀 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "trophy",
+     "text": "8억 병+",
+     "label": "켈리 누적 · 2026년 9월까지 (DART)",
+     "at": "켈리는"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    199,
+    200
+   ],
+   "value": {
+    "from": 25,
+    "to": 15.7,
+    "suffix": "도",
+    "at": "+0.3",
+    "color": "sky"
+   },
+   "caption": "2026년 6월 참이슬 도수 (DART)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "table",
+   "s": [
+    201,
+    203
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "생산중단 공시 2026.9.9 (DART)",
+     "text": "익산공장 생산 종료 · 10월 16일 · 전주공장으로 이전",
+     "at": "+0.2",
+     "stamp": {
+      "text": "1.68%",
+      "at": "1.68%"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    204
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "emp",
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "주가도 같은 길",
+     "at": "주가도",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    205,
+    206
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     47050,
+     13830
+    ],
+    "labels": [
+     "2020년 6월 고점",
+     "2026년 6월 저점"
+    ],
+    "suffix": "원",
+    "title": "장중 주가 (네이버 증권)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-70% 넘게 (계산)",
+     "at": "70%",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "1만 6,710원에 걸린 변수",
+   "sub": "8장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    207
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "지금 주가에 걸린 변수",
+     "at": "변수입니다",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    208,
+    209
+   ],
+   "value": {
+    "from": 0,
+    "to": 16710,
+    "suffix": "원",
+    "at": "+0.3"
+   },
+   "caption": "2026년 12월 8일 종가 (네이버 증권)",
+   "icon": "calendar",
+   "compare": {
+    "text": "2018년 말 1만 6,600원과 거의 같은 값",
+    "icon": "hourglass",
+    "at": "두꺼비가"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    210,
+    212
+   ],
+   "icons": [
+    {
+     "name": "chart_down",
+     "text": "-64%",
+     "label": "고점 4만 7,050원 대비 (계산)",
+     "at": "+0.2"
+    },
+    {
+     "name": "building",
+     "text": "1.17조",
+     "label": "시가총액 (네이버 증권 · 계산)",
+     "at": "시가총액은"
+    },
+    {
+     "name": "chart_up",
+     "text": "1만 9,300원",
+     "label": "52주 최고가 (네이버 증권)",
+     "at": "52주"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    213
+   ],
+   "text": "여덟 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    214,
+    215
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "park",
+    "title": "2005년 진로 인수 3조 4,288억",
+    "emotion": "confident",
+    "pose": "present",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "ceo2",
+    "title": "지금 회사 전체 약 1조 1,700억",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "3분의"
+   },
+   "stamp": {
+    "text": "3분의 1 남짓 (계산)",
+    "at": "3분의",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    216,
+    219
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 3분기 연결 (DART)",
+     "rows": [
+      [
+       "매출",
+       "6,324억 -5.5%"
+      ],
+      [
+       "영업이익",
+       "577억 +6.2%"
+      ],
+      [
+       "순이익",
+       "287억 -15.5%"
+      ]
+     ],
+     "text": "3분기",
+     "at": "+0.2",
+     "ring_at": "순이익은"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    220,
+    222
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "분기보고서 숫자 사용 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "coins",
+     "text": "1,786억",
+     "label": "1~9월 영업이익 (DART)",
+     "at": "1월부터"
+    },
+    {
+     "name": "target",
+     "text": "8.63%",
+     "label": "외국인 지분율 · PBR 약 1배 (네이버)",
+     "at": "외국인"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    223,
+    225
+   ],
+   "number": 1,
+   "text": "다음 실적",
+   "who": "m1",
+   "emotion": "thinking",
+   "badge": "gold"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    226,
+    227
+   ],
+   "value": {
+    "from": 0,
+    "to": 92,
+    "suffix": "억 원 손실",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2025년 4분기 영업손익 (DART 계산)",
+   "icon": "calendar"
+  },
+  {
+   "kind": "list",
+   "s": [
+    228
+   ],
+   "number": 2,
+   "text": "배당 700원",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "sky"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    229,
+    230
+   ],
+   "value": {
+    "from": 0,
+    "to": 4.2,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "배당 700원 ÷ 1만 6,710원 (계산)",
+   "icon": "coins"
+  },
+  {
+   "kind": "list",
+   "s": [
+    231,
+    232
+   ],
+   "number": 3,
+   "text": "베트남 공장",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    233,
+    234
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "국내는 덜 마시는 시대",
+     "at": "+0.2"
+    },
+    {
+     "name": "calendar",
+     "top": "출자 마감",
+     "text": "26.12.31",
+     "label": "베트남 법인 · 한 해 연기 (DART)",
+     "at": "베트남"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    235
+   ],
+   "text": "체크할 숫자 3"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    236
+   ],
+   "value": {
+    "from": 0,
+    "to": 92,
+    "suffix": "억 원 손실",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "① 작년 4분기 영업손익 → 올해는? (DART 계산)",
+   "icon": "target"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    237
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "700원",
+     "label": "② 주당 배당 유지 여부 (DART)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    238
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "③ 기업가치 제고 계획 (DART)",
+     "text": "베트남 생산공장 2026년 말 가동 예정",
+     "at": "+0.2",
+     "ring_at": "베트남"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    239
+   ],
+   "places": [
+    {
+     "name": "1924 평남 용강 술도가",
+     "x": 520,
+     "y": 600
+    },
+    {
+     "name": "지금 · 두꺼비의 다음 길",
+     "x": 1350,
+     "y": 520
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    240,
+    241
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "calm",
+   "pose": "explain",
+   "stamp": {
+    "text": "소주 밖의 빚",
+    "at": "무너뜨린",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    242,
+    245
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "emp",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "cust",
+    "caption": "다시 돌아온 그 두꺼비"
+   }
+  }
+ ]
+}
