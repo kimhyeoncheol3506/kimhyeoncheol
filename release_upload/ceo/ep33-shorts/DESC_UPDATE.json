@@ -1,0 +1,18 @@
+{
+ "request": "B-130",
+ "approved": "2026-12-08 사용자 승인(종합관리)",
+ "action": "description_first_line_only",
+ "video_id": "PttobeP0-4c",
+ "new_first_line": "풀버전: https://youtu.be/vTUWJE7pPAc",
+ "main_id": "vTUWJE7pPAc",
+ "keep_unchanged": [
+  "영상",
+  "제목",
+  "썸네일",
+  "공개 상태",
+  "설명 둘째 줄부터",
+  "태그"
+ ],
+ "how": "유튜브에 올라간 설명의 첫 줄만 new_first_line 으로 바꾼다. 나머지는 그대로. 영상 다시 올리지 않음.",
+ "result": "PC 처리 대기"
+}
