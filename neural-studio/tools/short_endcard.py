@@ -32,7 +32,7 @@ def card_search(name):
     """34편부터 (2026-12-03 현철님): 설명 링크는 쇼츠에서 잘 안 눌린다 → 본편 제목을 그대로 크게 + '채널에서 검색'.
     12/04 현철님(9일차): 맨 위 줄 '구독하면 다음 편 알림' + 본편 제목. 12/08: 제목이 길면 너비에 맞춰 여러 줄(최대 3줄).
     Black Han Sans 에는 '…'·'·' 글자가 없어 공백으로 바꿔 쓴다."""
-    name = re.sub(r"\s+", " ", name.replace("...", " ").replace("…", " ").replace("·", " ")).strip()
+    name = re.sub(r"\s+", " ", name.replace("'", "").replace("...", " ").replace("…", " ").replace("·", " ")).strip()
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     def lines_for(sz):
         f = ImageFont.truetype(FONT, sz); out, cur = [], ""
