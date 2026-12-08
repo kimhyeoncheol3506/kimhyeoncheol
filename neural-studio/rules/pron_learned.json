@@ -3454,10 +3454,10 @@
   ]
  },
  "다섯": {
-  "count": 7,
-  "heard": "어떤",
+  "count": 11,
+  "heard": "서",
   "say": "다섣",
-  "sentences": 7,
+  "sentences": 8,
   "status": "auto",
   "updated": "2026-12-08",
   "voices": [
@@ -7953,10 +7953,10 @@
   ]
  },
  "빚을": {
-  "count": 3,
+  "count": 4,
   "heard": "에b를",
   "say": "비즐",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-08",
   "voices": [
@@ -12793,7 +12793,7 @@
   ]
  },
  "원이었습니다": {
-  "count": 115,
+  "count": 121,
   "heard": "였",
   "say": "워니얻씀니다",
   "sentences": 70,
@@ -12804,7 +12804,7 @@
   ]
  },
  "원입니다": {
-  "count": 65,
+  "count": 68,
   "heard": "",
   "say": "워님니다",
   "sentences": 37,
@@ -16599,7 +16599,7 @@
   ]
  },
  "증권사": {
-  "count": 28,
+  "count": 34,
   "heard": "",
   "say": "증꿘사",
   "sentences": 27,
@@ -16654,7 +16654,7 @@
   ]
  },
  "지금": {
-  "count": 10,
+  "count": 14,
   "heard": "",
   "say": null,
   "sentences": 10,
@@ -17600,7 +17600,7 @@
   ]
  },
  "천삼백삼십구": {
-  "count": 2,
+  "count": 8,
   "heard": "",
   "say": "천삼백쌈십꾸",
   "sentences": 2,
@@ -17615,6 +17615,17 @@
   "heard": "백십",
   "say": "천삼배귝",
   "sentences": 3,
+  "status": "auto",
+  "updated": "2026-12-08",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "천삼백이십일": {
+  "count": 3,
+  "heard": "십",
+  "say": "천삼배기시빌",
+  "sentences": 2,
   "status": "auto",
   "updated": "2026-12-08",
   "voices": [
@@ -20757,7 +20768,7 @@
   ]
  },
  "환율": {
-  "count": 12,
+  "count": 15,
   "heard": "한",
   "say": "화뉼",
   "sentences": 12,
