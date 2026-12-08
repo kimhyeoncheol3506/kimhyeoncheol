@@ -1,0 +1,101 @@
+{
+ "total": 480.91,
+ "sections": [
+  {
+   "id": "sc00",
+   "name": "결론: 1위 방어",
+   "kind": "calc",
+   "start": 0.0
+  },
+  {
+   "id": "sc01",
+   "name": "자료와 순위 기준",
+   "kind": "title",
+   "start": 30.54
+  },
+  {
+   "id": "sc02",
+   "name": "5위 · 광어",
+   "kind": "trick",
+   "start": 63.41
+  },
+  {
+   "id": "sc03",
+   "name": "4위 · 부시리",
+   "kind": "trick",
+   "start": 96.27
+  },
+  {
+   "id": "sc04",
+   "name": "3위 · 참숭어",
+   "kind": "trick",
+   "start": 127.27
+  },
+  {
+   "id": "sc05",
+   "name": "2위 · 점성어",
+   "kind": "trick",
+   "start": 160.29
+  },
+  {
+   "id": "sc06",
+   "name": "1위 · 방어",
+   "kind": "trick",
+   "start": 193.33
+  },
+  {
+   "id": "sc07",
+   "name": "방어 하루하루",
+   "kind": "flow",
+   "start": 238.03
+  },
+  {
+   "id": "sc08",
+   "name": "최근 4주 흐름",
+   "kind": "table",
+   "start": 263.66
+  },
+  {
+   "id": "sc09",
+   "name": "작년 같은 무렵과 비교",
+   "kind": "table",
+   "start": 291.82
+  },
+  {
+   "id": "sc10",
+   "name": "회 1인분 값으로 바꾸면",
+   "kind": "table",
+   "start": 318.91
+  },
+  {
+   "id": "sc11",
+   "name": "반대로 안 싸진 회",
+   "kind": "calc",
+   "start": 351.04
+  },
+  {
+   "id": "sc12",
+   "name": "고르는 법 한 줄",
+   "kind": "calc",
+   "start": 369.96
+  },
+  {
+   "id": "sc13",
+   "name": "요약표",
+   "kind": "table",
+   "start": 389.49
+  },
+  {
+   "id": "sc14",
+   "name": "자주 묻는 질문",
+   "kind": "faq",
+   "start": 406.32
+  },
+  {
+   "id": "sc15",
+   "name": "마무리",
+   "kind": "outro",
+   "start": 438.08
+  }
+ ]
+}

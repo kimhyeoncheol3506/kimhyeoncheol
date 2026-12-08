@@ -1,0 +1,756 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 243 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/sc02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/sc03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/sc04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/sc05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/sc06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 18
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 26.717,
+        "selector": "#sc00-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc00.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 26.717,
+        "lastSeen": 26.717,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.717
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 80.152,
+        "selector": "#sc02-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc02.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 80.152,
+        "lastSeen": 80.152,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          80.152
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 133.587,
+        "selector": "#sc04-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc04.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 133.587,
+        "lastSeen": 133.587,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          133.587
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 187.022,
+        "selector": "#sc05-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc05.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 187.022,
+        "lastSeen": 187.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          187.022
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 240.457,
+        "selector": "#sc07-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc07.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 240.457,
+        "lastSeen": 240.457,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          240.457
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 293.891,
+        "selector": "#sc09-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc09.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 293.891,
+        "lastSeen": 293.891,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          293.891
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 347.326,
+        "selector": "#sc10-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc10.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 347.326,
+        "lastSeen": 347.326,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          347.326
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 400.761,
+        "selector": "#sc13-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc13.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 400.761,
+        "lastSeen": 400.761,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          400.761
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 454.196,
+        "selector": "#sc15-zoomwrap > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1627.82,
+          "top": -68.93,
+          "right": 1992.18,
+          "bottom": 212.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "containerSelector": "#root",
+        "text": "RANKING",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 72.18,
+          "top": 68.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc15.html",
+        "bbox": {
+          "x": 1627.82,
+          "y": -68.93,
+          "width": 364.37,
+          "height": 281.86
+        },
+        "firstSeen": 454.196,
+        "lastSeen": 454.196,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          454.196
+        ]
+      }
+    ],
+    "duration": 480.913,
+    "samples": [
+      26.717,
+      80.152,
+      133.587,
+      187.022,
+      240.457,
+      293.891,
+      347.326,
+      400.761,
+      454.196
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.15:1; WCAG AA requires 3:1.",
+        "text": "RANKING",
+        "fg": "rgb(26,18,0)",
+        "bg": "rgb(24,33,46)",
+        "ratio": 1.15,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(111,106,95)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc00.html",
+        "bbox": {
+          "x": 1627.815185546875,
+          "y": -68.92815399169922,
+          "width": 364.36962890625,
+          "height": 281.8562927246094
+        },
+        "time": 26.717,
+        "times": [
+          26.717
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.15:1; WCAG AA requires 3:1.",
+        "text": "RANKING",
+        "fg": "rgb(26,18,0)",
+        "bg": "rgb(24,33,46)",
+        "ratio": 1.15,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(111,106,95)",
+        "large": true,
+        "selector": "div > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc04.html",
+        "bbox": {
+          "x": 1627.815185546875,
+          "y": -68.92815399169922,
+          "width": 364.36962890625,
+          "height": 281.8562927246094
+        },
+        "time": 133.587,
+        "times": [
+          133.587
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.15:1; WCAG AA requires 3:1.",
+        "text": "RANKING",
+        "fg": "rgb(26,18,0)",
+        "bg": "rgb(24,33,46)",
+        "ratio": 1.15,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(111,106,95)",
+        "large": true,
+        "selector": "div > div:nth-of-type(8) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc07.html",
+        "bbox": {
+          "x": 1627.815185546875,
+          "y": -68.92815399169922,
+          "width": 364.36962890625,
+          "height": 281.8562927246094
+        },
+        "time": 240.457,
+        "times": [
+          240.457
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.15:1; WCAG AA requires 3:1.",
+        "text": "RANKING",
+        "fg": "rgb(26,18,0)",
+        "bg": "rgb(24,33,46)",
+        "ratio": 1.15,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(111,106,95)",
+        "large": true,
+        "selector": "div > div:nth-of-type(11) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc10.html",
+        "bbox": {
+          "x": 1627.815185546875,
+          "y": -68.92815399169922,
+          "width": 364.36962890625,
+          "height": 281.8562927246094
+        },
+        "time": 347.326,
+        "times": [
+          347.326
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.15:1; WCAG AA requires 3:1.",
+        "text": "RANKING",
+        "fg": "rgb(26,18,0)",
+        "bg": "rgb(24,33,46)",
+        "ratio": 1.15,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(111,106,95)",
+        "large": true,
+        "selector": "div > div:nth-of-type(16) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc15.html",
+        "bbox": {
+          "x": 1627.815185546875,
+          "y": -68.92815399169922,
+          "width": 364.36962890625,
+          "height": 281.8562927246094
+        },
+        "time": 454.196,
+        "times": [
+          454.196
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      26.717,
+      133.587,
+      240.457,
+      347.326,
+      454.196
+    ],
+    "checked": 72,
+    "passed": 67
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 9.85 s (468.07–477.91 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 468.067,
+        "seconds": 9.846,
+        "floorSeconds": 3,
+        "until": 477.913
+      }
+    ],
+    "enabled": true,
+    "step": 0.8029999999999973,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "24b41739-137a-4119-8c0f-918640110335",
+    "revision": null,
+    "report": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/.hyperframes/artifacts/checks/24b41739-137a-4119-8c0f-918640110335.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.8.214",
+    "latestVersion": "0.10.7",
+    "updateAvailable": true
+  }
+}

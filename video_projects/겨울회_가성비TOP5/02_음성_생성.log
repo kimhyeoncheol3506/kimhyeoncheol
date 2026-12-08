@@ -13,3 +13,193 @@ SoX could not be found!
     If you do (or think that you should) have SoX, double-check your
     path variables.
     
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/7] 00_00 63s  방어, 킬로그램당 만 육천이백 원. 한 달 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/7] 00_01 40s  십일월 첫 주엔 이만 이천구백 원이었어요. 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/7] 00_02 43s  회 일 인분, 이백 그램으로 바꾸면 도매 원
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/7] 00_03 66s  한 주 평균 경매 물량은 십일월 첫 주보다 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/7] 00_04 33s  이 위는 점성어, 킬로그램당 삼십 퍼센트 내
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/7] 00_05 51s  도매 경락가, 지난 경매 기록이라 이번 주는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/7] 00_06 19s  여러분은 요즘 어떤 회가 당기세요?
+여의도남자: 80문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/80] 00_00 48s  요즘 노량진에서 가장 싸진 회, 일 위는 방
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/80] 00_01 30s  십일월 첫 주보다 육천칠백 원, 이십구 퍼센
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/80] 00_02 45s  회 일 인분, 이백 그램으로 바꾸면 도매 원
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/80] 00_03 47s  오늘은 이렇게 킬로그램당 갑씨 가장 많이 내
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/80] 00_04 37s  모두 도매 경락가라 가게 값과는 다르다는 점
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/80] 01_00 34s  가격은 노량진수산주식회사 어종별 경락시세 일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/80] 01_01 36s  킬로그램 단위로 경매된 살아 있는 생선 중,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/80] 01_02 31s  십일월 첫 주와 최근 두 주를, 같은 산지와
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/80] 01_03 47s  물량이 적으면 갑씨 쉽게 출렁여서, 두 기간
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/80] 01_04 23s  순위는 킬로그램당 내린 금액이 큰 순서입니다
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/80] 01_05 42s  경락가는 도매 낙찰가라 가게 값과 다르고, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/80] 02_00 15s  다섯 번째, 광어입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/80] 02_01 39s  십일월 첫 주 이만 팔천구백 원에서 최근 두
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/80] 02_02 49s  일 퍼센트, 사실상 제자리죠. 오 위부터는 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/80] 02_03 57s  회 일 인분으로 바꾸면 약 만 오천 원. 광
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/80] 02_04 46s  작년 같은 무렵과 비교하면 오히려 이십삼 퍼
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/80] 03_00 40s  네 번째, 부시리입니다. 방어와 닮아서 가치
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/80] 03_01 42s  십일월 첫 주 팔천삼백 원에서 최근 두 주 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/80] 03_02 41s  회 수율은 방어보다 낮게 나온 조사가 많아서
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/80] 03_03 33s  킬로그램당 갑씨 워낙 낮아서, 방어 일 인분
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/80] 03_04 37s  작년 같은 무렵보다는 이십사 퍼센트 높고, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/80] 04_00 17s  세 번째, 참숭어입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/80] 04_01 42s  십일월 첫 주 구천오백 원에서 최근 두 주 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/80] 04_02 28s  킬로그램당 만 원이 안 되는, 값싼 겨울 횟
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/80] 04_03 37s  참숭어는 회 수율 공개 자료를 찾지 못해서,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/80] 04_04 60s  한 주 평균 경매 물량은 사천칠백사십육 킬로
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/80] 04_05 25s  작년 같은 무렵과 비교하면 사 퍼센트 낮은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/80] 05_00 34s  두 번째, 점성어입니다. 꼬리 쪽 검은 점 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/80] 05_01 37s  십일월 첫 주 구천육백 원에서 최근 두 주 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/80] 05_02 37s  비율로는 삼십 퍼센트. 방어와 거의 같은, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/80] 05_03 36s  점성어도 공개된 회 수율 자료가 없어, 일 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/80] 05_04 29s  이번 비교 기간 경매 물량은 모두 중국산이었
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/80] 05_05 32s  작년 같은 무렵보다도 삼십오 퍼센트 낮아서,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/80] 06_00 21s  대망의 첫 번째, 방어입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/80] 06_01 42s  십일월 첫 주 이만 이천구백 원에서 최근 두
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/80] 06_02 28s  두 번째 점성어보다 내린 금액이 두 배 넘게
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/80] 06_03 52s  회 수율을 조사값 중 가장 낮은 사십 점 칠
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/80] 06_04 72s  한 주 평균 경매 물량은 삼만 삼천오백구십이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/80] 06_05 51s  최근 두 주 방어 경매 물량의 칠십이 퍼센트
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/80] 06_06 27s  작년 같은 무렵과 비교해도 이십육 퍼센트 낮
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[41/80] 07_00 44s  방어는 하루하루 흐름도 볼게요. 가장 많이 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[42/80] 07_01 34s  십일월 중순까지는 이만 원대를 오갔는데, 셋
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[43/80] 07_02 36s  가장 낮았던 날은 십일월 이십오일, 킬로그램
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[44/80] 07_03 51s  십이월 들어서는 만 팔천이백 원까지 조금 올
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[45/80] 08_00 24s  한 주씩 쪼개서 최근 네 주 흐름도 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[46/80] 08_01 40s  방어는 십일월 둘째 주까지만 해도 오히려 올
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[47/80] 08_02 27s  점성어와 참숭어는 네 주 내내 십일월 첫 주
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[48/80] 08_03 39s  부시리는 주마다 출렁임이 커서, 한 주 값만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[49/80] 08_04 34s  광어는 셋째 주 칠 퍼센트 내린 걸 빼면, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[50/80] 08_05 38s  마지막 칸은 이번 주 사흘치라, 주말 경매가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[51/80] 09_00 22s  작년 이맘때와도 비교해 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[52/80] 09_01 45s  방어는 작년 이만 이천삼백 원에서 올해 만 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[53/80] 09_02 22s  점성어와 참숭어도 작년보다 낮습니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[54/80] 09_03 66s  반대로 부시리는 이십사 퍼센트, 광어는 이십
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[55/80] 09_04 33s  한 달 새 싸진 것과, 작년보다 싼 것이 꼭
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[56/80] 10_00 30s  이제 킬로그램당 갑쓸 회 일 인분 값으로 바
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[57/80] 10_01 50s  생선을 사면 머리와 뼈, 껍질이 빠지고, 회
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[58/80] 10_02 48s  수율은 일본 도쿄도 중앙도매시장의 공개 조사
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[59/80] 10_03 46s  계산해 보면 방어 일 인분은 약 팔천 원, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[60/80] 10_04 41s  일본 시장의 손질 방식으로 잰 갑씨라, 우리
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[61/80] 11_00 30s  반대로, 같은 기간 거의 안 싸진 회도 있어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[62/80] 11_01 33s  참돔은 이만 삼백 원에서 이만 백 원으로 거
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[63/80] 11_02 32s  감성돔은 일 퍼센트, 농어는 삼 퍼센트 오히
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[64/80] 11_03 41s  연말 모임에 이 생선들을 고른다면, 한 달 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[65/80] 12_00 44s  고르는 법은 한 줄로 줄일게요. 킬로그램당 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[66/80] 12_01 42s  수율이 낮은 생선은 킬로그램당 싸 보여도, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[67/80] 12_02 48s  지금은 광어 일 인분이 약 만 오천 원, 방
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[68/80] 13_00 27s  마지막으로 한 장으로 정리합니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[69/80] 13_01 36s  일 위 방어 만 육천이백 원, 이 위 점성어
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[70/80] 13_02 43s  삼 위 참숭어 팔천 원, 사 위 부시리 칠천
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[71/80] 13_03 21s  모두 킬로그램당 도매 경락가예요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[72/80] 14_00 21s  자주 받을 만한 질문 세 가지입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[73/80] 14_01 68s  첫째, 경락가가 내리면 횟집 값도 내리나요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[74/80] 14_02 63s  둘째, 왜 한 주가 아니라 최근 두 주인가요
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[75/80] 14_03 62s  셋째, 다음 주에도 쌀까요? 지난 경매 기록
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[76/80] 15_00 18s  다시 한 번 말씀드려요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[77/80] 15_01 66s  오늘 금액은 모두 노량진 도매 경락가로 가게
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[78/80] 15_02 54s  제 생각에는 지금 회를 고른다면 방어가 값으
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[79/80] 15_03 37s  매주 토요일 노량진 주간 시세에서 이번 주 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[80/80] 15_04 39s  여러분은 요즘 어떤 회가 제일 당기세요? 댓
+VOICE_DONE
