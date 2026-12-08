@@ -3,6 +3,7 @@
 사용: python3 tools/short_endcard.py <편번호> <회사명>
 - release_upload/ceo/epN-shorts 조각을 git 객체에서 이어 붙여 sha 확인 → 마지막 2초에 불투명 안내판을 덮어 다시 인코딩(소리는 그대로 복사).
 - 예전 안내판(70,760~1010,1160)을 완전히 덮는 같은 자리·불투명 판. 조각·sha256 을 새로 쓴다. READY 는 만들지 않는다."""
+import re
 import sys, os, json, hashlib, subprocess, glob
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -29,10 +30,22 @@ def card(company):
 
 def card_search(name):
     """34편부터 (2026-12-03 현철님): 설명 링크는 쇼츠에서 잘 안 눌린다 → 본편 제목을 그대로 크게 + '채널에서 검색'.
-    12/04 현철님(9일차): 쇼츠 조회는 많은데 구독이 0 → 맨 위 줄을 '구독하면 다음 편 알림'으로 바꾸고 본편 제목을 그 아래에.
-    name = 본편 제목의 검색어 부분(예: '프로스펙스 몰락의 전말')."""
+    12/04 현철님(9일차): 맨 위 줄 '구독하면 다음 편 알림' + 본편 제목. 12/08: 제목이 길면 너비에 맞춰 여러 줄(최대 3줄).
+    Black Han Sans 에는 '…'·'·' 글자가 없어 공백으로 바꿔 쓴다."""
+    name = re.sub(r"\s+", " ", name.replace("...", " ").replace("…", " ").replace("·", " ")).strip()
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((50, 700, 1030, 1250), 40, fill=(217, 119, 87, 255))
+    def lines_for(sz):
+        f = ImageFont.truetype(FONT, sz); out, cur = [], ""
+        for w in name.split(" "):
+            t = (cur + " " + w).strip()
+            if d.textlength(f"'{t}'", font=f) <= 900 or not cur: cur = t
+            else: out.append(cur); cur = w
+        return out + [cur]
+    sz = 96
+    while sz > 52 and len(lines_for(sz)) > (1 if sz >= 88 else 3): sz -= 4
+    L = lines_for(sz); lh = int(sz * 1.18)
+    top = 700; h = 560 + lh * (len(L) - 1)
+    d.rounded_rectangle((50, top, 1030, top + h), 40, fill=(217, 119, 87, 255))
     def outlined(t, y, sz, maxw=920, col=(255, 255, 255, 255)):
         while True:
             f = ImageFont.truetype(FONT, sz)
@@ -41,12 +54,16 @@ def card_search(name):
         w = d.textlength(t, font=f)
         m = Image.new("L", im.size, 0); ImageDraw.Draw(m).text(((1080 - w) / 2, y), t, font=f, fill=255)
         im.paste((0, 0, 0, 255), (0, 0), m.filter(ImageFilter.MaxFilter(11))); im.paste(col, (0, 0), m)
-    outlined("구독하면 다음 편 알림", 735, 92)
-    outlined("본편 제목", 865, 52)
-    outlined(f"'{name}'", 935, 96, col=(255, 228, 92, 255))
-    outlined("채널에서 검색", 1065, 80)
+    outlined("구독하면 다음 편 알림", top + 35, 92)
+    outlined("본편 제목", top + 160, 52)
+    y = top + 235
+    for i, t in enumerate(L):
+        t = ("'" if i == 0 else "") + t + ("'" if i == len(L) - 1 else "")
+        outlined(t, y, sz, maxw=940, col=(255, 228, 92, 255)); y += lh
+    y += 30
+    outlined("채널에서 검색", y, 80)
     f = ImageFont.truetype(FONT2, 40); t = "검색창에 위 제목을 그대로 입력하세요"; w = d.textlength(t, font=f)
-    d.text(((1080 - w) / 2, 1175), t, font=f, fill=(255, 255, 255))
+    d.text(((1080 - w) / 2, y + 110), t, font=f, fill=(255, 255, 255))
     return im
 
 

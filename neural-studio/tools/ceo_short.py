@@ -2,7 +2,8 @@
 """CEO 본편 → 약 58초 세로 쇼츠 + 업로드 묶음 (2026-11-25 현철님 지정: 삼성 쇼츠와 같은 형식).
 사용: python3 tools/ceo_short.py <편번호> <본편 유튜브 ID 또는 -(아직 없음)> "<쇼츠 제목(#shorts 포함)>" "<위 큰 글자 1줄>" "<위 큰 글자 2줄>" [시작초] [회사명]
 - 본편: release_upload/ceo/epN 조각을 git 객체에서 이어 붙여 sha256 확인 후 사용(디스크 절약, 끝나면 지움).
-- 길이: 시작초부터 58.5초 안, 48초 이후 마지막 무음(문장 끝)에서 자름.
+- 길이(2026-12-08 현철님: 25~45초): 시작초부터 44.6초 안, 36초 이후 마지막 무음(문장 끝)에서 자름(없으면 25초 이후).
+  12/08부터 모든 편 마지막 2초 = '구독하면 다음 편 알림' + 본편 제목 + 채널에서 검색(card_search).
 - 화면 1080x1920: 흐린 확대 배경 + 가운데 본편(16:9, 자막 포함) + 위 큰 제목 2줄 + 아래 '풀버전은 설명란 링크'.
 - 마지막 2초: "전체 이야기는 / 본편 '<회사명>'에서" 큰 안내(2026-11-27부터, 판 그림은 tools/short_endcard.py card()).
   34편부터(2026-12-03): 본편 제목 그대로('○○ 몰락의 전말') + '채널에서 검색'(card_search), 아래 띠도 "풀버전은 채널에서 제목 검색".
@@ -30,12 +31,12 @@ want = subprocess.check_output(["git", "-C", REPO, "show", f"HEAD:{src_dir}/vide
 h = hashlib.sha256(open(src, "rb").read()).hexdigest()
 assert h == want, f"본편 sha 불일치 {h[:12]} != {want[:12]}"
 
-# 2) 자를 위치: 48~58.5초 사이 마지막 무음 시작
-out = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(start), "-t", "60", "-i", src, "-af",
-                      "silencedetect=noise=-38dB:d=0.25", "-f", "null", "-"], capture_output=True, text=True).stderr
+# 2) 자를 위치: 36~44.6초 사이 마지막 무음 시작 (2026-12-08: 쇼츠 25~45초)
+out = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(start), "-t", "46", "-i", src, "-af",
+                      "silencedetect=noise=-38dB:d=0.15", "-f", "null", "-"], capture_output=True, text=True).stderr
 sil = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
-cands = [s for s in sil if 52 <= s <= 58.4] or [s for s in sil if 45 <= s <= 58.4]
-dur = (max(cands) + 0.2) if cands else 58.0
+cands = [s for s in sil if 33 <= s <= 44.6] or [s for s in sil if 25 <= s <= 44.6]
+dur = (max(cands) + 0.2) if cands else 44.0
 
 # 3) 위·아래 글자 판(투명 PNG)
 def ov():
@@ -50,7 +51,7 @@ def ov():
         f = fit(t, 112); w = d.textlength(t, font=f)
         d.text(((1080 - w) / 2, y), t, font=f, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
         y += 150
-    f = ImageFont.truetype(FONT2, 46); t = "풀버전은 채널에서 제목 검색" if int(n) >= 34 else "풀버전은 설명란 링크에서"
+    f = ImageFont.truetype(FONT2, 46); t = "풀버전은 채널에서 제목 검색"
     w = d.textlength(t, font=f); d.rounded_rectangle(((1080 - w) / 2 - 36, 1500, (1080 + w) / 2 + 36, 1590), 45, fill=(217, 119, 87, 235))
     d.text(((1080 - w) / 2, 1517), t, font=f, fill=(255, 255, 255))
     f = ImageFont.truetype(FONT2, 38); t = "월급쟁이 재테크 스킬 · CEO 계보"
@@ -61,9 +62,9 @@ ovp = f"{W}/ov{n}.png"; ov().save(ovp)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from short_endcard import card, card_search, search_name
 company = sys.argv[7] if len(sys.argv) > 7 else re.sub(r"\s*#shorts.*$", "", title).split(",")[-1].strip().split()[-1]
 # 34편부터 (2026-12-03): 마지막 2초 = 본편 제목 그대로('○○ 몰락의 전말') + '채널에서 검색'. 33편까지는 예전 안내
-SEARCH = int(n) >= 34
+SEARCH = True   # 2026-12-08: 새로 만드는 쇼츠는 모두(13~30편 포함) 구독 알림 + 본편 제목 끝 카드
 _long_title = json.load(open(os.path.join(REPO, src_dir, "upload.json"), encoding="utf-8"))["long"]["title"]
-endcard = (lambda: card_search(search_name(_long_title))) if SEARCH else (lambda: card(company))
+endcard = (lambda: card_search(search_name(_long_title) if len(search_name(_long_title)) >= 8 else _long_title)) if SEARCH else (lambda: card(company))
 endp = f"{W}/end{n}.png"; endcard().save(endp)
 
 # 4) 세로 영상
