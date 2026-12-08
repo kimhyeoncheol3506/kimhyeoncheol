@@ -1903,8 +1903,8 @@
   ]
  },
  "그러니까": {
-  "count": 4,
-  "heard": "래잊",
+  "count": 7,
+  "heard": "",
   "say": null,
   "sentences": 4,
   "status": "manual",
@@ -2255,10 +2255,10 @@
   ]
  },
  "기대": {
-  "count": 2,
+  "count": 3,
   "heard": "해",
   "say": null,
-  "sentences": 2,
+  "sentences": 3,
   "status": "manual",
   "updated": "2026-12-04",
   "voices": [
@@ -3113,7 +3113,7 @@
   ]
  },
  "넷째": {
-  "count": 14,
+  "count": 20,
   "heard": "업체",
   "say": "넫째",
   "sentences": 14,
@@ -3575,10 +3575,10 @@
   ]
  },
  "달러": {
-  "count": 92,
-  "heard": "",
+  "count": 98,
+  "heard": "로",
   "say": null,
-  "sentences": 73,
+  "sentences": 74,
   "status": "manual",
   "updated": "2026-12-04",
   "voices": [
@@ -4675,10 +4675,10 @@
   ]
  },
  "듭니다": {
-  "count": 3,
+  "count": 4,
   "heard": "이십사",
   "say": "듬니다",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-04",
   "voices": [
@@ -5305,6 +5305,17 @@
   "count": 4,
   "heard": "맞",
   "say": "막꼬",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-04",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "막아": {
+  "count": 4,
+  "heard": "든",
+  "say": "마가",
   "sentences": 2,
   "status": "auto",
   "updated": "2026-12-04",
@@ -9042,10 +9053,10 @@
   ]
  },
  "상품": {
-  "count": 3,
-  "heard": "",
+  "count": 8,
+  "heard": "에",
   "say": null,
-  "sentences": 3,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-04",
   "voices": [
@@ -11924,10 +11935,10 @@
   ]
  },
  "영이": {
-  "count": 10,
+  "count": 13,
   "heard": "",
   "say": null,
-  "sentences": 4,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-04",
   "voices": [
@@ -12281,6 +12292,17 @@
   "say": "오프네이아이",
   "sentences": 7,
   "status": "auto",
+  "updated": "2026-12-04",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "오후": {
+  "count": 2,
+  "heard": "모",
+  "say": null,
+  "sentences": 2,
+  "status": "manual",
   "updated": "2026-12-04",
   "voices": [
    "여의도여자"
@@ -12661,10 +12683,10 @@
   ]
  },
  "원에": {
-  "count": 16,
+  "count": 17,
   "heard": "의",
   "say": "워네",
-  "sentences": 13,
+  "sentences": 14,
   "status": "auto",
   "updated": "2026-12-04",
   "voices": [
@@ -13981,7 +14003,7 @@
   ]
  },
  "이십육": {
-  "count": 43,
+  "count": 49,
   "heard": "",
   "say": "이시뷱",
   "sentences": 15,
@@ -16192,7 +16214,7 @@
   ]
  },
  "종가": {
-  "count": 134,
+  "count": 140,
   "heard": "과",
   "say": "종까",
   "sentences": 85,
@@ -16313,10 +16335,10 @@
   ]
  },
  "주식": {
-  "count": 26,
+  "count": 28,
   "heard": "취직",
   "say": null,
-  "sentences": 24,
+  "sentences": 25,
   "status": "manual",
   "updated": "2026-12-04",
   "voices": [
@@ -18920,7 +18942,7 @@
   ]
  },
  "투자자들": {
-  "count": 6,
+  "count": 12,
   "heard": "",
   "say": null,
   "sentences": 6,
@@ -19448,10 +19470,10 @@
   ]
  },
  "퍼센트였습니다": {
-  "count": 53,
-  "heard": "에",
+  "count": 56,
+  "heard": "열",
   "say": "퍼센트엳씀니다",
-  "sentences": 40,
+  "sentences": 41,
   "status": "auto",
   "updated": "2026-12-04",
   "voices": [
@@ -20063,6 +20085,17 @@
    "여의도여자"
   ]
  },
+ "한때": {
+  "count": 2,
+  "heard": "단",
+  "say": null,
+  "sentences": 2,
+  "status": "manual",
+  "updated": "2026-12-04",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "한미반도체": {
   "count": 6,
   "heard": "합리",
@@ -20453,6 +20486,28 @@
   "heard": "코",
   "say": null,
   "sentences": 3,
+  "status": "manual",
+  "updated": "2026-12-04",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "헤지": {
+  "count": 13,
+  "heard": "해",
+  "say": null,
+  "sentences": 3,
+  "status": "manual",
+  "updated": "2026-12-04",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "헤지에": {
+  "count": 7,
+  "heard": "해",
+  "say": null,
+  "sentences": 2,
   "status": "manual",
   "updated": "2026-12-04",
   "voices": [
