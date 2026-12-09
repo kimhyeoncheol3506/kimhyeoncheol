@@ -1353,10 +1353,10 @@
   ]
  },
  "공시": {
-  "count": 30,
+  "count": 34,
   "heard": "식",
   "say": null,
-  "sentences": 16,
+  "sentences": 17,
   "status": "manual",
   "updated": "2026-12-09",
   "voices": [
@@ -2986,6 +2986,17 @@
   "say": null,
   "sentences": 2,
   "status": "manual",
+  "updated": "2026-12-09",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "내놓": {
+  "count": 11,
+  "heard": "에",
+  "say": "내녿",
+  "sentences": 2,
+  "status": "auto",
   "updated": "2026-12-09",
   "voices": [
    "여의도여자"
@@ -5400,6 +5411,17 @@
    "여의도여자"
   ]
  },
+ "마감": {
+  "count": 2,
+  "heard": "",
+  "say": null,
+  "sentences": 2,
+  "status": "manual",
+  "updated": "2026-12-09",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "마감했습니다": {
   "count": 9,
   "heard": "필",
@@ -6505,6 +6527,17 @@
   "heard": "듬",
   "say": "미등끼",
   "sentences": 6,
+  "status": "auto",
+  "updated": "2026-12-09",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "미뤄졌다고": {
+  "count": 2,
+  "heard": "로줬",
+  "say": "미뤄젿따고",
+  "sentences": 2,
   "status": "auto",
   "updated": "2026-12-09",
   "voices": [
@@ -9361,7 +9394,7 @@
   ]
  },
  "생산": {
-  "count": 13,
+  "count": 18,
   "heard": "선",
   "say": null,
   "sentences": 3,
@@ -10703,10 +10736,10 @@
   ]
  },
  "십육": {
-  "count": 62,
+  "count": 71,
   "heard": "",
   "say": "시뷱",
-  "sentences": 25,
+  "sentences": 26,
   "status": "auto",
   "updated": "2026-12-09",
   "voices": [
@@ -12012,10 +12045,10 @@
   ]
  },
  "연결": {
-  "count": 25,
+  "count": 26,
   "heard": "",
   "say": null,
-  "sentences": 16,
+  "sentences": 17,
   "status": "manual",
   "updated": "2026-12-09",
   "voices": [
@@ -12463,7 +12496,7 @@
   ]
  },
  "오십삼": {
-  "count": 2,
+  "count": 3,
   "heard": "",
   "say": "오십쌈",
   "sentences": 2,
@@ -14366,10 +14399,10 @@
   ]
  },
  "이십육": {
-  "count": 57,
+  "count": 74,
   "heard": "",
   "say": "이시뷱",
-  "sentences": 17,
+  "sentences": 22,
   "status": "auto",
   "updated": "2026-12-09",
   "voices": [
@@ -14487,10 +14520,10 @@
   ]
  },
  "이어집니다": {
-  "count": 14,
+  "count": 15,
   "heard": "지",
   "say": "이어짐니다",
-  "sentences": 11,
+  "sentences": 12,
   "status": "auto",
   "updated": "2026-12-09",
   "voices": [
@@ -14641,10 +14674,10 @@
   ]
  },
  "이천": {
-  "count": 20,
+  "count": 24,
   "heard": "",
   "say": null,
-  "sentences": 14,
+  "sentences": 16,
   "status": "manual",
   "updated": "2026-12-09",
   "voices": [
@@ -15290,7 +15323,7 @@
   ]
  },
  "일억": {
-  "count": 15,
+  "count": 17,
   "heard": "이",
   "say": "이럭",
   "sentences": 10,
@@ -15301,7 +15334,7 @@
   ]
  },
  "일에": {
-  "count": 18,
+  "count": 19,
   "heard": "위이래",
   "say": "이레",
   "sentences": 10,
@@ -15389,10 +15422,10 @@
   ]
  },
  "일조": {
-  "count": 64,
+  "count": 65,
   "heard": "주",
   "say": "일쪼",
-  "sentences": 50,
+  "sentences": 51,
   "status": "auto",
   "updated": "2026-12-09",
   "voices": [
@@ -16654,10 +16687,10 @@
   ]
  },
  "주가": {
-  "count": 254,
+  "count": 256,
   "heard": "간은",
   "say": "주까",
-  "sentences": 179,
+  "sentences": 181,
   "status": "auto",
   "updated": "2026-12-09",
   "voices": [
@@ -19360,10 +19393,10 @@
   ]
  },
  "테라": {
-  "count": 5,
+  "count": 9,
   "heard": "러",
   "say": null,
-  "sentences": 4,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-09",
   "voices": [
@@ -19821,6 +19854,17 @@
    "여의도여자"
   ]
  },
+ "팔천구백이억": {
+  "count": 7,
+  "heard": "십",
+  "say": "팔천구배기억",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-09",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "팔천구백일": {
   "count": 5,
   "heard": "이라고",
@@ -20187,6 +20231,17 @@
  "푸시": {
   "count": 2,
   "heard": "쿠",
+  "say": null,
+  "sentences": 2,
+  "status": "manual",
+  "updated": "2026-12-09",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "품귀": {
+  "count": 15,
+  "heard": "풍기연",
   "say": null,
   "sentences": 2,
   "status": "manual",
@@ -21097,6 +21152,17 @@
    "여의도여자"
   ]
  },
+ "현상": {
+  "count": 11,
+  "heard": "풍기연",
+  "say": null,
+  "sentences": 2,
+  "status": "manual",
+  "updated": "2026-12-09",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "현지": {
   "count": 2,
   "heard": "직업의",
@@ -21373,10 +21439,10 @@
   ]
  },
  "회사": {
-  "count": 155,
+  "count": 156,
   "heard": "에",
   "say": null,
-  "sentences": 124,
+  "sentences": 125,
   "status": "manual",
   "updated": "2026-12-09",
   "voices": [
