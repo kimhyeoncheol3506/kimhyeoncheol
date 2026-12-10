@@ -91,3 +91,132 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [9/51] 06_03 38s  같은 규격 표시라도 산지나 출하처에 따라 실
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/51] 06_04 41s  일본산이 왜 더 비싼지는 경매 기록만으로 알
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/51] 07_00 18s  일 미만 주별로 따라가 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/51] 07_01 50s  일본산은 첫 주 이만 삼천구백 원에서 둘째 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/51] 07_02 42s  국산은 만 칠천팔백 원까지 올랐다가, 이번 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/51] 07_03 36s  주마다 들어오는 크기와 물량이 달라서, 한 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/51] 08_00 39s  이제 회 일 인분으로 바꿔 볼게요. 일 인분
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/51] 08_01 48s  도쿄도 중앙도매시장 조사에서 방어 회 수율은
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/51] 08_02 46s  보수적으로 낮은 쪽인 사십 점 칠 퍼센트를 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/51] 08_03 52s  이렇게 계산한 도매 원가는 국산 일 미 약 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/51] 08_04 38s  머리와 뼈, 껍질은 빠지는 계산이고, 손질비
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/51] 09_00 31s  가게 갑쓴 어떨까요? 세계일보 보도에 실린 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/51] 09_01 47s  지난달 십일월 이십칠일 노량진에서 한 손님이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/51] 09_02 33s  우리 계산의 도매 원가 약 칠천오백 원과 비
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/51] 09_03 52s  다만 이 차이를 모두 이윤으로 보면 안 됩니
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/51] 09_04 41s  보도 사례의 일 인분이 몇 그램인지도 알 수
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/51] 10_00 73s  조금 길게 보면 어떨까요? 같은 보도는 노량
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/51] 10_01 41s  우리 수집본으로 다시 계산해 봐도 십일월 평
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/51] 10_02 39s  같은 달 일본 열여덟 곳 도매시장의 방어 평
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/51] 10_03 49s  보도는 일본이 대규모 양식으로 연중 공급하는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/51] 11_00 32s  이제 지금 사도 될지, 작년 같은 주와 비교
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/51] 11_01 40s  작년 이맘때 국산 일 미는 킬로그램당 이만 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/51] 11_02 52s  일본산 일 미도 삼만 이천백 원에서 만 팔천
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/51] 11_03 46s  보도에 따르면 올해 일월부터 시월까지 자연산
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 1.87
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/51] 11_04 119s  도매가만 보면 작년보다 부담이 덜한 해입니다
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/51] 12_00 39s  고르는 법은 한 줄입니다. 이름 말고 무게와
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/51] 12_01 31s  대방어라는 문구보다, 몇 킬로그램짜리 방어인
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/51] 12_02 42s  원산지 표시도 꼭 보세요. 같은 규격이라도 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/51] 12_03 39s  회로 살 땐 일 인분이 몇 그램인지 묻고, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/51] 13_00 20s  실험 결과를 한 장으로 정리할게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/51] 13_01 57s  국산 일 미는 킬로그램당 만 오천이백 원, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/51] 13_02 40s  물량의 약 삼분의 이를 차지한 일본산 일 미
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[41/51] 13_03 47s  회 일 인분 도매 원가는 국산 일 미 기준 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[42/51] 13_04 26s  모두 도매가라, 가게 갑쓴 따로 확인하셔야 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[43/51] 14_00 18s  자주 받을 만한 질문 세 가지입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[44/51] 14_01 62s  첫째, 클수록 회가 더 많이 나오나요? 크기
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[45/51] 14_02 52s  둘째, 일본산은 품질이 떨어지나요? 경매 기
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[46/51] 14_03 46s  셋째, 왜 네 주 평균인가요? 하루 갑쓴 그
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[47/51] 15_00 50s  정리하면, 경매장에선 규격 표시에 따라 킬로
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[48/51] 15_01 56s  오늘 금액은 모두 노량진 도매 경락가로, 가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[49/51] 15_02 37s  제 생각에는 대방어라는 이름보다, 무게와 산
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[50/51] 15_03 33s  매주 토요일 노량진 주간 시세에서 값도 가치
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[51/51] 15_04 42s  여러분은 방어 살 때 크기를 물어보시나요, 
+여의도남자: 6문장 생성
+⚠ 00_02 '그'로 시작: 그럼 비싼 쪽이 대방어일까요? 같은 표시 안에서도 하루  → 접속사는 빼거나 '또/하지만', '그 ~'는 '이/당시'로 바꾸세요
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/6] 00_00 26s  같은 국산 활방어, 킬로그램당 만 오천이백 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/6] 00_01 21s  경매 규격 표시만 다른데 두 배 가까이 차이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/6] 00_02 47s  그럼 비싼 쪽이 대방어일까요? 같은 표시 안
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/6] 00_03 43s  경매 기록엔 무게가 없어서, 대방어라고 단정
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/6] 00_04 41s  도매 경락가, 지난 기록이라 이번 주는 다를
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/6] 00_05 18s  여러분은 방어 살 때 뭘 물어보세요?
+여의도남자: 2문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.

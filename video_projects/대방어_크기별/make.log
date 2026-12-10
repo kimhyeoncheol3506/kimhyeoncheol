@@ -3,29 +3,47 @@
 '그' 시작: []
 ok
 대조 124개 · 불일치 0개
-Terminated
-01_01 0.94
-01_02 0.95
-02_00 1.00
-02_01 0.55
-02_02 0.92
-02_03 0.96
-03_00 1.00
-03_01 0.78
-  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/02_qa_tts.py", line 21, in <module>
-    open(f"{ROOT}/{SUBDIR}/발음검수.tsv", "w", encoding="utf-8").write("\n".join(f"{r:.2f}\t{i}\t{a}\t{b}" for r, i, a, b in rows))
-    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/user/kimhyeoncheol/video_projects/대방어_크기별/02_음성_쇼츠/short1/발음검수.tsv'
-음성 없음 /home/user/kimhyeoncheol/video_projects/대방어_크기별/02_음성/04_04.wav
-롱폼_만들기.sh: line 20: cd: hf: No such file or directory
+15_02 0.95
+15_03 1.00
+15_04 1.00
+낮은 문장:
+0.55 02_01 | 세 킬로그램에서 여섯 킬로그램은 소방어, 여섯에서 여덟 킬로그램은 중방어, 여덟 킬로그램 이상은 대방어. |  3kg에서 6kg은 소방어, 6에서 8kg은 중방어, 8kg 이상은 대방어.
+0.78 03_01 | 대신 규격 칸에 일 미, 이 미, 삼 미 같은 표시가 있고, 한 마리 무게는 적혀 있지 않아요. |  겐툰 규격한의 1위 2위 3위 같은 표시가 있고 한 마리 무게는 적혀 있지 않아요.
+0.79 09_01 | 지난달 십일월 이십칠일 노량진에서 한 손님이 방어회 세 인분을 십만 팔천 원에 샀고, 일 인분에 삼만 육천 원꼴이었다고 합니다. |  지난달 11월 27일 노량진에서 한 손님 이 방어의 3인분을 108,000원에 샀고 1인분의 36,000원 꼬리였다고 합니다.
+0.84 11_02 | 일본산 일 미도 삼만 이천백 원에서 만 팔천오백 원으로, 도매가는 작년보다 사십이 퍼센트에서 오십 퍼센트 낮습니다. |  일본산 일미도 32,100원에서 18,500원으로 도매가는 작년보다 42%에서 50% 났습니다.
+00_04 0.96
+00_05 1.00
+낮은 문장:
+0.79 00_00 | 같은 국산 활방어, 킬로그램당 만 오천이백 원과 팔천 원. |  가큰 국산 활방어 킬로그램당 15,200원과 8,000원
+Traceback (most recent call last):
+  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/build_hf.py", line 463, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/build_hf.py", line 447, in main
+    open(f"{HF}/compositions/{T['id']}.html", "w", encoding="utf-8").write(TH.remap(TM, F[T["s"]["kind"]](T)))
+                                                                                        ~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/build_hf.py", line 257, in checklist
+    js = "".join(f'tl.fromTo($("r{i}"), {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: 0.6 }}, {st(T, "row", i)});' for i in range(len(v["rows"])))
+  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/build_hf.py", line 257, in <genexpr>
+    js = "".join(f'tl.fromTo($("r{i}"), {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: 0.6 }}, {st(T, "row", i)});' for i in range(len(v["rows"])))
+                                                                                                          ~~^^^^^^^^^^^^^
+  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/build_hf.py", line 53, in st
+    if default is None: raise KeyError(f"{T['id']} {key}={val}")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'sc12 row=2'
 
-✗  No composition found in /home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면
+✗  No composition found in /home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf
 
    No index.html file found.
    Run npx hyperframes init to create a new composition.
 
-npm notice
-npm notice New major version of npm available! 10.9.9 -> 12.2.3
-npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
-npm notice To update run: npm install -g npm@12.2.3
-npm notice
+
+✗  No composition found in /home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf
+
+   No index.html file found.
+   Run npx hyperframes init to create a new composition.
+
+
+  This project pins hyperframes@0.8.214 (latest 0.10.31).
+  Bump it: npx hyperframes@latest upgrade --project
+
