@@ -14,3 +14,9 @@ SoX could not be found!
     path variables.
     
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/69] 00_00 92s  굴값 폭락? 노량진 깐굴 한 상자 하루 평균
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/69] 00_01 68s  주별 평균으로도 삼만 오천백 원에서 이번 주
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/69] 00_02 61s  정말 폭락일까요? 결론은 조금 뒤에 말씀드릴
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
