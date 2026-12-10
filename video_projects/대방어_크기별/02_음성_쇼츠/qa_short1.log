@@ -1,0 +1,11 @@
+00_00 0.00
+00_01 0.00
+00_02 0.00
+00_03 0.00
+00_04 0.00
+00_05 0.00
+Traceback (most recent call last):
+  File "/home/user/kimhyeoncheol/video_projects/대방어_크기별/02_qa_tts.py", line 21, in <module>
+    open(f"{ROOT}/{SUBDIR}/발음검수.tsv", "w", encoding="utf-8").write("\n".join(f"{r:.2f}\t{i}\t{a}\t{b}" for r, i, a, b in rows))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/kimhyeoncheol/video_projects/대방어_크기별/02_음성_쇼츠/short1/발음검수.tsv'

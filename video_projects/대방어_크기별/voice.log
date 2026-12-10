@@ -1,0 +1,93 @@
+여의도남자: 71문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/71] 00_00 59s  노량진 경매장, 같은 국산 활방어인데 킬로그
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/71] 00_01 34s  최근 네 주 경락가 평균이에요. 크기 표시만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/71] 00_02 37s  어느 쪽이 대방어일까요? 답은 생각보다 간단
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/71] 00_03 46s  오늘은 방어를 크기별로 해체하듯 나눠서, 경
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/71] 01_00 51s  자료는 노량진수산주식회사 어종별 경락시세 일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/71] 01_01 50s  킬로그램 단위로 경매된 이십일만 오천사백십일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/71] 01_02 43s  경락가는 새벽 경매의 도매 낙찰가라 가게에서
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/71] 02_00 35s  먼저 크기 기준부터요. 보도에서 흔히 쓰는 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/71] 02_01 45s  세 킬로그램에서 여섯 킬로그램은 소방어, 여
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/71] 02_02 38s  전북일보 기사에 실린 구분이고, 기사 속 도
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/71] 02_03 39s  다만 가게나 지역마다 기준을 다르게 쓰는 경
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/71] 03_00 34s  막상 경매 기록을 열어 보면, 소방어나 대방
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.37
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/71] 03_01 115s  대신 규격 칸에 일 미, 이 미, 삼 미 같
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/71] 03_02 37s  몇 마리 단위인지를 뜻하는 표시로 읽히곤 하
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/71] 03_03 33s  게다가 최근 네 주 물량의 팔십오 퍼센트가 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/71] 03_04 28s  크기별로 깔끔하게 나눠 보기엔, 경매 기록만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/71] 04_00 24s  이제 국산 방어를 규격별로 나눠 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/71] 04_01 25s  처음 본 시료 에이, 만 오천이백 원은 일 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/71] 04_02 34s  시료 비, 팔천 원은 이 미였고요. 삼 미는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/71] 04_03 41s  숫자가 작을수록 갑씨 높은 흐름이라, 큰 물
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/bin/bash: line 1:  1474 Killed                  $HOME/.cache/shorts-tts/venv/bin/python .claude/skills/ranking-video/voice/make_voice_yeouido.py $P/01_대본/_tts_본편.json $P/02_음성 --voice 여의도남자 --speed 1.12
+여의도남자: 51문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/51] 04_04 46s  다만 이 미와 삼 미는 물량이 일 미의 몇십
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/51] 05_00 36s  자, 일 미가 곧 대방어일까요? 하루하루를 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/51] 05_01 43s  같은 국산 일 미인데 하루 평균이 십이월 칠
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/51] 05_02 44s  같은 표시 안에서도 이 점 사 배 넘게 출렁
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/51] 05_03 62s  처음 질문의 답은 이렇습니다. 시료 에이가 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/51] 06_00 45s  이번엔 산지별로 나눠 봅니다. 최근 네 주 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/51] 06_01 43s  일 미끼리 보면 국산 만 오천이백 원, 일본
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/51] 06_02 48s  흥미로운 건 일본산은 이 미도 만 칠천오백 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/51] 06_03 38s  같은 규격 표시라도 산지나 출하처에 따라 실
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
