@@ -51,3 +51,5 @@ SoX could not be found!
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [1/73] 00_01 34s  요즘 절임배추가 반값인데도 안 팔린다는 얘기
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/73] 00_02 31s  원인은 소문일까요, 숫자일까요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
