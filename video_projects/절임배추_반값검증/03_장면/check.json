@@ -1,0 +1,652 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 229 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/절임배추_반값검증/03_장면/hf/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 18
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 361.964,
+        "selector": "#sc12-tb > div:nth-of-type(1) > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 192.58,
+          "top": 153,
+          "right": 1727.41,
+          "bottom": 324,
+          "width": 1534.83,
+          "height": 171
+        },
+        "containerSelector": "#sc12-cap",
+        "text": "절임배추 원산지, 이렇게 확인하세요 · 국립농산물품질관리원 안내",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc12.html",
+        "bbox": {
+          "x": 192.58,
+          "y": 153,
+          "width": 1534.83,
+          "height": 171
+        },
+        "firstSeen": 361.964,
+        "lastSeen": 367.21,
+        "occurrences": 4,
+        "heldMs": 1497.000000000014,
+        "times": [
+          361.964,
+          362.464,
+          363.461,
+          367.21
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 25.938,
+        "selector": "#sc00-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc00 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc00.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 25.938,
+        "lastSeen": 25.938,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.938
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 77.813,
+        "selector": "#sc02-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc02 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc02.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 77.813,
+        "lastSeen": 77.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          77.813
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 129.689,
+        "selector": "#sc04-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc04 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc04.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 129.689,
+        "lastSeen": 129.689,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          129.689
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 181.565,
+        "selector": "#sc06-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc06 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc06.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 181.565,
+        "lastSeen": 181.565,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          181.565
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 233.441,
+        "selector": "#sc08-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc08 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc08.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 233.441,
+        "lastSeen": 233.441,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          233.441
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 285.316,
+        "selector": "#sc10-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc10 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc10.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 285.316,
+        "lastSeen": 285.316,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          285.316
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 337.192,
+        "selector": "#sc12-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc12 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc12.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 337.192,
+        "lastSeen": 337.192,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          337.192
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 389.068,
+        "selector": "#sc13-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc13 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc13.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 389.068,
+        "lastSeen": 389.068,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          389.068
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 440.943,
+        "selector": "#sc15-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1920,
+          "top": 0,
+          "right": 3840,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc15 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc15.html",
+        "bbox": {
+          "x": 1920,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 440.943,
+        "lastSeen": 440.943,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          440.943
+        ]
+      }
+    ],
+    "duration": 466.881,
+    "samples": [
+      25.938,
+      77.813,
+      129.689,
+      181.565,
+      233.441,
+      285.316,
+      337.192,
+      389.068,
+      440.943
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.41:1; WCAG AA requires 3:1.",
+        "text": "숫자",
+        "fg": "rgb(255,214,64)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 1.41,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(174,146,44)",
+        "large": true,
+        "selector": "div > div:nth-of-type(16) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc15.html",
+        "bbox": {
+          "x": 322,
+          "y": 502,
+          "width": 102.625,
+          "height": 62
+        },
+        "time": 440.943,
+        "times": [
+          440.943
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.41:1; WCAG AA requires 3:1.",
+        "text": "공식 경로",
+        "fg": "rgb(255,214,64)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 1.41,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(174,146,44)",
+        "large": true,
+        "selector": "div > div:nth-of-type(16) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc15.html",
+        "bbox": {
+          "x": 493.890625,
+          "y": 502,
+          "width": 221.96875,
+          "height": 62
+        },
+        "time": 440.943,
+        "times": [
+          440.943
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      25.938,
+      129.689,
+      233.441,
+      337.192,
+      440.943
+    ],
+    "checked": 47,
+    "passed": 45
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.12 s (111.46–114.58 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 111.459,
+        "seconds": 3.118,
+        "floorSeconds": 3,
+        "until": 114.577
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 7.91 s (455.97–463.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 455.969,
+        "seconds": 7.912,
+        "floorSeconds": 3,
+        "until": 463.881
+      }
+    ],
+    "enabled": true,
+    "step": 0.7790000000000035,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "599742d4-be96-4a70-aa65-cffd73c6300b",
+    "revision": null,
+    "report": "/home/user/kimhyeoncheol/video_projects/절임배추_반값검증/03_장면/hf/.hyperframes/artifacts/checks/599742d4-be96-4a70-aa65-cffd73c6300b.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.8.214",
+    "latestVersion": "0.10.31",
+    "updateAvailable": true
+  }
+}

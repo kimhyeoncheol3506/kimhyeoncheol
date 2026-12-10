@@ -1,0 +1,101 @@
+{
+ "total": 466.88,
+ "sections": [
+  {
+   "id": "sc00",
+   "name": "절임배추 20kg, 작년 vs 올해",
+   "kind": "calc",
+   "start": 0.0
+  },
+  {
+   "id": "sc01",
+   "name": "자료와 검증 방법",
+   "kind": "title",
+   "start": 26.77
+  },
+  {
+   "id": "sc02",
+   "name": "정말 반값인가?",
+   "kind": "calc",
+   "start": 51.92
+  },
+  {
+   "id": "sc03",
+   "name": "절임배추 하루하루: 작년 vs 올해",
+   "kind": "flow",
+   "start": 80.33
+  },
+  {
+   "id": "sc04",
+   "name": "기간별 작년 vs 올해",
+   "kind": "table",
+   "start": 101.73
+  },
+  {
+   "id": "sc05",
+   "name": "평년과 비교하면?",
+   "kind": "calc",
+   "start": 130.21
+  },
+  {
+   "id": "sc06",
+   "name": "6년치 12월 초 절임배추",
+   "kind": "table",
+   "start": 157.09
+  },
+  {
+   "id": "sc07",
+   "name": "숫자 ① 생산이 늘었다",
+   "kind": "calc",
+   "start": 182.71
+  },
+  {
+   "id": "sc08",
+   "name": "숫자 ② 담그는 집이 줄었다",
+   "kind": "calc",
+   "start": 225.42
+  },
+  {
+   "id": "sc09",
+   "name": "숫자 ③ 포장김치로 옮겨 갔다",
+   "kind": "table",
+   "start": 256.68
+  },
+  {
+   "id": "sc10",
+   "name": "그래도 절임배추는 인기",
+   "kind": "calc",
+   "start": 281.81
+  },
+  {
+   "id": "sc11",
+   "name": "지금 김장 비용은?",
+   "kind": "calc",
+   "start": 309.73
+  },
+  {
+   "id": "sc12",
+   "name": "원산지 표시 확인법 (공식 경로)",
+   "kind": "checklist",
+   "start": 333.19
+  },
+  {
+   "id": "sc13",
+   "name": "검증 결과 요약",
+   "kind": "table",
+   "start": 369.69
+  },
+  {
+   "id": "sc14",
+   "name": "자주 묻는 질문",
+   "kind": "faq",
+   "start": 394.72
+  },
+  {
+   "id": "sc15",
+   "name": "마무리",
+   "kind": "outro",
+   "start": 427.14
+  }
+ ]
+}
