@@ -53,3 +53,5 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [2/73] 00_02 31s  원인은 소문일까요, 숫자일까요?
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/73] 00_03 143s  오늘은 공개된 경매가와 정부, 연구기관 자료
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
