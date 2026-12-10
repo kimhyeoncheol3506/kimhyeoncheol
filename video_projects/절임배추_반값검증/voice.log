@@ -33,3 +33,21 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [1/73] 00_00 46s  가락시장 절임배추 이십 킬로그램 한 상자, 
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 Terminated
+여의도남자: 73문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/73] 00_01 34s  요즘 절임배추가 반값인데도 안 팔린다는 얘기
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.

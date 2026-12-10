@@ -1,8 +1,266 @@
 {
-  "ok": false,
-  "error": {
-    "code": "runtime_error",
-    "message": "No composition found in /home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf"
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 251 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 18
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 481.651,
+    "samples": [
+      26.758,
+      80.275,
+      133.792,
+      187.309,
+      240.826,
+      294.342,
+      347.859,
+      401.376,
+      454.893
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.42:1; WCAG AA requires 3:1.",
+        "text": "대방어 크기별 실험 · 노량진 도매 경락가 · 최근 4주",
+        "fg": "rgb(50,181,181)",
+        "bg": "rgb(250,252,252)",
+        "ratio": 2.42,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(45,161,161)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc00.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 708.3125,
+          "height": 34
+        },
+        "time": 26.758,
+        "times": [
+          26.758
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.42:1; WCAG AA requires 3:1.",
+        "text": "대방어 크기별 실험 · 노량진 도매 경락가 · 최근 4주",
+        "fg": "rgb(50,181,181)",
+        "bg": "rgb(250,252,252)",
+        "ratio": 2.42,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(45,161,161)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc05.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 708.3125,
+          "height": 34
+        },
+        "time": 133.792,
+        "times": [
+          133.792
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.42:1; WCAG AA requires 3:1.",
+        "text": "대방어 크기별 실험 · 노량진 도매 경락가 · 최근 4주",
+        "fg": "rgb(50,181,181)",
+        "bg": "rgb(250,252,252)",
+        "ratio": 2.42,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(45,161,161)",
+        "large": true,
+        "selector": "div > div:nth-of-type(9) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc08.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 708.3125,
+          "height": 34
+        },
+        "time": 240.826,
+        "times": [
+          240.826
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.89:1; WCAG AA requires 3:1.",
+        "text": "국산 1미",
+        "fg": "rgb(0,163,163)",
+        "bg": "rgb(242,248,248)",
+        "ratio": 2.89,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(0,159,159)",
+        "large": true,
+        "selector": "div > div:nth-of-type(9) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc08.html",
+        "bbox": {
+          "x": 372,
+          "y": 302,
+          "width": 538,
+          "height": 38
+        },
+        "time": 240.826,
+        "times": [
+          240.826
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.42:1; WCAG AA requires 3:1.",
+        "text": "대방어 크기별 실험 · 노량진 도매 경락가 · 최근 4주",
+        "fg": "rgb(50,181,181)",
+        "bg": "rgb(250,252,252)",
+        "ratio": 2.42,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(45,161,161)",
+        "large": true,
+        "selector": "div > div:nth-of-type(12) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc11.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 708.3125,
+          "height": 34
+        },
+        "time": 347.859,
+        "times": [
+          347.859
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      26.758,
+      133.792,
+      240.826,
+      347.859,
+      454.893
+    ],
+    "checked": 46,
+    "passed": 41
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 8.26 s (470.39–478.65 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 470.394,
+        "seconds": 8.257,
+        "floorSeconds": 3,
+        "until": 478.651
+      }
+    ],
+    "enabled": true,
+    "step": 0.804000000000002,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "4af89e0a-8f20-46da-b195-703ead260906",
+    "revision": null,
+    "report": "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf/.hyperframes/artifacts/checks/4af89e0a-8f20-46da-b195-703ead260906.json",
+    "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
