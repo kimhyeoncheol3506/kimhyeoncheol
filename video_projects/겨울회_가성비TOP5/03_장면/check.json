@@ -11,7 +11,7 @@
       {
         "code": "timeline_track_too_dense",
         "severity": "warning",
-        "message": "Track 1 has 243 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "message": "Track 1 has 242 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/compositions/captions.html",
@@ -123,7 +123,7 @@
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 26.717,
+        "time": 26.611,
         "selector": "#sc00-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -157,18 +157,18 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 26.717,
-        "lastSeen": 26.717,
+        "firstSeen": 26.611,
+        "lastSeen": 26.611,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          26.717
+          26.611
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 80.152,
+        "time": 79.834,
         "selector": "#sc02-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -202,18 +202,18 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 80.152,
-        "lastSeen": 80.152,
+        "firstSeen": 79.834,
+        "lastSeen": 79.834,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          80.152
+          79.834
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 133.587,
+        "time": 133.057,
         "selector": "#sc04-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -247,18 +247,18 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 133.587,
-        "lastSeen": 133.587,
+        "firstSeen": 133.057,
+        "lastSeen": 133.057,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          133.587
+          133.057
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 187.022,
+        "time": 186.28,
         "selector": "#sc05-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -292,18 +292,18 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 187.022,
-        "lastSeen": 187.022,
+        "firstSeen": 186.28,
+        "lastSeen": 186.28,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          187.022
+          186.28
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 240.457,
+        "time": 239.503,
         "selector": "#sc07-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -337,19 +337,19 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 240.457,
-        "lastSeen": 240.457,
+        "firstSeen": 239.503,
+        "lastSeen": 239.503,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          240.457
+          239.503
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 293.891,
-        "selector": "#sc09-zoomwrap > div:nth-of-type(1)",
+        "time": 292.725,
+        "selector": "#sc08-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
           "left": 1627.82,
@@ -375,25 +375,25 @@
           "top": 68.93
         },
         "dataAttributes": {},
-        "sourceFile": "compositions/sc09.html",
+        "sourceFile": "compositions/sc08.html",
         "bbox": {
           "x": 1627.82,
           "y": -68.93,
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 293.891,
-        "lastSeen": 293.891,
+        "firstSeen": 292.725,
+        "lastSeen": 292.725,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          293.891
+          292.725
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 347.326,
+        "time": 345.948,
         "selector": "#sc10-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -427,18 +427,18 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 347.326,
-        "lastSeen": 347.326,
+        "firstSeen": 345.948,
+        "lastSeen": 345.948,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          347.326
+          345.948
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 400.761,
+        "time": 399.171,
         "selector": "#sc13-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -472,18 +472,18 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 400.761,
-        "lastSeen": 400.761,
+        "firstSeen": 399.171,
+        "lastSeen": 399.171,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          400.761
+          399.171
         ]
       },
       {
         "code": "panel_out_of_canvas",
         "severity": "info",
-        "time": 454.196,
+        "time": 452.394,
         "selector": "#sc15-zoomwrap > div:nth-of-type(1)",
         "message": "Painted panel extends outside the composition canvas.",
         "rect": {
@@ -517,26 +517,26 @@
           "width": 364.37,
           "height": 281.86
         },
-        "firstSeen": 454.196,
-        "lastSeen": 454.196,
+        "firstSeen": 452.394,
+        "lastSeen": 452.394,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          454.196
+          452.394
         ]
       }
     ],
-    "duration": 480.913,
+    "duration": 479.005,
     "samples": [
-      26.717,
-      80.152,
-      133.587,
-      187.022,
-      240.457,
-      293.891,
-      347.326,
-      400.761,
-      454.196
+      26.611,
+      79.834,
+      133.057,
+      186.28,
+      239.503,
+      292.725,
+      345.948,
+      399.171,
+      452.394
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -579,9 +579,9 @@
           "width": 364.36962890625,
           "height": 281.8562927246094
         },
-        "time": 26.717,
+        "time": 26.611,
         "times": [
-          26.717
+          26.611
         ]
       },
       {
@@ -604,9 +604,9 @@
           "width": 364.36962890625,
           "height": 281.8562927246094
         },
-        "time": 133.587,
+        "time": 133.057,
         "times": [
-          133.587
+          133.057
         ]
       },
       {
@@ -629,9 +629,9 @@
           "width": 364.36962890625,
           "height": 281.8562927246094
         },
-        "time": 240.457,
+        "time": 239.503,
         "times": [
-          240.457
+          239.503
         ]
       },
       {
@@ -654,9 +654,9 @@
           "width": 364.36962890625,
           "height": 281.8562927246094
         },
-        "time": 347.326,
+        "time": 345.948,
         "times": [
-          347.326
+          345.948
         ]
       },
       {
@@ -679,33 +679,95 @@
           "width": 364.36962890625,
           "height": 281.8562927246094
         },
-        "time": 454.196,
+        "time": 452.394,
         "times": [
-          454.196
+          452.394
         ]
       }
     ],
     "enabled": true,
     "samples": [
-      26.717,
-      133.587,
-      240.457,
-      347.326,
-      454.196
+      26.611,
+      133.057,
+      239.503,
+      345.948,
+      452.394
     ],
-    "checked": 72,
-    "passed": 67
+    "checked": 58,
+    "passed": 53
   },
   "craft": {
     "ok": true,
     "errorCount": 0,
-    "warningCount": 1,
+    "warningCount": 3,
     "infoCount": 0,
     "findings": [
       {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"12월 노량진 · kg당 가장 싸진 회 TOP5 · 도매 경락가\" renders at 26 px for 0.80 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "12월 노량진 · kg당 가장 싸진 회 TOP5 · 도매 경락가",
+        "selector": "#sc07-content > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc07.html",
+        "bbox": {
+          "x": 134.52,
+          "y": 89.23,
+          "width": 700.43,
+          "height": 31.54
+        },
+        "time": 239.103,
+        "times": [
+          239.103
+        ],
+        "fontPx": 25.97,
+        "floorPx": 28,
+        "seconds": 0.8,
+        "elements": [
+          {
+            "selector": "#sc07-content > div:nth-of-type(1)",
+            "text": "12월 노량진 · kg당 가장 싸진 회 TOP5 · 도매 경락가",
+            "fontPx": 25.97,
+            "time": 239.103,
+            "seconds": 0.8
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"12월 노량진 · kg당 가장 싸진 회 TOP5 · 도매 경락가\" renders at 27 px for 0.80 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "12월 노량진 · kg당 가장 싸진 회 TOP5 · 도매 경락가",
+        "selector": "#sc14-content > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc14.html",
+        "bbox": {
+          "x": 108.98,
+          "y": 75.29,
+          "width": 722.1,
+          "height": 32.51
+        },
+        "time": 404.635,
+        "times": [
+          404.635
+        ],
+        "fontPx": 26.77,
+        "floorPx": 28,
+        "seconds": 0.8,
+        "elements": [
+          {
+            "selector": "#sc14-content > div:nth-of-type(1)",
+            "text": "12월 노량진 · kg당 가장 싸진 회 TOP5 · 도매 경락가",
+            "fontPx": 26.77,
+            "time": 404.635,
+            "seconds": 0.8
+          }
+        ]
+      },
+      {
         "code": "dead_stretch",
         "severity": "warning",
-        "message": "Nothing on screen changes for 9.85 s (468.07–477.91 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "message": "Nothing on screen changes for 9.80 s (466.21–476.00 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "index.html",
@@ -715,14 +777,14 @@
           "width": 0,
           "height": 0
         },
-        "time": 468.067,
-        "seconds": 9.846,
+        "time": 466.21,
+        "seconds": 9.795,
         "floorSeconds": 3,
-        "until": 477.913
+        "until": 476.005
       }
     ],
     "enabled": true,
-    "step": 0.8029999999999973,
+    "step": 0.7999999999999972,
     "samples": 599
   },
   "audio": {
@@ -743,14 +805,14 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "24b41739-137a-4119-8c0f-918640110335",
+    "id": "2fa47911-ce4a-44ed-a05a-fb7e6403fc73",
     "revision": null,
-    "report": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/.hyperframes/artifacts/checks/24b41739-137a-4119-8c0f-918640110335.json",
+    "report": "/home/user/kimhyeoncheol/video_projects/겨울회_가성비TOP5/03_장면/hf/.hyperframes/artifacts/checks/2fa47911-ce4a-44ed-a05a-fb7e6403fc73.json",
     "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
-    "latestVersion": "0.10.7",
+    "latestVersion": "0.10.10",
     "updateAvailable": true
   }
 }

@@ -6,6 +6,6 @@ function count(sel, from, to, at, dur, fmt) { const o = { v: from }; tl.to(o, { 
 const Wf = (v) => Math.round(v).toLocaleString("en-US");
 function show(id, a, b) { tl.fromTo($(id), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, a); if (b !== undefined && b !== null) tl.to($(id), { opacity: 0, duration: 0.35 }, b); }
 show("x0", 3.16, 12.833);
-show("x1", 13.083, 20.832);
-show("x2", 21.082, null);tl.set($("x2"), { opacity: 1 }, 21.082 + 0.7);tl.fromTo($("cimg"), { scale: 1.12 }, { scale: 1, duration: 3.66, ease: "none" }, 0); tl.to($("chap"), { opacity: 0, duration: 0.5 }, 3.16 - 0.2);
+show("x1", 13.083, 21.707);
+show("x2", 21.957, null);tl.set($("x2"), { opacity: 1 }, 21.957 + 0.7);tl.fromTo($("cimg"), { scale: 1.12 }, { scale: 1, duration: 3.66, ease: "none" }, 0); tl.to($("chap"), { opacity: 0, duration: 0.5 }, 3.16 - 0.2);
 window.__timelines["sc06"] = tl;</script></template>
