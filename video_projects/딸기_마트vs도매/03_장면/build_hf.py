@@ -19,6 +19,16 @@ GAP, LEAD = 0.5 * TEMPO, 0.7 * TEMPO
 PATTERNS = "/home/user/kimhyeoncheol/.claude/skills/ranking-video/patterns"; sys.path.insert(0, PATTERNS)
 import theme as TH
 TM = TH.load(ROOT); _c = TM["c"]
+# ── v2 B-roll: 09_소재/broll/clip*.mp4 가 있으면 전 장면 뒤에 실사 영상을 깔고, 장면 배경은 반투명 어둡게 ──
+import glob as _glob, subprocess as _sp
+BROLL = sorted(_glob.glob(f"{ROOT}/09_소재/broll/clip*.mp4"))
+if BROLL:
+    _layer0 = TH.layer
+    def _layer(T, P, body, w=1920, h=1080):
+        h0 = _layer0(T, P, body, w, h); i = h0.index("></div>") + 7
+        return '<div style="position:absolute;inset:0;background:linear-gradient(180deg,#000000a8 0%,#000000c4 60%,#000000d8 100%)"></div>' + h0[i:]
+    TH.layer = _layer
+def _vdur(f): return float(_sp.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 INK, GOLD, GOLD2, IVORY, MUTE, DOWN, UP, GREY = _c["ink"], _c["acc"], _c["acc2"], _c["text"], _c["mute"], _c["down"], _c["up"], _c["grey"]
 CARD, CARD2, BG3, LINE = _c["card"], _c["card2"], _c["bg3"], _c["line"]
 FONTS = TH.fonts()
@@ -443,6 +453,14 @@ def main():
     for i in PHOTO.values(): shutil.copy(f"{IMG}/{i}.jpg", f"{HF}/assets/img/{i}.jpg")
     F = dict(pctbars=pctbars, yieldhook=yieldhook, ybars=ybars, hookscale=hookscale, trick=trick, loss=loss, hook=hook, title=title, calc=calc, faq=calc, table=table, pick=pick, flow=flow, checklist=checklist, outro=outro)
     hosts = []
+    if BROLL:
+        os.makedirs(f"{HF}/assets/broll"); t, k = 0.0, 0
+        ds = [(os.path.basename(f), _vdur(f)) for f in BROLL]
+        for f in BROLL: shutil.copy(f, f"{HF}/assets/broll/{os.path.basename(f)}")
+        while t < TOTAL - 0.05:
+            n, d = ds[k % len(ds)]; d = min(d - 0.1, TOTAL - t)
+            hosts.append(f'<video id="br{k}" src="assets/broll/{n}" muted playsinline data-start="{t:.3f}" data-duration="{d:.3f}" data-track-index="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>')
+            t += d; k += 1
     for T in TL:
         open(f"{HF}/compositions/{T['id']}.html", "w", encoding="utf-8").write(TH.remap(TM, F[T["s"]["kind"]](T)))
         hosts.append(f'<div id="{T["id"]}" data-composition-id="{T["id"]}" data-composition-src="compositions/{T["id"]}.html" data-start="{T["start"]:.3f}" data-duration="{T["dur"]:.3f}" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>')
