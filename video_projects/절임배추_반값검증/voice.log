@@ -262,3 +262,12 @@ SoX could not be found!
     If you do (or think that you should) have SoX, double-check your
     path variables.
     
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/4] 14_00 31s  자주 묻는 질문입니다.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/4] 14_01 57s  첫째, 경매가가 내리면 택배 절임배추도 그만
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/4] 14_02 62s  둘째, 지금 김장해도 늦지 않나요? 김장은 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/4] 14_03 50s  셋째, 이십 킬로그램은 몇 포기인가요? 산지
+여의도남자: 0문장 생성
