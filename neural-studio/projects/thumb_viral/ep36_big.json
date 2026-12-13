@@ -1,0 +1,25 @@
+{
+ "type": "B",
+ "brand": "#003569",
+ "ci": {
+  "png": "/home/user/kimhyeoncheol/neural-studio/assets/ci/nc_ci.png",
+  "box": [44, 52, 920, 510],
+  "pad": 0.1
+ },
+ "bg": "/home/user/kimhyeoncheol/neural-studio/assets/thumb_bg/A_crash.png",
+ "mascot": null,
+ "shade": "linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 50%,rgba(0,0,0,.25) 100%)",
+ "line1": "이익은 30배인데",
+ "line2": "[[주가는 제자리?]]",
+ "title_top": 185,
+ "title_box": [990, 900, "center"],
+ "size1": 140,
+ "size2": 140,
+ "big": {
+  "value": "18만 6,500원",
+  "label": "아이온2 출시일엔 19만 1,700원 (네이버 증권)",
+  "color": "red",
+  "box": [60, 600, 1800, 300]
+ },
+ "stamp": "1년 뒤"
+}
