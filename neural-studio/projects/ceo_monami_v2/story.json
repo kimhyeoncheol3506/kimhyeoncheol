@@ -1,0 +1,3089 @@
+{
+ "title": "모나미_153볼펜_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "모나미",
+  "question": "63년 팔린 153 볼펜, 모나미 주가는 왜 1,000원?"
+ },
+ "cast": {
+  "song": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "shirt": "#F2F2F2",
+   "tie": "#231916",
+   "hair": "short",
+   "hair_col": "#8A8A8A",
+   "glasses": true
+  },
+  "hk": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2F3540",
+   "shirt": "#F2F2F2",
+   "tie": "#8C2F2F",
+   "hair": "slick",
+   "hair_col": "#3A3330",
+   "glasses": true
+  },
+  "hy": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "shirt": "#F2F2F2",
+   "tie": "#C8A040",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "jh": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#4A5A4A",
+   "shirt": "#E8E8E8",
+   "tie": "none",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "an1": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "shirt": "#E8E8E8",
+   "tie": "#C8A040",
+   "hair": "bun",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "cust": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E39A3B",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "cust2": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#3B6EA5",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "emp": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#2E7D4F",
+   "hair": "short",
+   "hair_col": "#3A2C22"
+  },
+  "emp2": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#8C5A9E",
+   "hair": "bun",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0,
+    1
+   ],
+   "set": "street",
+   "shop": "문구점",
+   "time": "day",
+   "tag": "1963 → 2026",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "think",
+     "beats": [
+      {
+       "at": "주가는,",
+       "pose": "point",
+       "emotion": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "book",
+     "x": 1450,
+     "y": 760,
+     "s": 0.7,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "153 볼펜",
+     "at": "+0",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 120
+    },
+    {
+     "text": "63년 팔렸는데 주가는?",
+     "at": "63년",
+     "color": "cream",
+     "x": 1350,
+     "y": 400,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    2,
+    3
+   ],
+   "value": {
+    "from": 15,
+    "to": 1003,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "1963년 볼펜 한 자루 15원 (보도) → 12월 11일 종가 (네이버 증권)",
+   "icon": "calendar",
+   "compare": {
+    "text": "볼펜 값과 주가가 같은 '원' 단위",
+    "icon": "coins",
+    "at": "1,003원에"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    4,
+    5,
+    6
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     190,
+     729
+    ],
+    "labels": [
+     "시가총액",
+     "주주 몫 자본 (9월 말)"
+    ],
+    "suffix": "억",
+    "title": "모나미 (네이버 증권 · DART)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "장부의 4분의 1 (계산)",
+     "at": "4분의",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    7,
+    8
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "text": "x3",
+     "label": "7월 보름 만에 (네이버 계산)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "석 달 뒤 관리종목 (거래소)",
+     "at": "관리종목이"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "bubble": {
+    "who": "m1",
+    "text": "국민 볼펜이 관리종목?",
+    "at": "숫자만",
+    "thought": true
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    10,
+    11
+   ],
+   "number": 1,
+   "text": "이름 · 땅 · 트럼프의 펜 · 애국 매수",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    12
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_up",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "15원짜리 볼펜 한 자루",
+   "sub": "1장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    13,
+    14,
+    15
+   ],
+   "set": "office",
+   "era": "old",
+   "wall": "cream",
+   "time": "day",
+   "tag": "1960년",
+   "chars": [
+    {
+     "id": "song",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "left"
+    }
+   ],
+   "labels": [
+    {
+     "text": "광신화학공업사 설립 (공식 연혁)",
+     "at": "광신화학공업사",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    },
+    {
+     "text": "회화구류 생산",
+     "at": "회화구류를",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    16
+   ],
+   "who": "song",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "explain",
+   "lower_third": {
+    "name": "송삼석",
+    "sub": "창업자 (보도)",
+    "at": "+0.2"
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    17,
+    18,
+    19
+   ],
+   "time": "day",
+   "tag": "1962년 · 서울 경복궁",
+   "labels": [
+    {
+     "text": "국제산업박람회 (보도)",
+     "at": "국제산업박람회에",
+     "color": "gold",
+     "size": 110
+    },
+    {
+     "text": "처음 본 볼펜",
+     "at": "볼펜을",
+     "color": "cream",
+     "y": 420
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    20,
+    21
+   ],
+   "who": "song",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "잉크도, 볼도 없다",
+     "at": "문제는",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    22
+   ],
+   "places": [
+    {
+     "name": "일본 오토 볼펜",
+     "x": 1500,
+     "y": 520
+    },
+    {
+     "name": "서울 모나미",
+     "x": 1250,
+     "y": 600
+    }
+   ],
+   "vehicle": "ship",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "기술 전수 (보도)",
+     "at": "전수받았다고",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    23,
+    24
+   ],
+   "set": "office",
+   "era": "old",
+   "wall": "teal",
+   "time": "day",
+   "tag": "1963년 5월 1일 (보도)",
+   "chars": [
+    {
+     "id": "song",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "happy",
+     "pose": "present"
+    }
+   ],
+   "props": [
+    {
+     "icon": "book",
+     "x": 1500,
+     "y": 760,
+     "s": 0.6,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "153 볼펜 생산 개시 (공식)",
+     "at": "153",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    25,
+    26
+   ],
+   "value": {
+    "from": 0,
+    "to": 15,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "1963년 한 자루 값 (보도)",
+   "icon": "coins",
+   "compare": {
+    "text": "신문 한 부 값 (보도)",
+    "icon": "book",
+    "at": "신문"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    27
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "text": "5개",
+     "label": "부품 수 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    28
+   ],
+   "text": "첫 번째 '혹'"
+  },
+  {
+   "kind": "table",
+   "s": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "영자 신문 2010 (보도)",
+     "text": "15원 + 1963년의 3",
+     "at": "+0.2"
+    },
+    {
+     "type": "newspaper",
+     "title": "국내 신문 2025 (보도)",
+     "text": "세 번째 제품",
+     "at": "세"
+    },
+    {
+     "type": "letter",
+     "title": "기사 2014 (보도)",
+     "text": "요한복음 물고기 153마리",
+     "at": "요한복음에서",
+     "stamp": {
+      "text": "설 3개",
+      "at": "153마리에서"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    33
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "이름 하나에 이야기 셋",
+     "at": "이름",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    34
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "text": "MON + AMI",
+     "label": "프랑스어 '내 친구' (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    35,
+    36
+   ],
+   "hand": "song",
+   "items": [
+    {
+     "type": "contract",
+     "title": "1967년 12월 (DART)",
+     "text": "모나미화학공업 주식회사 설립",
+     "at": "+0.2",
+     "stamp": {
+      "text": "설립",
+      "at": "세워졌다고"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    37,
+    38
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "top": "1973.6.26",
+     "text": "상장",
+     "label": "유가증권시장 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "book",
+     "top": "1974.3",
+     "text": "모나미",
+     "label": "사명 변경 (DART)",
+     "at": "1974년"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    39
+   ],
+   "who": "song",
+   "side": "right",
+   "set": "office",
+   "time": "dusk",
+   "emotion": "smug",
+   "pose": "hips",
+   "labels": [
+    {
+     "text": "볼펜 이름 = 회사 이름",
+     "at": "집어삼킨",
+     "color": "cream",
+     "x": 600,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    40,
+    41
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "몇 자루나 팔렸을까?",
+    "at": "몇",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "모두의 필통에 있던 볼펜",
+   "sub": "2장",
+   "hold": 1.6
+  },
+  {
+   "kind": "title",
+   "s": [
+    42
+   ],
+   "text": "두 번째 '혹'"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    43,
+    44
+   ],
+   "value": {
+    "from": 0,
+    "to": 34,
+    "suffix": "억 자루",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "2010년 기준 누적 판매 (보도)",
+   "icon": "trophy",
+   "compare": {
+    "text": "국민 1명당 수십 자루 (계산)",
+    "icon": "heart",
+    "at": "수십"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    45,
+    46,
+    47
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "top": "1963",
+     "text": "사인펜",
+     "label": "매직펜도 (공식)",
+     "at": "+0.2"
+    },
+    {
+     "name": "gift",
+     "text": "프러스펜",
+     "label": "네임펜 · 보드마카 (공식)",
+     "at": "프러스펜,"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    48,
+    49,
+    50
+   ],
+   "set": "street",
+   "shop": "성수동 공장",
+   "time": "day",
+   "tag": "1963 · 1970 · 1988",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "happy",
+     "pose": "present"
+    },
+    {
+     "id": "emp2",
+     "x": 1150,
+     "emotion": "smile",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "1988 안산 새 공장 (공식)",
+     "at": "안산에",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    51,
+    52,
+    53
+   ],
+   "places": [
+    {
+     "name": "태국 1989",
+     "x": 1100,
+     "y": 760
+    },
+    {
+     "name": "상하이 2001",
+     "x": 1250,
+     "y": 520
+    },
+    {
+     "name": "폴란드 2001",
+     "x": 520,
+     "y": 380
+    }
+   ],
+   "vehicle": "plane",
+   "at": "+0.3",
+   "labels": [
+    {
+     "text": "1990 항소: 파카·워터맨 수입 (공식)",
+     "at": "파카와",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    54,
+    55
+   ],
+   "hand": "song",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2000년 2월 17일 (DART)",
+     "text": "송삼석 → 장남 송하경 증여",
+     "at": "+0.2",
+     "stamp": {
+      "text": "최대주주",
+      "at": "최대주주는"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    56
+   ],
+   "who": "hk",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "lower_third": {
+    "name": "송하경",
+    "sub": "2대 최대주주 (DART)",
+    "at": "+0.2"
+   },
+   "labels": [
+    {
+     "text": "창립 50주년",
+     "at": "50주년을",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    57,
+    58,
+    59
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2010년 9월 (DART)",
+     "rows": [
+      [
+       "안산 공장 부지",
+       "203억"
+      ]
+     ],
+     "text": "매각",
+     "at": "+0.2",
+     "ring_at": "203억"
+    },
+    {
+     "type": "letter",
+     "title": "사업보고서 (DART)",
+     "text": "생산 부문 아웃소싱",
+     "at": "아웃소싱을"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    60,
+    61,
+    62,
+    63
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     43,
+     42,
+     41
+    ],
+    "labels": [
+     "2022년",
+     "2023년",
+     "2024년"
+    ],
+    "suffix": "%",
+    "title": "주요 문구 5개사 중 모나미 매출 비중 (DART)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "2024년 단독 매출 947억 (DART)",
+     "at": "947억",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    64
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "1등, 그러나 몫은 줄어",
+     "at": "1등",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    65,
+    66
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "문서 자동화 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_down",
+     "label": "인구 감소 → 필기 수요 감소 (DART)",
+     "at": "인구"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    67
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "song",
+     "emotion": "calm",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "창업자 2022년 별세 (보도)",
+     "at": "2022년에",
+     "color": "cream",
+     "x": 1350,
+     "y": 260,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    68
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "볼펜 말고 무엇으로?",
+    "at": "무엇으로",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "땅을 판 해의 이익",
+   "sub": "3장",
+   "hold": 1.6
+  },
+  {
+   "kind": "icon",
+   "s": [
+    69,
+    70,
+    71
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "top": "2014",
+     "text": "153 리미티드",
+     "label": "고급 필기구 (공식)",
+     "at": "+0.2"
+    },
+    {
+     "name": "gift",
+     "top": "2017 · 2018",
+     "text": "골드 · 네오",
+     "label": "153 만년필 (공식)",
+     "at": "골드,"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    72,
+    73
+   ],
+   "set": "street",
+   "shop": "컨셉스토어",
+   "time": "day",
+   "tag": "2015년",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "emp",
+     "x": 1200,
+     "emotion": "smile",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "문구 업계 첫 컨셉스토어 (공식)",
+     "at": "컨셉스토어를",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    74,
+    75,
+    76,
+    77
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "2022년 3월 주총 (DART)",
+     "text": "사업 목적: 화장품 제조·판매",
+     "at": "+0.2",
+     "stamp": {
+      "text": "추가",
+      "at": "정관에"
+     }
+    },
+    {
+     "type": "letter",
+     "title": "모나미코스메틱 (공식)",
+     "text": "용인 공장 신축 · 색조 OEM/ODM",
+     "at": "모나미코스메틱"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    78
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "장부를 움직인 건?",
+     "at": "장부를",
+     "color": "cream",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    79,
+    80
+   ],
+   "hand": "hk",
+   "items": [
+    {
+     "type": "contract",
+     "title": "2021년 9월 30일 (DART)",
+     "text": "용인 수지구 동천동 땅·건물",
+     "at": "+0.2",
+     "stamp": {
+      "text": "830억",
+      "at": "830억"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    81
+   ],
+   "text": "세 번째 '혹'"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    82,
+    83,
+    84,
+    85
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     157,
+     51
+    ],
+    "labels": [
+     "순이익",
+     "영업이익"
+    ],
+    "suffix": "억",
+    "title": "2021년 연결 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "이유: 투자부동산 처분이익 (DART)",
+     "at": "투자부동산",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    86,
+    87,
+    88
+   ],
+   "value": {
+    "from": 1322,
+    "to": 1495,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2022년 매출 · 최근 5년 최대 (DART)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "영업이익 63억 (DART)",
+    "icon": "coins",
+    "at": "영업이익도"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    89,
+    90
+   ],
+   "who": "hk",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "순이익 33억 · 기저효과 (DART)",
+     "at": "33억",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    91,
+    92
+   ],
+   "set": "street",
+   "shop": "용인 새 공장",
+   "time": "dusk",
+   "tag": "2022년 11월",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "smile",
+     "pose": "present"
+    },
+    {
+     "id": "hk",
+     "x": 1200,
+     "emotion": "confident",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "물류창고 · 생산공장 신축 (DART)",
+     "at": "물류창고와",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    93
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "숫자가 거꾸로?",
+    "at": "거꾸로",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "3년 연속 커진 적자",
+   "sub": "4장",
+   "hold": 1.6
+  },
+  {
+   "kind": "counter",
+   "s": [
+    94,
+    95
+   ],
+   "value": {
+    "from": 63,
+    "to": -23,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2023년 영업손익 (DART)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "적자 전환",
+    "icon": "warning",
+    "at": "적자로"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    96,
+    97
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     -23,
+     -38,
+     -59
+    ],
+    "labels": [
+     "2023년",
+     "2024년",
+     "2025년"
+    ],
+    "suffix": "억",
+    "title": "연결 영업손익 (DART)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    98
+   ],
+   "text": "네 번째 '혹'"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    99,
+    100
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1415,
+     1331,
+     1310
+    ],
+    "labels": [
+     "2023년",
+     "2024년",
+     "2025년"
+    ],
+    "suffix": "억",
+    "title": "연결 매출 (DART)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "영업손실 3년 연속 확대",
+     "at": "3년",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    101,
+    102
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "공시가 밝힌 이유 (DART)",
+     "text": "매출액 감소 · 매출원가율 증가",
+     "at": "+0.2",
+     "ring_at": "매출원가율"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    103,
+    104
+   ],
+   "value": {
+    "from": 0,
+    "to": -107,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2025년 순손익 (DART)",
+   "icon": "moneybag",
+   "compare": {
+    "text": "환율 변동성 증가 (DART)",
+    "icon": "warning",
+    "at": "환율"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    105,
+    106
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2025년 결산 배당 (DART)",
+     "rows": [
+      [
+       "주당",
+       "30원"
+      ],
+      [
+       "총액",
+       "약 5억 7,000만"
+      ]
+     ],
+     "text": "적자 속 배당",
+     "at": "+0.2",
+     "ring_at": "30원,"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    107,
+    108
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "적자는 어디서?",
+    "at": "적자는",
+    "thought": true
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    109,
+    110,
+    111,
+    112
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     4,
+     0.4,
+     -54
+    ],
+    "labels": [
+     "문구",
+     "컴퓨터 소모품",
+     "기타(특판·온라인·화장품)"
+    ],
+    "suffix": "억",
+    "title": "2026년 1~9월 부문 영업손익 (DART)",
+    "show_values": true,
+    "highlight": 2,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "적자 대부분은 문구 밖 (계산)",
+     "at": "대부분이",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    113
+   ],
+   "icons": [
+    {
+     "name": "factory",
+     "text": "20%",
+     "label": "화장품 공장 가동률 (보도)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    114,
+    115,
+    116
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "2025년 11월 11일 합병 (DART)",
+     "text": "항소 · 모나미이미징솔루션즈 흡수",
+     "at": "+0.2",
+     "stamp": {
+      "text": "합병",
+      "at": "흡수합병했습니다"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    117,
+    118,
+    119
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "tag": "2026년 3월 31일",
+   "chars": [
+    {
+     "id": "hk",
+     "x": 600,
+     "emotion": "calm",
+     "pose": "wave"
+    },
+    {
+     "id": "hy",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "right"
+    },
+    {
+     "id": "jh",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "idle"
+    }
+   ],
+   "lower_third": {
+    "name": "송하윤",
+    "sub": "대표이사 (DART)",
+    "at": "송하윤"
+   },
+   "labels": [
+    {
+     "text": "송재화 사장 사내이사 선임 (DART)",
+     "at": "송재화",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    120,
+    121,
+    122
+   ],
+   "value": {
+    "from": 0,
+    "to": 1954,
+    "suffix": "원",
+    "at": "+0.3"
+   },
+   "caption": "2025년 마지막 거래일 종가 (네이버 증권)",
+   "icon": "calendar",
+   "compare": {
+    "text": "그런데 불붙은 날들",
+    "icon": "warning",
+    "at": "불이"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "세 번 뛰고 세 번 내려온 주가",
+   "sub": "5장",
+   "hold": 1.6
+  },
+  {
+   "kind": "wide",
+   "s": [
+    123,
+    124
+   ],
+   "set": "street",
+   "shop": "문구점",
+   "time": "day",
+   "tag": "2019년 여름",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 760,
+     "emotion": "angry",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "cust2",
+     "x": 1200,
+     "emotion": "excited",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "불매운동 → 국산 문구 (보도)",
+     "at": "불매운동이",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    125,
+    126
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     2500,
+     8950
+    ],
+    "labels": [
+     "7월 초",
+     "8월 6일 장중"
+    ],
+    "suffix": "원",
+    "title": "2019년 모나미 주가 (보도 · 네이버)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "그리고 다시 제자리",
+     "at": "다시",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    127,
+    128
+   ],
+   "time": "day",
+   "tag": "2025년 8월 25일 · 미국 백악관",
+   "labels": [
+    {
+     "text": "한미 정상회담",
+     "at": "한미",
+     "color": "gold",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    129,
+    130
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "보도",
+     "text": "방명록 서명 펜을 칭찬",
+     "at": "+0.2",
+     "ring_at": "칭찬했다고"
+    },
+    {
+     "type": "letter",
+     "title": "보도된 말",
+     "text": "펜 두께가 마음에 든다",
+     "at": "두께가"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    131,
+    132
+   ],
+   "value": {
+    "from": 1982,
+    "to": 2575,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2025년 8월 26일 종가 · 상한가 (네이버 증권)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "하루 +29.92% (보도)",
+    "icon": "trophy",
+    "at": "29.92%"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    133
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "text": "3,190원",
+     "label": "8월 27일 장중 (네이버)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    134
+   ],
+   "text": "다섯 번째 '혹'"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    135,
+    136,
+    137
+   ],
+   "colors": [
+    "#F6C7B6",
+    "#D8E8F6"
+   ],
+   "left": {
+    "who": "m1",
+    "title": "모나미가 만든 펜? 아님 (보도)",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "emp2",
+    "title": "수제 만년필 공방 제작 · 연결고리는 펜심? (보도)",
+    "emotion": "calm",
+    "pose": "explain",
+    "at": "공방이"
+   },
+   "stamp": {
+    "text": "확인 안 됨",
+    "at": "확인되지",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    138
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "펜 한 자루에 하루 30%",
+     "at": "펜",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    139,
+    140
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1982,
+     2575,
+     1954
+    ],
+    "labels": [
+     "8월 25일",
+     "8월 26일",
+     "12월 30일"
+    ],
+    "suffix": "원",
+    "title": "2025년 모나미 종가 (네이버 증권)",
+    "show_values": true,
+    "highlight": 2,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "랠리 전 자리로",
+     "at": "랠리",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    141,
+    142
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#E6E6E6"
+   ],
+   "left": {
+    "who": "cust",
+    "title": "불매운동 · 대통령의 펜",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "hk",
+    "title": "영업손실은 해마다 확대 (DART)",
+    "emotion": "worried",
+    "pose": "stressed",
+    "at": "영업손실은"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    143,
+    144,
+    145
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "세 번째 불씨는 규정?",
+    "at": "규정이었습니다",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "300억 원이라는 선",
+   "sub": "6장",
+   "hold": 1.6
+  },
+  {
+   "kind": "table",
+   "s": [
+    146,
+    147,
+    148
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "2026년 5월 13일 금융위 (보도)",
+     "text": "상장규정 개정 승인",
+     "at": "+0.2",
+     "stamp": {
+      "text": "승인",
+      "at": "승인합니다"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    149,
+    150,
+    151
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     200,
+     300,
+     500
+    ],
+    "labels": [
+     "~2026년 6월",
+     "2026년 7월 1일",
+     "2027년 1월 1일"
+    ],
+    "suffix": "억",
+    "title": "코스피 시가총액 상장 유지 기준 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "반년씩 앞당김 (보도)",
+     "at": "앞당긴",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    152,
+    153,
+    154,
+    155
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "새 규칙 (보도)",
+     "rows": [
+      [
+       "30거래일 미달",
+       "관리종목"
+      ],
+      [
+       "90거래일 중 45일 연속",
+       "못 넘으면 상폐 대상"
+      ]
+     ],
+     "text": "시가총액",
+     "at": "+0.2",
+     "ring_at": "45거래일"
+    },
+    {
+     "type": "letter",
+     "title": "동전주 규정 신설 (보도)",
+     "text": "1,000원 미만 30거래일 → 관리종목",
+     "at": "동전주"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    156,
+    157
+   ],
+   "value": {
+    "from": 0,
+    "to": 1588,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "300억 원 ÷ 1,889만 7,307주 (DART 계산)",
+   "icon": "target"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    158
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "6월 말 1,200원 (네이버)",
+     "at": "1,200원",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    159
+   ],
+   "text": "여섯 번째 '혹'"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    160,
+    161
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     248,
+     300
+    ],
+    "labels": [
+     "7월 7일 시가총액",
+     "새 기준"
+    ],
+    "suffix": "억",
+    "title": "모나미 시가총액 (보도 · 계산)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "52억 부족 (계산)",
+     "at": "52억",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    162
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hy",
+     "emotion": "worried",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "63년 국민 볼펜, 퇴출 위기",
+     "at": "쫓겨날",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    163,
+    164
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "hk",
+    "title": "3년째 적자",
+    "emotion": "tired",
+    "pose": "think",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "올라온 기준선",
+    "emotion": "calm",
+    "pose": "explain",
+    "at": "기준선이"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    165,
+    166
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "온라인에서 무슨 일이?",
+    "at": "온라인에서",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "개미가 산 국민 볼펜",
+   "sub": "7장",
+   "hold": 1.6
+  },
+  {
+   "kind": "table",
+   "s": [
+    167,
+    168,
+    169
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "7월 보도",
+     "text": "상폐 위기 한성기업 응원 매수",
+     "at": "+0.2"
+    },
+    {
+     "type": "phone",
+     "title": "온라인 커뮤니티 (보도)",
+     "text": "돈쭐 매수 → 모나미",
+     "at": "돈쭐"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    170,
+    171
+   ],
+   "set": "street",
+   "shop": "문구점",
+   "time": "day",
+   "tag": "2026년 7월",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 640,
+     "emotion": "excited",
+     "pose": "celebrate"
+    },
+    {
+     "id": "cust2",
+     "x": 1000,
+     "emotion": "happy",
+     "pose": "hold"
+    },
+    {
+     "id": "m1",
+     "x": 1360,
+     "emotion": "excited",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "제품도 사고, 주식도 사자 (보도)",
+     "at": "주식도",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    172,
+    173,
+    174
+   ],
+   "value": {
+    "from": 1310,
+    "to": 2145,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "7월 10일 종가 +25.66% (네이버 증권)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "시가총액 약 405억 · 기준선 위로 (보도)",
+    "icon": "trophy",
+    "at": "405억"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    175,
+    176
+   ],
+   "who": "jh",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "present",
+   "lower_third": {
+    "name": "송재화",
+    "sub": "사장 · 창업자 손자 (보도)",
+    "at": "+0.2"
+   },
+   "bubble": {
+    "who": "jh",
+    "text": "더 좋은 제품으로 보답 (보도)",
+    "at": "응원해"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    177,
+    178
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "text": "투자경고",
+     "label": "7월 14일 지정 (거래소)",
+     "at": "+0.2"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    179
+   ],
+   "text": "일곱 번째 '혹'"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    180,
+    181
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1260,
+     3730
+    ],
+    "labels": [
+     "7월 1일",
+     "7월 16일"
+    ],
+    "suffix": "원",
+    "title": "모나미 종가 (네이버 증권)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "보름 만에 +196% (계산)",
+     "at": "196%",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    182,
+    183,
+    184
+   ],
+   "value": {
+    "from": 3730,
+    "to": 4475,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "7월 16일 장중 · 52주 최고 (네이버 증권)",
+   "icon": "trophy",
+   "compare": {
+    "text": "종가 기준 시가총액 약 705억 (계산)",
+    "icon": "moneybag",
+    "at": "705억"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    185,
+    186
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "text": "7월 17일",
+     "label": "하루 매매 정지 (거래소)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "실적 변화 없는 테마성 수급 (보도)",
+     "at": "전문가들은"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "s": [
+    187,
+    188,
+    189
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     3730,
+     1517,
+     1588
+    ],
+    "labels": [
+     "7월 16일",
+     "7월 31일",
+     "300억 선"
+    ],
+    "suffix": "원",
+    "title": "모나미 종가 (네이버 · 계산)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "walk",
+   "s": [
+    190,
+    191
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "cust",
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "9월 30일 1,127원 (네이버)",
+     "at": "1,127원까지",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 85
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    192,
+    193
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "30일을 채우면?",
+    "at": "30일을",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "관리종목, 그리고 법원",
+   "sub": "8장",
+   "hold": 1.6
+  },
+  {
+   "kind": "table",
+   "s": [
+    194,
+    195
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "9월 22일 (거래소)",
+     "text": "관리종목 지정 우려 예고 · 300억 미달 25거래일",
+     "at": "+0.2",
+     "ring_at": "25거래일"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    196,
+    197
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "10월 2일 (거래소)",
+     "text": "관리종목 지정 · 사유: 시가총액 미달",
+     "at": "+0.2",
+     "stamp": {
+      "text": "관리종목",
+      "at": "관리종목으로"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    198,
+    199
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "text": "90 / 45",
+     "label": "90거래일 중 45일 연속 300억 (거래소)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "못 넘으면 상장폐지 사유",
+     "at": "못"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    200
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "같은 날, 법원에서",
+     "at": "법원에서",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    201
+   ],
+   "text": "여덟 번째 '혹'"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    202,
+    203,
+    204,
+    205
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "tag": "2026년 10월 2일 · 서울남부지법 (보도)",
+   "chars": [
+    {
+     "id": "an1",
+     "x": 760,
+     "emotion": "calm",
+     "pose": "explain"
+    },
+    {
+     "id": "emp",
+     "x": 1200,
+     "emotion": "excited",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "주연테크 · 케이엠제약 가처분 인용 (보도)",
+     "at": "주연테크와",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 75
+    },
+    {
+     "text": "관리종목 지정 정지는 기각",
+     "at": "관리종목",
+     "color": "cream",
+     "x": 960,
+     "y": 380,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    206,
+    207,
+    208
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "10월 7일 거래소 안내 (공시)",
+     "text": "관리종목 유지 · 상장폐지 절차 유예",
+     "at": "+0.2",
+     "stamp": {
+      "text": "유예",
+      "at": "유예한다는"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    209,
+    210,
+    211
+   ],
+   "colors": [
+    "#D8E8F6",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "hy",
+    "title": "모나미: 직접 소송 아님",
+    "emotion": "calm",
+    "pose": "explain",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "거래소: 이의신청으로 다툼 (보도)",
+    "emotion": "confident",
+    "pose": "point",
+    "at": "거래소는"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    212
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "진행 중 · 결과 미정",
+     "at": "진행",
+     "color": "red",
+     "x": 600,
+     "y": 860,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    213,
+    214
+   ],
+   "value": {
+    "from": 1127,
+    "to": 775,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "11월 4일 장중 · 52주 최저 (네이버 증권)",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "table",
+   "s": [
+    215,
+    216
+   ],
+   "hand": "hy",
+   "items": [
+    {
+     "type": "letter",
+     "title": "11월 9일 기업가치 제고 계획 (공시)",
+     "text": "상장유지조건 진단 · 유동성 개선",
+     "at": "+0.2",
+     "ring_at": "상장유지조건"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    217,
+    218,
+    219,
+    220
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "11월 25일 (거래소)",
+     "text": "관리종목 지정 우려 예고 · 종가 1,000원 미만 25거래일",
+     "at": "+0.2",
+     "stamp": {
+      "text": "동전주",
+      "at": "주가였습니다"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    221
+   ],
+   "text": "아홉 번째 '혹'"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    222,
+    223
+   ],
+   "value": {
+    "from": 0,
+    "to": 27,
+    "suffix": "거래일",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "10월 22일~11월 27일 종가 1,000원 미만 (네이버 계산)",
+   "icon": "hourglass",
+   "compare": {
+    "text": "30거래일까지 사흘",
+    "icon": "warning",
+    "at": "사흘이"
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    224,
+    225
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     904,
+     1027,
+     995,
+     1003
+    ],
+    "labels": [
+     "11월 25일",
+     "11월 30일",
+     "12월 4일",
+     "12월 11일"
+    ],
+    "suffix": "원",
+    "title": "모나미 종가 (네이버 증권)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "1,000원 선 줄타기",
+     "at": "1,000원",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    226
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "지금 걸린 건?",
+    "at": "무엇이",
+    "thought": true
+   }
+  },
+  {
+   "kind": "title",
+   "text": "지금 주가에 걸린 변수",
+   "sub": "9장",
+   "hold": 1.6
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    227
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "지금 주가에 걸린 변수",
+     "at": "변수입니다",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    228,
+    229
+   ],
+   "value": {
+    "from": 0,
+    "to": 1003,
+    "suffix": "원",
+    "at": "+0.3"
+   },
+   "caption": "2026년 12월 11일 종가 (네이버 증권)",
+   "icon": "calendar",
+   "compare": {
+    "text": "시가총액 약 190억 (계산)",
+    "icon": "moneybag",
+    "at": "시가총액은"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    230,
+    231,
+    232,
+    233
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "text": "775~4,475",
+     "label": "52주 범위 원 (네이버 증권)",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_down",
+     "text": "-73.1%",
+     "label": "7월 16일 종가 대비 (계산)",
+     "at": "73.1%"
+    },
+    {
+     "name": "book",
+     "text": "0.26배",
+     "label": "주가순자산비율 (네이버)",
+     "at": "주가순자산비율은"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    234,
+    235,
+    236,
+    237
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 1~9월 연결 (DART)",
+     "rows": [
+      [
+       "매출",
+       "949억 (전년 979억)"
+      ],
+      [
+       "영업손실",
+       "55억 (전년 45억)"
+      ],
+      [
+       "순손실",
+       "81억"
+      ]
+     ],
+     "text": "아직 적자",
+     "at": "+0.2",
+     "ring_at": "55억"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    238,
+    239
+   ],
+   "number": 1,
+   "text": "500억 원",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "red"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    240,
+    241
+   ],
+   "value": {
+    "from": 1003,
+    "to": 2646,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "500억 원 ÷ 1,889만 7,307주 (계산)",
+   "icon": "target",
+   "compare": {
+    "text": "지금 주가의 약 2.6배 (계산)",
+    "icon": "chart_up",
+    "at": "2.6배입니다"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    242
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "적용 방식은 지켜봐야",
+     "at": "지켜봐야",
+     "color": "cream",
+     "x": 600,
+     "y": 860,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    243,
+    244,
+    245
+   ],
+   "number": 2,
+   "text": "1,000원 선",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "sky"
+  },
+  {
+   "kind": "list",
+   "s": [
+    246,
+    247,
+    248
+   ],
+   "number": 3,
+   "text": "법원",
+   "who": "m1",
+   "emotion": "thinking",
+   "badge": "gold"
+  },
+  {
+   "kind": "list",
+   "s": [
+    249
+   ],
+   "number": 4,
+   "text": "연간 실적",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red"
+  },
+  {
+   "kind": "table",
+   "s": [
+    250,
+    251,
+    252
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "지난해 일정 (DART)",
+     "text": "2월 23일 연간 실적 공시",
+     "at": "+0.2"
+    },
+    {
+     "type": "receipt",
+     "title": "2026년 연간 발표일",
+     "rows": [
+      [
+       "공시",
+       "미정"
+      ]
+     ],
+     "text": "4년 연속 적자?",
+     "at": "4년"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "s": [
+    253
+   ],
+   "text": "체크할 숫자 3"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    254
+   ],
+   "value": {
+    "from": 0,
+    "to": 2646,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "① 시가총액 500억 원 환산 (계산)",
+   "icon": "target"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    255
+   ],
+   "value": {
+    "from": 0,
+    "to": 1000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "② 종가 1,000원 선 (거래소 규정)",
+   "icon": "warning"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    256
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     -23,
+     -38,
+     -59
+    ],
+    "labels": [
+     "2023년",
+     "2024년",
+     "2025년"
+    ],
+    "suffix": "억",
+    "title": "③ 연간 영업손익 → 2026년은? (DART)",
+    "show_values": true,
+    "highlight": 2,
+    "at": "+0.3"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    257,
+    258
+   ],
+   "places": [
+    {
+     "name": "1963 볼펜 15원",
+     "x": 520,
+     "y": 600
+    },
+    {
+     "name": "2026.12.11 주가 1,003원",
+     "x": 1350,
+     "y": 560
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    259
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "calm",
+   "pose": "explain",
+   "stamp": {
+    "text": "화제 말고 장부",
+    "at": "숙제는",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    260,
+    261,
+    262,
+    263
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "emp",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "cust",
+    "caption": "15원짜리 볼펜에서 시작한 63년"
+   }
+  }
+ ]
+}

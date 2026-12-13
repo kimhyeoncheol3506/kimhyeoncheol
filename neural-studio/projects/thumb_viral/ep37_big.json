@@ -1,0 +1,24 @@
+{
+ "type": "A",
+ "brand": "#231916",
+ "ci": {
+  "png": "/home/user/kimhyeoncheol/neural-studio/assets/ci/monami_ci.png",
+  "box": [44, 52, 920, 510],
+  "pad": 0.1
+ },
+ "mascot": null,
+ "ticker": ["4,475", "3,730", "2,145", "1,588", "1,127", "1,027", "995", "775"],
+ "line1": "63년 팔린 153 볼펜",
+ "line2": "{{주가는 왜?}}",
+ "title_top": 185,
+ "title_box": [990, 900, "center"],
+ "size1": 120,
+ "size2": 150,
+ "big": {
+  "value": "1,003원",
+  "label": "7월 장중 4,475원 → 12월 11일 종가 (네이버)",
+  "color": "red",
+  "box": [60, 600, 1800, 300]
+ },
+ "stamp": "관리종목"
+}
