@@ -32,3 +32,101 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [9/69] 02_01 30s  십일월 첫 주 한 상자 이만 일천육백 원에서
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+여의도남자: 60문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/60] 02_02 58s  정점은 십일월 넷째 주, 삼만 오천백 원이었
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/60] 02_03 37s  이어서 다음 주 이만 오천칠백 원, 이번 주
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/60] 02_04 36s  눈여겨볼 건 이번 주 갑씨 십일월 첫 주 이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/60] 03_00 15s  경매 물량도 가치 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/60] 03_01 36s  깐굴 물량은 십일월 첫 주 팔천사백십삼 상자
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/60] 03_02 38s  이후엔 줄어서, 십일월 마지막 주와 십이월 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/60] 03_03 25s  흥미로운 건 물량이 줄었는데도 갑씨 내렸다는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/60] 03_04 37s  들어오는 굴보다 찾는 사람이 더 빨리 줄었을
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/60] 04_00 35s  산지별로 나눠 볼게요. 같은 산지끼리 비교하
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/60] 04_01 42s  물량이 가장 많은 통영은 정점 이만 팔천삼백
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[11/60] 04_02 40s  삼천포는 사만 이천구백 원에서 이만 일천오백
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[12/60] 04_03 44s  정점에서 많이 오른 산지일수록 많이 내렸습니
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[13/60] 04_04 54s  정점 주엔 산지 간 차이도 컸어요. 남해가 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[14/60] 04_05 34s  결국 많이 내린 쪽은, 김장철에 그만큼 많이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[15/60] 05_00 20s  작년 이맘때와 비교하면 어떨까요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[16/60] 05_01 60s  작년 십이월 팔일부터 십일까지 평균은 한 상
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[17/60] 05_02 45s  정리하면, 두 주 전 정점과 비교하면 크게 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[18/60] 05_03 35s  폭락이라기보다, 김장철에 올랐던 만큼 내려온
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[19/60] 06_00 29s  소매가는 어땠을까요? 에이티 조사를 인용한 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[20/60] 06_01 55s  굴 일 킬로그램 전국 평균 소매가는 시월 이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[21/60] 06_02 53s  같은 보도에서 십일월 이십일 소매가는 작년보
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[22/60] 06_03 35s  평년 소매가 이만 이천오백이십오 원과 비교해
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[23/60] 06_04 42s  보도는 양식 시설과 출하가 늘고, 대형마트 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[24/60] 06_05 40s  유통 단계마다 갑씨 따로 움직여서, 경매가가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[25/60] 07_00 32s  출하 초반엔 왜 그렇게 올랐을까요? 보도에 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[26/60] 07_01 50s  일본 최대 굴 산지에서 고수온 등으로 알굴 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[27/60] 07_02 34s  실제로 올해 일월부터 시월까지 한국 굴 수출
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[28/60] 07_03 44s  반면 국내 굴 양식 시설도 이 점 구 퍼센트
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[29/60] 08_00 26s  정점이 왜 십일월 넷째 주였을까요? 김장 시
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[30/60] 08_01 42s  농업관측센터 조사에서 김장 시기로 가장 많이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[31/60] 08_02 41s  올해는 김장배추 수요가 구 점 일 퍼센트 줄
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[32/60] 08_03 47s  김장 대목이 짧고 굵게 지나가면서, 굴 수요
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[33/60] 09_00 31s  굴을 살 때 값만큼 중요한 게 안전이에요. 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[34/60] 09_01 29s  먼저 포장에 가열조리용, 또는 익혀 먹는 이
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[35/60] 09_02 30s  이런 표시가 있으면, 속까지 팔십오 도 이상
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[36/60] 09_03 37s  노로바이러스는 열에 약해서, 식약처는 굴국밥
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[37/60] 09_04 39s  익히지 않은 어패류는 노로바이러스 감염 경로
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[38/60] 10_00 32s  요즘 삼배체굴 이야기도 많이 들리죠. 노량진
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[39/60] 10_01 44s  올해 삼배체굴이라는 이름으로 거래된 건 십월
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.29
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[40/60] 10_02 109s  기록이 한 건뿐이라 일반 깐굴과 갑쓸 비교하
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
