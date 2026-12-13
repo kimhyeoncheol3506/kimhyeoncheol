@@ -1,0 +1,73 @@
+# 기아 쇼츠 시리즈 2편 (2026-12-13). 대본: series/대본_기아_삼성바이오_수정본.md. 썸네일(플로우) 전 업로드 금지.
+slug: series_kia_2
+format: short
+title: 판매 7.9% 늘었는데, 기아 이익은 왜? #shorts
+summary: '기아 3분기 도매 판매는 84만 7,355대로 1년 전보다 7.9% 늘었습니다(회사 발표). 전동화 차량 판매는 30만 대로 47% 늘었습니다(보도).
+
+  그런데 재료비 부담 3,680억 원, 중동 분쟁 2,090억 원이 이익을 깎았습니다(보도). 둘을 합치면 약 5,770억 원입니다(계산).
+
+  다음 편: 국내 점유율 36.8%, 기아 주가는?
+
+  사실만 정리한 교양 콘텐츠이며 투자 권유가 아닙니다.
+
+  '
+tags: ['#기아', '#기아실적', '#자동차주', '#월급쟁이재테크', '#쇼츠']
+voice: {backend: voicebox, name: 여의도여자, speed: 1.1}
+bgm_mood: calm
+topic: {kind: evergreen}
+numbers_ok: ['1', '2', '3']
+sources:
+- id: kia_ir
+  outlet: 기아 — 2026년 3분기 경영실적 발표
+  title: 기아, 2026년 3분기 경영실적 발표
+  date: 2026-10-30
+  url: https://www.hyundaimotorgroup.com/ko/news/kia-2026-q3-earnings
+  verified: true
+  facts: ['84만 7,355', '847355', '7.9%', '7.9', '30만', '47%', '2026', '3분기', '24.3%']
+- id: cost
+  outlet: 디지털데일리·헤럴드경제 (기아 3분기 컨퍼런스콜 보도)
+  title: 기아 3분기 어닝쇼크…원자재·중동전쟁에 발목
+  date: 2026-10-30
+  url: https://www.ddaily.co.kr/page/view/2026103016335501173
+  verified: true
+  facts: ['3,680억', '3680', '2,090억', '2090', '5,770억', '5770', '1.9%']
+- id: next
+  outlet: 서울경제 (국내 점유율 보도)
+  title: 기아, 영업익 24.3% 증가...국내 점유율 역대 최고 36.8%
+  date: 2026-10-30
+  url: https://m.sedaily.com/article/20108301
+  verified: true
+  facts: ['36.8%', '36.8']
+beats:
+- role: hook
+  say: 기아는 판매가 늘었는데, 이익은 왜 기대만큼 안 늘었을까요?
+  scene: {kind: hook, small: 기아 · 2026년 3분기, line1: 판매는 늘었는데, line2: '[이익은 왜?]'}
+- role: twist
+  say: 3분기 도매 판매는 [[84만 7,355대]], 1년 전보다 7.9% 늘었습니다.
+  source: 기아 3분기 실적 (회사 발표)
+  scene: {kind: reveal, small: 기아 3분기 도매 판매 (회사 발표), word: '84만 7,355대', size: 120, tag: 1년 전보다 +7.9%}
+  sync: {at: [0, 84만]}
+- role: twist
+  say: 전동화 차량은 [[30만 대]]로 47% 늘었습니다.
+  source: 기아 3분기 실적 (보도)
+  scene: {kind: reveal, small: 전동화 차량 판매 (보도), word: 30만 대, size: 150, tag: 1년 전보다 +47%}
+  sync: {at: [0, 30만]}
+- role: core
+  say: 그런데 재료비 부담이 [[3,680억 원]], 중동 분쟁이 [[2,090억 원]]을 깎았습니다.
+  source: 기아 컨퍼런스콜 (보도)
+  scene:
+    kind: list
+    label: 이익을 깎은 것 (보도)
+    items: ['재료비 [3,680억 원]', '중동 분쟁 [2,090억 원]']
+  sync: {at: [0, 3,680억, 2,090억]}
+- role: pov
+  say: 둘을 합치면 약 [[5,770억 원]]입니다.
+  source: 계산 (3,680억 + 2,090억)
+  scene: {kind: reveal, small: 합계 (계산), word: 약 5,770억, size: 130, tag: '3,680억 + 2,090억'}
+  sync: {at: [0, 5,770억]}
+- role: todo
+  say: 재료비와 중동 변수가 풀리는지가 이익 회복의 열쇠입니다.
+  scene: {kind: hook, small: 주가 변수 한 줄, line1: 재료비와 중동, line2: '[풀리면 회복?]'}
+- role: end
+  say: 구독하면 다음 편 알림.
+  scene: {kind: hook, small: 구독하면 다음 편 알림, line1: 다음 편, line2: '[국내 점유율 36.8%, 주가는?]'}
