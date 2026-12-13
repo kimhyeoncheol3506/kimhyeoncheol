@@ -1,5 +1,5 @@
 {
- "total": 468.01,
+ "total": 448.94,
  "sections": [
   {
    "id": "sc00",
@@ -35,61 +35,61 @@
    "id": "sc05",
    "name": "작년 이맘때와 비교",
    "kind": "calc",
-   "start": 158.3
+   "start": 143.97
   },
   {
    "id": "sc06",
    "name": "소매가는 어땠나",
    "kind": "calc",
-   "start": 184.89
+   "start": 170.55
   },
   {
    "id": "sc07",
    "name": "출하 초반엔 왜 올랐나",
    "kind": "calc",
-   "start": 226.9
+   "start": 212.56
   },
   {
    "id": "sc08",
    "name": "김장 수요와 겹친 정점",
    "kind": "calc",
-   "start": 253.6
+   "start": 239.26
   },
   {
    "id": "sc09",
    "name": "노로바이러스 안전 수칙 (식약처)",
    "kind": "checklist",
-   "start": 284.26
+   "start": 269.92
   },
   {
    "id": "sc10",
    "name": "삼배체굴은?",
    "kind": "calc",
-   "start": 316.85
+   "start": 297.78
   },
   {
    "id": "sc11",
    "name": "지금 사는 법",
    "kind": "checklist",
-   "start": 339.56
+   "start": 320.49
   },
   {
    "id": "sc12",
    "name": "점검 결과 요약",
    "kind": "table",
-   "start": 366.9
+   "start": 347.84
   },
   {
    "id": "sc13",
    "name": "자주 묻는 질문",
    "kind": "faq",
-   "start": 389.23
+   "start": 370.16
   },
   {
    "id": "sc14",
    "name": "마무리",
    "kind": "outro",
-   "start": 427.74
+   "start": 408.67
   }
  ]
 }

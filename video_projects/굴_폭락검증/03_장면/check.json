@@ -11,7 +11,7 @@
       {
         "code": "timeline_track_too_dense",
         "severity": "warning",
-        "message": "Track 1 has 232 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "message": "Track 1 has 223 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "/home/user/kimhyeoncheol/video_projects/굴_폭락검증/03_장면/hf/compositions/captions.html",
@@ -43,7 +43,7 @@
       {
         "code": "content_overlap",
         "severity": "error",
-        "time": 38.226,
+        "time": 40.354,
         "selector": "#sc01-x0 > div:nth-of-type(3)",
         "message": "Two text blocks overlap and may render unreadable.",
         "rect": {
@@ -65,22 +65,22 @@
           "width": 829.72,
           "height": 55
         },
-        "firstSeen": 38.226,
+        "firstSeen": 40.354,
         "lastSeen": 46.82,
         "occurrences": 5,
         "heldMs": 500,
         "times": [
-          38.226,
-          38.726,
-          42.068,
-          44.266,
+          40.354,
+          40.854,
+          41.991,
+          45.398,
           46.82
         ]
       },
       {
         "code": "content_overlap",
         "severity": "error",
-        "time": 47.326,
+        "time": 48.08,
         "selector": "#sc01-x0 > div:nth-of-type(2)",
         "message": "Two text blocks overlap and may render unreadable.",
         "rect": {
@@ -102,31 +102,32 @@
           "width": 186.61,
           "height": 38
         },
-        "firstSeen": 47.326,
-        "lastSeen": 57.843,
-        "occurrences": 6,
+        "firstSeen": 48.08,
+        "lastSeen": 60.531,
+        "occurrences": 7,
         "heldMs": 500,
         "times": [
-          47.326,
-          47.826,
-          51.27,
-          52.585,
-          55.083,
-          57.843
+          48.08,
+          48.58,
+          50.443,
+          53.953,
+          55.487,
+          58.423,
+          60.531
         ]
       }
     ],
-    "duration": 468.006,
+    "duration": 448.939,
     "samples": [
-      26,
-      78.001,
-      130.002,
-      182.002,
-      234.003,
-      286.004,
-      338.004,
-      390.005,
-      442.006
+      24.941,
+      74.823,
+      124.705,
+      174.587,
+      224.47,
+      274.352,
+      324.234,
+      374.116,
+      423.998
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -151,14 +152,14 @@
     "findings": [],
     "enabled": true,
     "samples": [
-      26,
-      130.002,
-      234.003,
-      338.004,
-      442.006
+      24.941,
+      124.705,
+      224.47,
+      324.234,
+      423.998
     ],
-    "checked": 66,
-    "passed": 66
+    "checked": 57,
+    "passed": 57
   },
   "craft": {
     "ok": true,
@@ -169,7 +170,7 @@
       {
         "code": "dead_stretch",
         "severity": "warning",
-        "message": "Nothing on screen changes for 9.50 s (455.50–465.01 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "message": "Nothing on screen changes for 9.74 s (436.20–445.94 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "index.html",
@@ -179,14 +180,14 @@
           "width": 0,
           "height": 0
         },
-        "time": 455.505,
-        "seconds": 9.501,
+        "time": 436.198,
+        "seconds": 9.741,
         "floorSeconds": 3,
-        "until": 465.006
+        "until": 445.939
       }
     ],
     "enabled": true,
-    "step": 0.7810000000000059,
+    "step": 0.7490000000000236,
     "samples": 599
   },
   "audio": {
@@ -207,14 +208,14 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "ebb62d39-9858-4d8b-95e5-dc7d41d0c5d1",
+    "id": "23084bf6-f180-4e65-bc1a-dc3005355613",
     "revision": null,
-    "report": "/home/user/kimhyeoncheol/video_projects/굴_폭락검증/03_장면/hf/.hyperframes/artifacts/checks/ebb62d39-9858-4d8b-95e5-dc7d41d0c5d1.json",
+    "report": "/home/user/kimhyeoncheol/video_projects/굴_폭락검증/03_장면/hf/.hyperframes/artifacts/checks/23084bf6-f180-4e65-bc1a-dc3005355613.json",
     "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
-    "latestVersion": "0.10.31",
+    "latestVersion": "0.10.40",
     "updateAvailable": true
   }
 }
