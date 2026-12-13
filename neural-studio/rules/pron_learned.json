@@ -7788,10 +7788,10 @@
   ]
  },
  "분기": {
-  "count": 23,
+  "count": 24,
   "heard": "산본",
   "say": null,
-  "sentences": 20,
+  "sentences": 21,
   "status": "manual",
   "updated": "2026-12-13",
   "voices": [
@@ -9163,10 +9163,10 @@
   ]
  },
  "삼십일조": {
-  "count": 3,
+  "count": 4,
   "heard": "쪽",
   "say": "삼십일쪼",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -14610,10 +14610,10 @@
   ]
  },
  "이익률": {
-  "count": 2,
+  "count": 3,
   "heard": "인",
   "say": "이잉뉼",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -17041,10 +17041,10 @@
   ]
  },
  "증권": {
-  "count": 33,
+  "count": 34,
   "heard": "",
   "say": "증꿘",
-  "sentences": 16,
+  "sentences": 17,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [

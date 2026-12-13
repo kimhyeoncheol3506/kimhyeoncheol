@@ -105,7 +105,7 @@ beats:
     line1: 다음 분기
     line2: '[이익률 회복?]'
 - role: end
-  say: 구독하면 다음 편 알림. 판매는 늘었는데, 이익은 왜?
+  say: 구독하면 다음 편 알림.
   scene:
     kind: hook
     small: 구독하면 다음 편 알림
