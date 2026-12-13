@@ -12,6 +12,15 @@ FONTDIR = os.path.expanduser("~/.cache/ranking-video/fonts")
 PATTERNS = "/home/user/kimhyeoncheol/.claude/skills/ranking-video/patterns"; sys.path.insert(0, PATTERNS)
 import theme as TH
 TM = TH.load(ROOT); _c = TM["c"]
+# ── v2 B-roll(세로): 09_소재/broll/vclip*.mp4 → 장면 뒤 실사 영상, 장면 배경 반투명 ──
+import glob as _glob
+BROLL = sorted(_glob.glob(f"{ROOT}/09_소재/broll/vclip*.mp4"))
+if BROLL:
+    _layer0 = TH.layer
+    def _layer(T, P, body, w=1080, h=1920):
+        h0 = _layer0(T, P, body, w, h); i = h0.index("></div>") + 7
+        return '<div style="position:absolute;inset:0;background:linear-gradient(180deg,#00000090 0%,#000000b0 55%,#000000d0 100%)"></div>' + h0[i:]
+    TH.layer = _layer
 INK, GOLD, GOLD2, IVORY, MUTE, DOWN, UP = _c["ink"], _c["acc"], _c["acc2"], _c["text"], _c["mute"], _c["down"], _c["up"]
 CARD, CARD2 = _c["card"], _c["card2"]
 MARKET = D.get("market_label", "노량진")
@@ -55,6 +64,7 @@ for i, (c, t0) in enumerate(marks):
 css = (FONTS + f"#root{{position:absolute;inset:0;overflow:hidden;color:{IVORY};font-family:PX,sans-serif}}.bg{{position:absolute;inset:0;{TH.bg_css(TM, 1080, 1920)}}}"
        + TH.head_css(TM) + f".num{{font-family:PXB,PX;font-weight:800}}.kick{{font-size:40px;letter-spacing:.14em;color:{GOLD};font-weight:700}}"
        + TH.card_css(TM, "50px 30px") + ".card .kick{margin-bottom:26px}")
+if BROLL: css = css.replace(TH.bg_css(TM, 1080, 1920), "background:linear-gradient(180deg,#00000080 0%,#000000a8 50%,#000000cc 100%)")
 js = 'const tl = gsap.timeline({ paused: true }); const $ = (i) => document.getElementById(i);'
 js += 'tl.fromTo($("hk"), { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, 0);'
 for i, (c, t0) in enumerate(marks):
@@ -103,10 +113,20 @@ if not EST:  # 음성 + 잔잔한 BGM, -14 LUFS
     with wave.open(tmp, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ac", "2", "-ar", str(SR), f"{HF}/assets/audio.wav"], check=True); os.remove(tmp)
     audio_tag = f'<audio id="narr" src="assets/audio.wav" data-start="0" data-duration="{TOTAL:.3f}" data-volume="1" data-track-index="5"></audio>'
+vids = ""
+if BROLL:
+    os.makedirs(f"{HF}/assets/broll"); t, k2 = 0.0, 0
+    ds = [(os.path.basename(f), float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)) for f in BROLL]
+    for f in BROLL: shutil.copy(f, f"{HF}/assets/broll/{os.path.basename(f)}")
+    while t < TOTAL - 0.05:
+        n, d = ds[k2 % len(ds)]; d = min(d - 0.1, TOTAL - t)
+        vids += f'<video id="bv{k2}" src="assets/broll/{n}" muted playsinline data-start="{t:.3f}" data-duration="{d:.3f}" data-track-index="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>'
+        t += d; k2 += 1
 open(f"{HF}/index.html", "w", encoding="utf-8").write(
     f'<!doctype html><html lang="ko"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/><script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>'
     f'<style>html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:{INK}}}</style></head><body>'
     f'<div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL:.3f}" data-width="1080" data-height="1920">'
+    f'{vids}'
     f'<div id="sc" data-composition-id="sc" data-composition-src="compositions/sc.html" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>'
     f'<div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:50"></div>'
     f'{audio_tag}</div>'
