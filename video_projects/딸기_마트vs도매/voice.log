@@ -18,3 +18,19 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [2/57] 00_01 148s  같은 주 가락시장 경매가는, 오백 그램으로 
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/57] 00_02 123s  약 일 점 팔 배 차이. 이걸 알면 이번 겨
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/57] 01_00 35s  오백 그램 기준으로 나란히 놓아 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/57] 01_01 57s  경매장 상품은 칠천 원, 소매 평균은 십이월
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/57] 01_02 52s  한 달 전 소매가가 만 팔천삼백사십사 원이었
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/57] 01_03 56s  이 차이엔 운송과 포장, 매장 비용, 무르거
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/57] 02_00 38s  이번 시즌 경매가는 어떻게 움직였을까요?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/57] 02_01 63s  첫물이 몰린 십일월 십이일엔 오백 그램 환산
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[10/57] 02_02 37s  십이월 평균으로는 작년보다 십사 퍼센트 낮습
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
