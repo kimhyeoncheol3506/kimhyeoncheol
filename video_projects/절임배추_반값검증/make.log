@@ -684,3 +684,70 @@ short1: 37.5초, 자막 25, 장면 전환 6회
 [initSession:beginframe] applyVideoMetadataHints complete (2601ms)
 [initSession:beginframe] media + fonts + tailwind ready (2627ms)
 [initSession:beginframe] static-frame dedup: disabled (capture mode beginframe, not screenshot) (2648ms)
+[INFO] [Compiler] Inlined CDN script: https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js
+[INFO] [Compiler] Embedded local font file: assets/fonts/NanumMyeongjo-ExtraBold.ttf (3106 KB → data URI)
+[INFO] [Compiler] Embedded local font file: assets/fonts/Pretendard-Bold.otf (1540 KB → data URI)
+[INFO] [Compiler] Embedded local font file: assets/fonts/Pretendard-SemiBold.otf (1547 KB → data URI)
+[INFO] [Compiler] Embedded local font file: assets/fonts/Pretendard-ExtraBold.otf (1532 KB → data URI)
+[INFO] [Compiler] Embedded local font file: assets/fonts/BlackHanSans-Regular.ttf (975 KB → data URI)
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7977.30, beginframe, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:beginframe] warmup loop started (0ms)
+[initSession:beginframe] page.goto start (0ms)
+[initSession:beginframe] page.goto complete (2335ms)
+[initSession:beginframe] GSAP proxy flush complete (2426ms)
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"render-options","rawFpsSource":"render-options","rawFps":30}
+[initSession:beginframe] pollHfReady complete (2542ms)
+[initSession:beginframe] pollSubCompositionTimelines complete (ready) (2545ms)
+[initSession:beginframe] applyVideoMetadataHints complete (2546ms)
+[initSession:beginframe] media + fonts + tailwind ready (2548ms)
+[initSession:beginframe] static-frame dedup: disabled (capture mode beginframe, not screenshot) (2558ms)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7977.30, beginframe, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:beginframe] warmup loop started (0ms)
+[initSession:beginframe] page.goto start (0ms)
+[initSession:beginframe] page.goto complete (2254ms)
+[initSession:beginframe] GSAP proxy flush complete (2336ms)
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"render-options","rawFpsSource":"render-options","rawFps":30}
+[initSession:beginframe] pollHfReady complete (2455ms)
+[initSession:beginframe] pollSubCompositionTimelines complete (ready) (2457ms)
+[initSession:beginframe] applyVideoMetadataHints complete (2458ms)
+[initSession:beginframe] media + fonts + tailwind ready (2461ms)
+[initSession:beginframe] static-frame dedup: disabled (capture mode beginframe, not screenshot) (2464ms)
+PASS  피크                 -4.7 dBFS          -1 이하 권장
+----------------------------------------------------------------------
+결과: FAIL 0 · WARN 1 · PASS 10
+PASS  피크                 -4.4 dBFS          -1 이하 권장
+----------------------------------------------------------------------
+결과: FAIL 0 · WARN 0 · PASS 11
+00:00 절임배추 20kg, 작년 vs 올해
+00:26 자료와 검증 방법
+00:51 정말 반값인가?
+01:20 절임배추 하루하루: 작년 vs 올해
+01:41 기간별 작년 vs 올해
+02:10 평년과 비교하면?
+02:37 6년치 12월 초 절임배추
+03:02 숫자 ① 생산이 늘었다
+03:45 숫자 ② 담그는 집이 줄었다
+04:16 숫자 ③ 포장김치로 옮겨 갔다
+04:41 그래도 절임배추는 인기
+05:09 지금 김장 비용은?
+05:33 원산지 표시 확인법 (공식 경로)
+06:01 검증 결과 요약
+06:26 자주 묻는 질문
+06:59 마무리
+-: OK
+total 33488
+drwxr-xr-x  2 root root     4096 Dec 13 03:20 .
+drwxr-xr-x 34 root root     4096 Dec 13 02:39 ..
+-rw-r--r--  1 root root 29317428 Dec 13 03:20 main.mp4.part-aa
+-rw-r--r--  1 root root       75 Dec 13 03:20 main.mp4.sha256
+-rw-r--r--  1 root root       39 Dec 13 03:20 pattern.txt
+-rw-r--r--  1 root root     2116 Dec 13 03:20 고정댓글.txt
+-rw-r--r--  1 root root     3189 Dec 13 03:20 설명란.txt
+-rw-r--r--  1 root root  2610961 Dec 13 03:20 쇼츠.mp4
+-rw-r--r--  1 root root  1080104 Dec 13 03:20 쇼츠_세로썸네일_1080x1920.png
+-rw-r--r--  1 root root      589 Dec 13 03:20 쇼츠_제목_설명.txt
+-rw-r--r--  1 root root   484982 Dec 13 03:20 썸네일_1280x720.png
+-rw-r--r--  1 root root   756343 Dec 13 03:20 썸네일_B안_1280x720.png
+-rw-r--r--  1 root root      340 Dec 13 03:20 제목_3안.txt
+완료: /home/user/kimhyeoncheol/video_projects/절임배추_반값검증/08_완성영상/완성영상_1080p.mp4 · /home/user/kimhyeoncheol/upload_ready/절임배추_반값검증
