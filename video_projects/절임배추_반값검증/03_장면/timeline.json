@@ -1,5 +1,5 @@
 {
- "total": 466.88,
+ "total": 458.97,
  "sections": [
   {
    "id": "sc00",
@@ -83,19 +83,19 @@
    "id": "sc13",
    "name": "검증 결과 요약",
    "kind": "table",
-   "start": 369.69
+   "start": 361.78
   },
   {
    "id": "sc14",
    "name": "자주 묻는 질문",
    "kind": "faq",
-   "start": 394.72
+   "start": 386.8
   },
   {
    "id": "sc15",
    "name": "마무리",
    "kind": "outro",
-   "start": 427.14
+   "start": 419.23
   }
  ]
 }

@@ -11,7 +11,7 @@
       {
         "code": "timeline_track_too_dense",
         "severity": "warning",
-        "message": "Track 1 has 229 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "message": "Track 1 has 224 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "/home/user/kimhyeoncheol/video_projects/절임배추_반값검증/03_장면/hf/compositions/captions.html",
@@ -43,7 +43,7 @@
       {
         "code": "content_overlap",
         "severity": "error",
-        "time": 361.964,
+        "time": 355.828,
         "selector": "#sc12-tb > div:nth-of-type(1) > div:nth-of-type(2)",
         "message": "Two text blocks overlap and may render unreadable.",
         "rect": {
@@ -65,21 +65,21 @@
           "width": 1534.83,
           "height": 171
         },
-        "firstSeen": 361.964,
-        "lastSeen": 367.21,
+        "firstSeen": 355.828,
+        "lastSeen": 360.985,
         "occurrences": 4,
-        "heldMs": 1497.000000000014,
+        "heldMs": 500,
         "times": [
-          361.964,
-          362.464,
-          363.461,
-          367.21
+          355.828,
+          356.328,
+          357.382,
+          360.985
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 25.938,
+        "time": 25.498,
         "selector": "#sc00-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -111,18 +111,18 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 25.938,
-        "lastSeen": 25.938,
+        "firstSeen": 25.498,
+        "lastSeen": 25.498,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          25.938
+          25.498
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 77.813,
+        "time": 76.494,
         "selector": "#sc02-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -154,18 +154,18 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 77.813,
-        "lastSeen": 77.813,
+        "firstSeen": 76.494,
+        "lastSeen": 76.494,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          77.813
+          76.494
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 129.689,
+        "time": 127.491,
         "selector": "#sc04-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -197,18 +197,18 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 129.689,
-        "lastSeen": 129.689,
+        "firstSeen": 127.491,
+        "lastSeen": 127.491,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          129.689
+          127.491
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 181.565,
+        "time": 178.487,
         "selector": "#sc06-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -240,18 +240,18 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 181.565,
-        "lastSeen": 181.565,
+        "firstSeen": 178.487,
+        "lastSeen": 178.487,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          181.565
+          178.487
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 233.441,
+        "time": 229.484,
         "selector": "#sc08-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -283,19 +283,19 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 233.441,
-        "lastSeen": 233.441,
+        "firstSeen": 229.484,
+        "lastSeen": 229.484,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          233.441
+          229.484
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 285.316,
-        "selector": "#sc10-wipe",
+        "time": 280.48,
+        "selector": "#sc09-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
           "left": 1920,
@@ -305,7 +305,7 @@
           "width": 1920,
           "height": 1080
         },
-        "containerSelector": "#sc10 > div:nth-of-type(1)",
+        "containerSelector": "#sc09 > div:nth-of-type(1)",
         "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
         "containerRect": {
           "left": 0,
@@ -319,26 +319,26 @@
           "right": 1920
         },
         "dataAttributes": {},
-        "sourceFile": "compositions/sc10.html",
+        "sourceFile": "compositions/sc09.html",
         "bbox": {
           "x": 1920,
           "y": 0,
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 285.316,
-        "lastSeen": 285.316,
+        "firstSeen": 280.48,
+        "lastSeen": 280.48,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          285.316
+          280.48
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 337.192,
-        "selector": "#sc12-wipe",
+        "time": 331.476,
+        "selector": "#sc11-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
           "left": 1920,
@@ -348,7 +348,7 @@
           "width": 1920,
           "height": 1080
         },
-        "containerSelector": "#sc12 > div:nth-of-type(1)",
+        "containerSelector": "#sc11 > div:nth-of-type(1)",
         "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
         "containerRect": {
           "left": 0,
@@ -362,25 +362,25 @@
           "right": 1920
         },
         "dataAttributes": {},
-        "sourceFile": "compositions/sc12.html",
+        "sourceFile": "compositions/sc11.html",
         "bbox": {
           "x": 1920,
           "y": 0,
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 337.192,
-        "lastSeen": 337.192,
+        "firstSeen": 331.476,
+        "lastSeen": 331.476,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          337.192
+          331.476
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 389.068,
+        "time": 382.473,
         "selector": "#sc13-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -412,18 +412,18 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 389.068,
-        "lastSeen": 389.068,
+        "firstSeen": 382.473,
+        "lastSeen": 382.473,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          389.068
+          382.473
         ]
       },
       {
         "code": "container_overflow",
         "severity": "info",
-        "time": 440.943,
+        "time": 433.469,
         "selector": "#sc15-wipe",
         "message": "Element extends outside a clipping layout container.",
         "rect": {
@@ -455,26 +455,26 @@
           "width": 1920,
           "height": 1080
         },
-        "firstSeen": 440.943,
-        "lastSeen": 440.943,
+        "firstSeen": 433.469,
+        "lastSeen": 433.469,
         "occurrences": 1,
         "heldMs": 0,
         "times": [
-          440.943
+          433.469
         ]
       }
     ],
-    "duration": 466.881,
+    "duration": 458.967,
     "samples": [
-      25.938,
-      77.813,
-      129.689,
-      181.565,
-      233.441,
-      285.316,
-      337.192,
-      389.068,
-      440.943
+      25.498,
+      76.494,
+      127.491,
+      178.487,
+      229.484,
+      280.48,
+      331.476,
+      382.473,
+      433.469
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -494,9 +494,34 @@
   "contrast": {
     "ok": true,
     "errorCount": 0,
-    "warningCount": 2,
+    "warningCount": 3,
     "infoCount": 0,
     "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.88:1; WCAG AA requires 3:1.",
+        "text": "마늘은 재고가 줄어 오를 수 있다는 전망",
+        "fg": "rgb(189,189,189)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 1.88,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(148,148,148)",
+        "large": true,
+        "selector": "div > div:nth-of-type(12) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(4) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc11.html",
+        "bbox": {
+          "x": 701.40625,
+          "y": 522,
+          "width": 517.171875,
+          "height": 40
+        },
+        "time": 331.476,
+        "times": [
+          331.476
+        ]
+      },
       {
         "code": "contrast_aa_failure",
         "severity": "warning",
@@ -517,9 +542,9 @@
           "width": 102.625,
           "height": 62
         },
-        "time": 440.943,
+        "time": 433.469,
         "times": [
-          440.943
+          433.469
         ]
       },
       {
@@ -542,27 +567,27 @@
           "width": 221.96875,
           "height": 62
         },
-        "time": 440.943,
+        "time": 433.469,
         "times": [
-          440.943
+          433.469
         ]
       }
     ],
     "enabled": true,
     "samples": [
-      25.938,
-      129.689,
-      233.441,
-      337.192,
-      440.943
+      25.498,
+      127.491,
+      229.484,
+      331.476,
+      433.469
     ],
     "checked": 47,
-    "passed": 45
+    "passed": 44
   },
   "craft": {
     "ok": true,
     "errorCount": 0,
-    "warningCount": 3,
+    "warningCount": 2,
     "infoCount": 0,
     "findings": [
       {
@@ -583,7 +608,7 @@
       {
         "code": "dead_stretch",
         "severity": "warning",
-        "message": "Nothing on screen changes for 3.12 s (111.46–114.58 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "message": "Nothing on screen changes for 8.49 s (447.47–455.97 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "index.html",
@@ -593,32 +618,14 @@
           "width": 0,
           "height": 0
         },
-        "time": 111.459,
-        "seconds": 3.118,
+        "time": 447.474,
+        "seconds": 8.493,
         "floorSeconds": 3,
-        "until": 114.577
-      },
-      {
-        "code": "dead_stretch",
-        "severity": "warning",
-        "message": "Nothing on screen changes for 7.91 s (455.97–463.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
-        "selector": "[data-composition-id]",
-        "dataAttributes": {},
-        "sourceFile": "index.html",
-        "bbox": {
-          "x": 0,
-          "y": 0,
-          "width": 0,
-          "height": 0
-        },
-        "time": 455.969,
-        "seconds": 7.912,
-        "floorSeconds": 3,
-        "until": 463.881
+        "until": 455.967
       }
     ],
     "enabled": true,
-    "step": 0.7790000000000035,
+    "step": 0.7660000000000196,
     "samples": 599
   },
   "audio": {
@@ -639,14 +646,14 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "599742d4-be96-4a70-aa65-cffd73c6300b",
+    "id": "8b8d7eb5-ec2c-4aef-963e-76aaf5b94f46",
     "revision": null,
-    "report": "/home/user/kimhyeoncheol/video_projects/절임배추_반값검증/03_장면/hf/.hyperframes/artifacts/checks/599742d4-be96-4a70-aa65-cffd73c6300b.json",
+    "report": "/home/user/kimhyeoncheol/video_projects/절임배추_반값검증/03_장면/hf/.hyperframes/artifacts/checks/8b8d7eb5-ec2c-4aef-963e-76aaf5b94f46.json",
     "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
-    "latestVersion": "0.10.31",
+    "latestVersion": "0.10.40",
     "updateAvailable": true
   }
 }
