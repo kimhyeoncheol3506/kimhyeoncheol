@@ -676,3 +676,11 @@ short1: 37.5초, 자막 25, 장면 전환 6회
 [BrowserManager] Browser launched (HeadlessChrome/152.0.7977.30, beginframe, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
 [initSession:beginframe] warmup loop started (0ms)
 [initSession:beginframe] page.goto start (0ms)
+[initSession:beginframe] page.goto complete (2376ms)
+[initSession:beginframe] GSAP proxy flush complete (2476ms)
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"render-options","rawFpsSource":"render-options","rawFps":30}
+[initSession:beginframe] pollHfReady complete (2597ms)
+[initSession:beginframe] pollSubCompositionTimelines complete (ready) (2601ms)
+[initSession:beginframe] applyVideoMetadataHints complete (2601ms)
+[initSession:beginframe] media + fonts + tailwind ready (2627ms)
+[initSession:beginframe] static-frame dedup: disabled (capture mode beginframe, not screenshot) (2648ms)
