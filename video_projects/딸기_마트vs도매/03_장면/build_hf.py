@@ -276,10 +276,10 @@ def outro(T):
             + f'<div style="font-size:30px;color:{MUTE};margin-top:26px">{D["src_label"]}</div></div>'
             f'<div id="{P}o" class="card" style="left:280px;right:280px;top:300px"><div class="kick">MY TAKE</div><div class="mj" style="font-size:62px;line-height:1.5;margin-top:20px">{v["take"]}</div></div>'
             f'<div id="{P}e" style="position:absolute;inset:0;opacity:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:{INK}">'
-            f'<div class="kick">EVERY SATURDAY · 매주 토요일</div><div class="mj" style="font-size:96px;margin-top:20px;text-align:center;line-height:1.3">이번 주 노량진 시세<br><span style="color:{GOLD2}">장보기 전에 받아보기</span></div>'
-            f'<div style="font-size:36px;color:{MUTE};margin-top:30px">재생목록 · 노량진 주간 시세 리포트</div></div>'
+            f'<div class="kick">NEXT · 다음 편</div><div class="mj" style="font-size:96px;margin-top:20px;text-align:center;line-height:1.3">귤·사과도<br><span style="color:{GOLD2}">마트 vs 경매가 비교</span></div>'
+            f'<div style="font-size:36px;color:{MUTE};margin-top:30px">구독하고 장보기 전에 받아보기</div></div>'
             f'<div id="{P}end" style="position:absolute;inset:0;background:{INK};opacity:0"><div class="kick" style="position:absolute;left:0;right:0;top:110px;text-align:center;font-size:28px;color:{GOLD}99">{D["end_label"]}</div></div>')
-    js = seq(T, [("d", "disc", 1), ("o", "opinion", 1), ("e", "cta", 1)]) + f'tl.set($("e"), {{ opacity: 1 }}, {st(T, "cta", 1)} + 0.7); tl.to($("end"), {{ opacity: 1, duration: 0.6 }}, {st(T, "end", 1)} - 0.3);'
+    js = seq(T, [("d", "disc", 0), ("o", "opinion", 1), ("e", "cta", 1)]) + f'tl.set($("e"), {{ opacity: 1 }}, {st(T, "cta", 1)} + 0.7); tl.to($("end"), {{ opacity: 1, duration: 0.6 }}, {st(T, "end", 1)} - 0.3);'
     return scene(T, body, js)
 
 
