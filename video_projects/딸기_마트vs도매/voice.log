@@ -16,3 +16,5 @@ SoX could not be found!
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [1/57] 00_00 59s  같은 설향 딸기 오백 그램, 소매 평균은 만
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/57] 00_01 148s  같은 주 가락시장 경매가는, 오백 그램으로 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
