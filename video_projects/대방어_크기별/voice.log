@@ -240,3 +240,15 @@ SoX could not be found!
     path variables.
     
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+   재시도 1: 길이 비율 2.37
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/5] 03_01 103s  대신 규격 칸에 일 미, 이 미, 삼 미 같
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/5] 05_02 31s  같은 표시 안에서도 이 점 사 배 넘게 출렁
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/5] 06_02 37s  일본산은 이 미도 만 칠천오백 원, 삼 미도
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/5] 06_03 25s  규격 표시가 산지마다 다르게 쓰일 수 있다는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/5] 06_04 24s  일본산이 더 비싼 이유는 경매 기록만으론 알
+여의도남자: 0문장 생성
