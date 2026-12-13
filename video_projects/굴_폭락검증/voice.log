@@ -214,3 +214,13 @@ SoX could not be found!
     path variables.
     
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/5] 04_00 32s  산지별로 볼게요. 같은 산지끼리 봐야 착시가
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/5] 04_03 33s  많이 오른 산지일수록 많이 내렸고, 삼천포는
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/5] 04_04 27s  많이 내린 곳은, 김장철에 그만큼 올랐던 곳
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/5] 09_03 31s  노로바이러스는 열에 약해서, 굴국밥이나 굴전
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/5] 09_04 29s  익히지 않은 어패류는 노로바이러스 감염 경로
+여의도남자: 0문장 생성
