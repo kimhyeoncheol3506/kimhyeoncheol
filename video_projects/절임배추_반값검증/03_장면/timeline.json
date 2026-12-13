@@ -1,5 +1,5 @@
 {
- "total": 458.97,
+ "total": 457.0,
  "sections": [
   {
    "id": "sc00",
@@ -95,7 +95,7 @@
    "id": "sc15",
    "name": "마무리",
    "kind": "outro",
-   "start": 419.23
+   "start": 417.26
   }
  ]
 }
