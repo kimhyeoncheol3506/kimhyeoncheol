@@ -11,7 +11,7 @@
       {
         "code": "timeline_track_too_dense",
         "severity": "warning",
-        "message": "Track 1 has 251 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "message": "Track 1 has 246 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf/compositions/captions.html",
@@ -40,17 +40,17 @@
     "warningCount": 0,
     "infoCount": 0,
     "findings": [],
-    "duration": 481.651,
+    "duration": 475.822,
     "samples": [
-      26.758,
-      80.275,
-      133.792,
-      187.309,
-      240.826,
-      294.342,
-      347.859,
-      401.376,
-      454.893
+      26.435,
+      79.304,
+      132.173,
+      185.042,
+      237.911,
+      290.78,
+      343.649,
+      396.518,
+      449.387
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -93,9 +93,9 @@
           "width": 708.3125,
           "height": 34
         },
-        "time": 26.758,
+        "time": 26.435,
         "times": [
-          26.758
+          26.435
         ]
       },
       {
@@ -118,9 +118,9 @@
           "width": 708.3125,
           "height": 34
         },
-        "time": 133.792,
+        "time": 132.173,
         "times": [
-          133.792
+          132.173
         ]
       },
       {
@@ -143,9 +143,9 @@
           "width": 708.3125,
           "height": 34
         },
-        "time": 240.826,
+        "time": 237.911,
         "times": [
-          240.826
+          237.911
         ]
       },
       {
@@ -168,9 +168,9 @@
           "width": 538,
           "height": 38
         },
-        "time": 240.826,
+        "time": 237.911,
         "times": [
-          240.826
+          237.911
         ]
       },
       {
@@ -193,19 +193,19 @@
           "width": 708.3125,
           "height": 34
         },
-        "time": 347.859,
+        "time": 343.649,
         "times": [
-          347.859
+          343.649
         ]
       }
     ],
     "enabled": true,
     "samples": [
-      26.758,
-      133.792,
-      240.826,
-      347.859,
-      454.893
+      26.435,
+      132.173,
+      237.911,
+      343.649,
+      449.387
     ],
     "checked": 46,
     "passed": 41
@@ -219,7 +219,7 @@
       {
         "code": "dead_stretch",
         "severity": "warning",
-        "message": "Nothing on screen changes for 8.26 s (470.39–478.65 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "message": "Nothing on screen changes for 8.12 s (464.70–472.82 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
         "selector": "[data-composition-id]",
         "dataAttributes": {},
         "sourceFile": "index.html",
@@ -229,14 +229,14 @@
           "width": 0,
           "height": 0
         },
-        "time": 470.394,
-        "seconds": 8.257,
+        "time": 464.701,
+        "seconds": 8.121,
         "floorSeconds": 3,
-        "until": 478.651
+        "until": 472.822
       }
     ],
     "enabled": true,
-    "step": 0.804000000000002,
+    "step": 0.7940000000000111,
     "samples": 599
   },
   "audio": {
@@ -257,14 +257,14 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "4af89e0a-8f20-46da-b195-703ead260906",
+    "id": "65ed13ec-6075-4158-9371-dd1fcc5edfa0",
     "revision": null,
-    "report": "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf/.hyperframes/artifacts/checks/4af89e0a-8f20-46da-b195-703ead260906.json",
+    "report": "/home/user/kimhyeoncheol/video_projects/대방어_크기별/03_장면/hf/.hyperframes/artifacts/checks/65ed13ec-6075-4158-9371-dd1fcc5edfa0.json",
     "attribution": "unversioned"
   },
   "_meta": {
     "version": "0.8.214",
-    "latestVersion": "0.10.31",
+    "latestVersion": "0.10.40",
     "updateAvailable": true
   }
 }
