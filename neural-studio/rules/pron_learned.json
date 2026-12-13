@@ -660,10 +660,10 @@
   ]
  },
  "거래일인": {
-  "count": 4,
+  "count": 6,
   "heard": "",
   "say": "거래이린",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -3718,10 +3718,10 @@
   ]
  },
  "다음": {
-  "count": 8,
+  "count": 11,
   "heard": "아읍",
   "say": null,
-  "sentences": 4,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-13",
   "voices": [
@@ -12080,10 +12080,10 @@
   ]
  },
  "엔씨": {
-  "count": 19,
+  "count": 20,
   "heard": "앤",
   "say": null,
-  "sentences": 13,
+  "sentences": 14,
   "status": "manual",
   "updated": "2026-12-13",
   "voices": [
@@ -14083,6 +14083,17 @@
    "여의도여자"
   ]
  },
+ "육천오백": {
+  "count": 3,
+  "heard": "백십",
+  "say": "육처노백",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-13",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "육천오백삼십삼억": {
   "count": 2,
   "heard": "백",
@@ -14700,10 +14711,10 @@
   ]
  },
  "이십뉵": {
-  "count": 17,
+  "count": 26,
   "heard": "",
   "say": "이심뉵",
-  "sentences": 12,
+  "sentences": 15,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -15811,10 +15822,10 @@
   ]
  },
  "일주일": {
-  "count": 3,
+  "count": 6,
   "heard": "",
   "say": "일쭈일",
-  "sentences": 3,
+  "sentences": 4,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -17098,10 +17109,10 @@
   ]
  },
  "주가": {
-  "count": 294,
+  "count": 313,
   "heard": "과",
   "say": "주까",
-  "sentences": 210,
+  "sentences": 216,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
