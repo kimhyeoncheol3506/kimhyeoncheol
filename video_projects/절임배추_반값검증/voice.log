@@ -237,3 +237,13 @@ SoX could not be found!
     path variables.
     
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[1/5] 12_00 29s  원산지가 걱정되면, 소문 대신 공식 경로를 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[2/5] 12_02 28s  국립농산물품질관리원은 김장철 절임배추 원산지
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[3/5] 12_03 30s  의심되면 부정유통신고센터, 일오팔팔에 팔일일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/5] 12_04 22s  농관원 누리집 원산지 식별정보에서 구별 요령
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/5] 12_05 22s  거짓 표시는 칠 년 이하 징역이나 일억 원 
+여의도남자: 0문장 생성
