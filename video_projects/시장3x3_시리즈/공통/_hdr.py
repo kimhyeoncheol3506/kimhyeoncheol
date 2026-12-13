@@ -82,3 +82,29 @@ def finish(D, NOTE):
     SECS = D["sections"]; ch = sum(len(x[0].replace(" ", "")) for s_ in SECS for x in s_["sentences"]); n = sum(len(s_["sentences"]) for s_ in SECS)
     print("글자", ch, "문장", n, "예상", round((ch / 6.8 + n * 0.45) / 60 * 753.9 / 720, 1), "분")
     print("'그' 시작:", [x[0][:20] for s_ in SECS for x in s_["sentences"] if x[0].startswith("그")])
+
+
+# ── 채널 제작규칙 v2 점검 (2026-12-13, 채널_제작규칙_v2.md) ──
+_V2_BAN = ["찾지 못", "확인하지 못", "비교하지 못", "확인할 수 없", "구하지 못", "공개되지 않아"]
+_V2_DEFENSIVE = ["출처", "산출", "기간은", "보장", "다를 수", "도매 낙찰가라", "고지", "점검 방법", "자료는"]
+_finish0 = finish
+
+
+def _v2_sec(s_):
+    ch = sum(len(x[0].replace(" ", "")) for x in s_["sentences"]); return (ch / 6.8 + len(s_["sentences"]) * 0.45) * 753.9 / 720
+
+
+def finish(D, NOTE):
+    _finish0(D, NOTE)
+    if __name__ == "short": return
+    SECS = D["sections"]; t = 0.0; warn = []
+    for i, s_ in enumerate(SECS):
+        d = _v2_sec(s_)
+        if i == 0 and d > 20: warn.append(f"훅 {d:.0f}초 — 15초 안에 결론·이득 숫자")
+        if i == 0 and not any(_re2.search(r"[0-9]|{[a-z]+:", x[0]) or any(k in x[0] for k in "일이삼사오육칠팔구십백천만") for x in s_["sentences"][:2]): warn.append("훅 첫 두 문장에 숫자 없음")
+        if d > 28 and s_.get("kind") not in ("faq", "outro"): warn.append(f"{s_['id']} 약 {d:.0f}초 — 30초 넘으면 장면 전환 WARN")
+        for x in s_["sentences"]:
+            if any(b in x[0] for b in _V2_BAN): warn.append(f"빈 정보 문장: {x[0][:30]}")
+            if t < 60 and i > 0 and sum(k in x[0] for k in _V2_DEFENSIVE) >= 1: warn.append(f"초반 1분 방어적 설명: {x[0][:30]}")
+        t += d
+    print("v2 점검:", "통과" if not warn else ""); [print("  ⚠", w) for w in warn]
