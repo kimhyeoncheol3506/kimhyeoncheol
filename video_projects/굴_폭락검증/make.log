@@ -718,3 +718,40 @@ Chrome is still starting...
 [initSession:beginframe] applyVideoMetadataHints complete (2534ms)
 [initSession:beginframe] media + fonts + tailwind ready (2536ms)
 [initSession:beginframe] static-frame dedup: disabled (capture mode beginframe, not screenshot) (2542ms)
+PASS  피크                 -4.7 dBFS          -1 이하 권장
+----------------------------------------------------------------------
+결과: FAIL 0 · WARN 2 · PASS 9
+PASS  피크                 -4.3 dBFS          -1 이하 권장
+----------------------------------------------------------------------
+결과: FAIL 0 · WARN 0 · PASS 11
+00:00 굴값 폭락?
+00:28 자료와 점검 방법
+01:00 최근 6주: 오르고, 내리고
+01:27 물량은 어떻게 움직였나
+01:53 산지별 깐굴: 정점 → 이번 주
+02:38 작년 이맘때와 비교
+03:04 소매가는 어땠나
+03:46 출하 초반엔 왜 올랐나
+04:13 김장 수요와 겹친 정점
+04:44 노로바이러스 안전 수칙 (식약처)
+05:16 삼배체굴은?
+05:39 지금 사는 법
+06:06 점검 결과 요약
+06:29 자주 묻는 질문
+07:07 마무리
+-: OK
+total 32748
+drwxr-xr-x  2 root root     4096 Dec 13 02:39 .
+drwxr-xr-x 34 root root     4096 Dec 13 02:39 ..
+-rw-r--r--  1 root root 28165366 Dec 13 02:39 main.mp4.part-aa
+-rw-r--r--  1 root root       75 Dec 13 02:39 main.mp4.sha256
+-rw-r--r--  1 root root       37 Dec 13 02:39 pattern.txt
+-rw-r--r--  1 root root     1735 Dec 13 02:39 고정댓글.txt
+-rw-r--r--  1 root root     2729 Dec 13 02:39 설명란.txt
+-rw-r--r--  1 root root  2130213 Dec 13 02:39 쇼츠.mp4
+-rw-r--r--  1 root root  1728339 Dec 13 02:39 쇼츠_세로썸네일_1080x1920.png
+-rw-r--r--  1 root root      603 Dec 13 02:39 쇼츠_제목_설명.txt
+-rw-r--r--  1 root root   525532 Dec 13 02:39 썸네일_1280x720.png
+-rw-r--r--  1 root root   938317 Dec 13 02:39 썸네일_B안_1280x720.png
+-rw-r--r--  1 root root      355 Dec 13 02:39 제목_3안.txt
+완료: /home/user/kimhyeoncheol/video_projects/굴_폭락검증/08_완성영상/완성영상_1080p.mp4 · /home/user/kimhyeoncheol/upload_ready/굴_폭락검증
