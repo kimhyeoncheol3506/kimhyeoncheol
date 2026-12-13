@@ -2343,10 +2343,10 @@
   ]
  },
  "기아": {
-  "count": 2,
+  "count": 3,
   "heard": "하에",
   "say": null,
-  "sentences": 2,
+  "sentences": 3,
   "status": "manual",
   "updated": "2026-12-13",
   "voices": [
@@ -3491,6 +3491,17 @@
   "heard": "난이",
   "say": "느러남니다",
   "sentences": 3,
+  "status": "auto",
+  "updated": "2026-12-13",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "늘었습니다": {
+  "count": 2,
+  "heard": "",
+  "say": "느럳씀니다",
+  "sentences": 2,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -19694,10 +19705,10 @@
   ]
  },
  "판매": {
-  "count": 4,
+  "count": 5,
   "heard": "한",
   "say": null,
-  "sentences": 4,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-13",
   "voices": [
@@ -19774,6 +19785,17 @@
   "count": 3,
   "heard": "삼",
   "say": "팔씹",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-13",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "팔십사": {
+  "count": 2,
+  "heard": "어건",
+  "say": "팔씹사",
   "sentences": 2,
   "status": "auto",
   "updated": "2026-12-13",
