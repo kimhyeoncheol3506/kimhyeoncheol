@@ -20,3 +20,15 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [3/69] 00_02 61s  정말 폭락일까요? 결론은 조금 뒤에 말씀드릴
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[4/69] 01_00 60s  오늘은 최근 여섯 주 산지별 깐굴 경락가, 
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[5/69] 01_01 57s  가격은 노량진수산주식회사 어종별 경락시세 일
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[6/69] 01_02 45s  경락가는 새벽 경매의 도매 낙찰가라 가게 값
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[7/69] 01_03 43s  산지 이름은 경매 기록에 적힌 그대로 쓰고,
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[8/69] 02_00 18s  최근 여섯 주를 한 장으로 볼게요.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+[9/69] 02_01 30s  십일월 첫 주 한 상자 이만 일천육백 원에서
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
