@@ -1,0 +1,95 @@
+{
+ "total": 468.01,
+ "sections": [
+  {
+   "id": "sc00",
+   "name": "굴값 폭락?",
+   "kind": "flow",
+   "start": 0.0
+  },
+  {
+   "id": "sc01",
+   "name": "자료와 점검 방법",
+   "kind": "title",
+   "start": 28.23
+  },
+  {
+   "id": "sc02",
+   "name": "최근 6주: 오르고, 내리고",
+   "kind": "table",
+   "start": 60.93
+  },
+  {
+   "id": "sc03",
+   "name": "물량은 어떻게 움직였나",
+   "kind": "calc",
+   "start": 87.6
+  },
+  {
+   "id": "sc04",
+   "name": "산지별 깐굴: 정점 → 이번 주",
+   "kind": "table",
+   "start": 113.95
+  },
+  {
+   "id": "sc05",
+   "name": "작년 이맘때와 비교",
+   "kind": "calc",
+   "start": 158.3
+  },
+  {
+   "id": "sc06",
+   "name": "소매가는 어땠나",
+   "kind": "calc",
+   "start": 184.89
+  },
+  {
+   "id": "sc07",
+   "name": "출하 초반엔 왜 올랐나",
+   "kind": "calc",
+   "start": 226.9
+  },
+  {
+   "id": "sc08",
+   "name": "김장 수요와 겹친 정점",
+   "kind": "calc",
+   "start": 253.6
+  },
+  {
+   "id": "sc09",
+   "name": "노로바이러스 안전 수칙 (식약처)",
+   "kind": "checklist",
+   "start": 284.26
+  },
+  {
+   "id": "sc10",
+   "name": "삼배체굴은?",
+   "kind": "calc",
+   "start": 316.85
+  },
+  {
+   "id": "sc11",
+   "name": "지금 사는 법",
+   "kind": "checklist",
+   "start": 339.56
+  },
+  {
+   "id": "sc12",
+   "name": "점검 결과 요약",
+   "kind": "table",
+   "start": 366.9
+  },
+  {
+   "id": "sc13",
+   "name": "자주 묻는 질문",
+   "kind": "faq",
+   "start": 389.23
+  },
+  {
+   "id": "sc14",
+   "name": "마무리",
+   "kind": "outro",
+   "start": 427.74
+  }
+ ]
+}
