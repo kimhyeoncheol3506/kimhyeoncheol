@@ -4730,10 +4730,10 @@
   ]
  },
  "둘을": {
-  "count": 3,
+  "count": 4,
   "heard": "를",
   "say": "두를",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-13",
   "voices": [
@@ -14929,10 +14929,10 @@
   ]
  },
  "이익": {
-  "count": 25,
+  "count": 26,
   "heard": "",
   "say": null,
-  "sentences": 21,
+  "sentences": 22,
   "status": "manual",
   "updated": "2026-12-13",
   "voices": [
