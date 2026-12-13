@@ -198,3 +198,19 @@ Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [5/6] 00_04 89s  도매 경락가 기준이라 가게 갑쓴 다를 수 있
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 [6/6] 00_05 25s  여러분은 굴, 생으로 드세요 익혀 드세요?
+여의도남자: 5문장 생성
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
