@@ -59,12 +59,12 @@ beats:
     kind: list
     label: 이익을 깎은 것 (보도)
     items: ['재료비 [3,680억 원]', '중동 분쟁 [2,090억 원]']
-  sync: {at: [0, 3,680억, 2,090억]}
+  sync: {at: [0, '3,680억', '2,090억']}
 - role: pov
   say: 둘을 합치면 약 [[5,770억 원]]입니다.
   source: 계산 (3,680억 + 2,090억)
-  scene: {kind: reveal, small: 합계 (계산), word: 약 5,770억, size: 130, tag: '3,680억 + 2,090억'}
-  sync: {at: [0, 5,770억]}
+  scene: {kind: reveal, small: 합계 (계산), word: '약 5,770억', size: 130, tag: '3,680억 + 2,090억'}
+  sync: {at: [0, '5,770억']}
 - role: todo
   say: 재료비와 중동 변수가 풀리는지가 이익 회복의 열쇠입니다.
   scene: {kind: hook, small: 주가 변수 한 줄, line1: 재료비와 중동, line2: '[풀리면 회복?]'}
