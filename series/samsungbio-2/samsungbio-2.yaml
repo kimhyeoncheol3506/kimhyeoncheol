@@ -18,7 +18,7 @@ tags: ['#삼성바이오로직스', '#유상증자', '#바이오주', '#월급�
 voice: {backend: voicebox, name: 여의도여자, speed: 1.1}
 bgm_mood: calm
 topic: {kind: evergreen}
-numbers_ok: ['1', '2', '3']
+numbers_ok: ['1', '2', '3', '220']  # 220 = 끝 카드의 다음 편 제목(누적 수주 220억 달러, 3편 출처)
 sources:
 - id: rights
   outlet: 서울경제·EBN (삼성바이오로직스 유상증자 보도)
@@ -26,7 +26,7 @@ sources:
   date: 2026-11
   url: https://m.sedaily.com/article/20112893
   verified: true
-  facts: ['227만', '2270000', '4.9%', '4.9', '117만 4,000', '1174000', '117만4천', '2조 6,650억', '26650', '2조6650억']
+  facts: ['227만', '2270000', '4.9%', '4.9', '117만 4,000', '1174000', '117만4천', '117만 4천', '2조 6,650억', '26650', '2조6650억']
 - id: tender
   outlet: 뉴스1·EBN (폴리펩타이드 공개매수 보도)
   title: 폴리펩타이드그룹 공개매수 97.98% 응모
@@ -44,12 +44,12 @@ beats:
   scene: {kind: reveal, small: 새로 발행하는 주식 (보도), word: 227만 주, size: 140, tag: 발행주식의 4.9%}
   sync: {at: [0, 227만]}
 - role: twist
-  say: 한 주에 117만 4,000원, 모두 약 [[2조 6,650억 원]]을 모읍니다.
+  say: 한 주 값은 117만 4천 원. 모두 약 [[2조 6,650억 원]]을 모읍니다.
   source: 보도 (227만 주 × 117만 4,000원)
   scene: {kind: reveal, small: 모으는 돈 (보도), word: '약 2조 6,650억', size: 110, tag: '227만 주 × 117만 4,000원'}
   sync: {at: [0, 2조]}
 - role: core
-  say: 이 돈은 펩타이드 위탁생산 회사, 폴리펩타이드그룹 인수에 씁니다.
+  say: 이 돈으로 폴리펩타이드그룹이라는 회사를 삽니다.
   source: 보도
   scene:
     kind: list
