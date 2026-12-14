@@ -1,0 +1,40 @@
+{
+ "id": "ceo-ep39-samsunglife-thumb",
+ "created": "2026-12-15",
+ "channel": "월급쟁이 재테크 스킬",
+ "kind": "thumbnail",
+ "count": 2,
+ "aspect": "16:9",
+ "model": "Nano Banana Pro",
+ "account": "Pro 계정 /u/0/",
+ "credits": 0,
+ "prompt": "유튜브 롱폼 썸네일 이미지 2장 (동영상 말고 이미지, 각 1장씩, 가로 16:9). 채널 '월급쟁이 재테크 스킬'. 장면: 밤의 도심 빌딩 숲 위로 거대한 반도체 칩 모양 금빛 저울이 기울어져 있고, 한쪽 접시에는 보험 증서 뭉치, 다른 쪽 접시에는 빛나는 반도체 칩 더미가 실려 칩 쪽으로 크게 기울어진 장면. 뒤로 초록 상승 화살표가 치솟았다가 빨간 하락 화살표로 꺾여 내려옴. 영화 포스터처럼 극적인 조명, 채도 높게. 글자: 굵은 검은 외곽선의 커다란 한국어 두 줄 \"3배 → 절반\"(흰색, 화살표는 빨간색) / \"삼성생명 주가는 왜?\"(노란색, '왜?'만 빨간색). 글자 오탈자 없이 정확히. 채널명·영문·작은 글자·회사 로고·상표·실존 인물 얼굴은 넣지 말 것.",
+ "text_lines": [
+  {
+   "text": "3배 → 절반",
+   "color": "white",
+   "red": "→"
+  },
+  {
+   "text": "삼성생명 주가는 왜?",
+   "color": "yellow",
+   "red": "왜?"
+  }
+ ],
+ "output": {
+  "path": "release_upload/ceo_pending/ep39/thumb.png",
+  "size": "1280x720",
+  "max_mb": 2,
+  "pick": "2장 중 나은 것 1장"
+ },
+ "check": [
+  "한글 오탈자 없음(3배 → 절반 / 삼성생명 주가는 왜?)",
+  "회사 로고·상표·실존 인물 얼굴 없음",
+  "워터마크(✦) 지우지 않음",
+  "업로드 때 'AI/변경된 콘텐츠' = 예"
+ ],
+ "video": "release_upload/ceo_pending/ep39/ (빌드 뒤 패키지)",
+ "title": "3배 올랐다가 절반으로, 삼성생명 주가는 왜?",
+ "upload": "하지 않음 — thumb.png 생기고 검수 끝난 뒤 release_upload/ceo/ep39 로 옮겨 PC 큐(같은 채널 3시간 간격)에서 예약. 썸네일 없으면 업로드 목록에서 제외",
+ "source": "neural-studio/projects/ceo_samsunglife_v2/upload_meta.json"
+}
