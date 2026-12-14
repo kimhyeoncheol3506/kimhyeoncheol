@@ -1,0 +1,79 @@
+# KB금융 쇼츠 3편 (2026-12-14). 근거: series/KB금융_사실확인.md (DART 원문 우선). 썸네일(플로우) 전 업로드 금지.
+slug: series_kb_3
+format: short
+title: PBR 0.87배, KB금융 주가는? #shorts
+summary: 'KB금융 대표이사가 11월 21일 양종희 회장에서 이재근 대표로 바뀌었습니다(DART 공시, 임기 2029년 11월 20일까지).
+
+  3분기 그룹 순이자마진(NIM)은 1.92%로 전분기보다 0.02%p 낮아졌고, 9월 말 보통주자본비율(CET1)은 13.80%입니다(회사 실적발표, 비즈워치 2026-10-29 보도).
+
+  12월 10일부터 14일까지 KB금융 주가는 6.36% 내렸습니다(한국거래소 자료 인용 보도·계산). 12월 14일 PBR은 0.87배로, 2월에 처음 넘었던 1배 아래입니다(다음 금융, 아주경제 2026-02-11 보도).
+
+  회사는 하반기 CET1 13.5%를 넘는 자본을 추가 주주환원에 쓰겠다고 공시했습니다(기업가치 제고 계획).
+
+  사실만 정리한 교양 콘텐츠이며 투자 권유가 아닙니다.
+
+  '
+tags: ['#KB금융', '#은행주', '#PBR', '#월급쟁이재테크', '#쇼츠']
+voice: {backend: voicebox, name: 여의도여자, speed: 1.1}
+bgm_mood: calm
+topic: {kind: evergreen}
+numbers_ok: ['1', '2', '3']
+sources:
+- id: ceo
+  outlet: DART — KB금융 대표이사 변경(안내공시)
+  title: 대표이사(대표집행임원) 변경 2026.11.20
+  date: 2026-11-20
+  url: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120800745
+  verified: true
+  facts: ['11월 21일', '21', '2029', '2029년', '11']
+- id: ir
+  outlet: KB금융 3분기 실적발표 · 비즈워치 (2026-10-29)
+  title: KB금융 3분기 NIM 1.92%·CET1 13.80%
+  date: 2026-10-29
+  url: https://news.bizwatch.co.kr/article/finance/2026/10/29/0039
+  verified: true
+  facts: ['1.92%', '1.92', '0.02', '13.80%', '13.8', '13.80', '3분기', '9월']
+- id: plan
+  outlet: DART — 기업가치 제고 계획(자율공시)
+  title: 2026년 KB금융 기업가치 제고 계획
+  date: 2026-03-27
+  url: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327802428
+  verified: true
+  facts: ['13.5%', '13.5']
+- id: price
+  outlet: 다음 금융 (KB금융 시세·PBR) · 뉴데일리 2026-12-14 · 아주경제 2026-02-11
+  title: KB금융 105560 시세
+  date: 2026-12-14
+  url: https://finance.daum.net/quotes/A105560
+  verified: true
+  facts: ['0.87', '0.87배', '6.36%', '6.36', '1배', '12월 10일', '12월 14일', '10', '14', '12', '2월']
+beats:
+- role: hook
+  say: 대표가 바뀐 KB금융, 다음 변수는 무엇일까요?
+  scene: {kind: hook, small: KB금융 · 대표 교체, line1: 대표가 바뀌었다, line2: '[다음 변수는?]'}
+- role: twist
+  say: 11월 21일, 양종희 회장에 이어 이재근 대표가 취임했습니다. 임기는 2029년까지입니다.
+  source: DART 대표이사 변경 공시
+  scene: {kind: reveal, small: '대표이사 변경 (11월 21일 공시)', word: 이재근 대표, size: 120, tag: '임기 2029년 11월 20일까지'}
+- role: twist
+  say: 3분기 그룹 순이자마진은 [[1.92%]], 전분기보다 조금 낮아졌습니다.
+  source: 회사 3분기 실적발표 (보도)
+  scene: {kind: reveal, small: '3분기 그룹 NIM (회사 발표)', word: '1.92%', size: 150, tag: '전분기보다 -0.02%p'}
+  sync: {at: [0, '1.92%']}
+- role: core
+  say: 12월 10일부터 14일까지, 주가는 [[6.36%]] 내렸습니다.
+  source: 한국거래소 자료 인용 보도 (뉴데일리 12/14), 계산 일치
+  scene: {kind: reveal, small: '12월 10일~14일 주가 (보도·계산)', word: '-6.36%', size: 150, tag: '15만 4,100원 → 14만 4,300원'}
+  sync: {at: [0, '6.36%']}
+- role: pov
+  say: 그래서 PBR은 [[0.87배]]. 2월에 처음 넘었던 1배 아래로 내려왔습니다.
+  source: 다음 금융 12/14, 아주경제 2/11 보도
+  scene: {kind: reveal, small: '12월 14일 PBR (다음 금융)', word: 0.87배, size: 150, tag: '2월엔 1배 도달 (보도)'}
+  sync: {at: [0, '0.87']}
+- role: todo
+  say: 회사는 하반기 자본비율 13.5%를 넘는 몫을 주주에게 더 돌려주겠다고 했습니다. 이 비율이 변수입니다.
+  source: DART 기업가치 제고 계획
+  scene: {kind: hook, small: '주가 변수 한 줄 (공시)', line1: 'CET1 13.5% 넘는 몫', line2: '[추가 주주환원]'}
+- role: end
+  say: 구독하면 다음 편 알림.
+  scene: {kind: hook, small: 구독하면 다음 편 알림, line1: KB금융 시리즈 끝, line2: '[다음 회사도 숫자로]'}
