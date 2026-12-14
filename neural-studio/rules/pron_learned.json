@@ -3927,10 +3927,10 @@
   ]
  },
  "달러": {
-  "count": 99,
+  "count": 100,
   "heard": "로",
   "say": null,
-  "sentences": 75,
+  "sentences": 76,
   "status": "manual",
   "updated": "2026-12-14",
   "voices": [
@@ -4446,6 +4446,17 @@
  "더요": {
   "count": 2,
   "heard": "해",
+  "say": null,
+  "sentences": 2,
+  "status": "manual",
+  "updated": "2026-12-14",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "더해져": {
+  "count": 2,
+  "heard": "죠",
   "say": null,
   "sentences": 2,
   "status": "manual",
