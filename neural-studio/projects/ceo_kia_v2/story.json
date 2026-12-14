@@ -1,0 +1,5308 @@
+{
+ "title": "기아_20만원반토막_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "기아",
+  "question": "20만 원 찍고 반토막, 기아 주가는 왜?"
+ },
+ "cast": {
+  "song": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2F3540",
+   "shirt": "#F2F2F2",
+   "tie": "#05141F",
+   "hair": "short",
+   "hair_col": "#3A3530",
+   "glasses": true
+  },
+  "choi": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3A4A5A",
+   "shirt": "#F2F2F2",
+   "tie": "#8C2F2F",
+   "hair": "slick",
+   "hair_col": "#2A2420"
+  },
+  "minsoo": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#44403A",
+   "shirt": "#E8E8E8",
+   "tie": "#5A6E8C",
+   "hair": "short",
+   "hair_col": "#2A2420"
+  },
+  "an1": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "shirt": "#E8E8E8",
+   "tie": "#C8A040",
+   "hair": "bun",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "cust": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E39A3B",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "emp": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#2E7D4F",
+   "hair": "short",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0,
+    1
+   ],
+   "time": "night",
+   "tag": "2026년 2월 → 12월",
+   "labels": [
+    {
+     "text": "20만 원 → 9만 9,400원",
+     "at": "+0",
+     "color": "gold",
+     "size": 120
+    },
+    {
+     "text": "기아 주가 (거래소 종가)",
+     "at": "지금은",
+     "color": "cream",
+     "y": 420
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    2,
+    3
+   ],
+   "value": {
+    "from": 206000,
+    "to": 99400,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "최고 종가 2/26 → 12/14 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "2/26 20만 6,000원",
+    "icon": "calendar",
+    "at": "+0.2"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    4
+   ],
+   "value": {
+    "from": 0,
+    "to": 51.7,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "고점 대비 하락률 (계산)",
+   "icon": "warning",
+   "stamp": {
+    "text": "반토막",
+    "at": "내린",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    5
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "뭐가 이상하지?",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    6,
+    7
+   ],
+   "icons": [
+    {
+     "name": "moneybag",
+     "text": "94.1조",
+     "label": "1~9월 매출 +9.4% (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "car",
+     "text": "304만 대",
+     "label": "1~11월 판매 +5.2% (회사)",
+     "at": "판매도"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    8
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "판매 ↑",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "주가 반토막",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "반토막이"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    9,
+    10
+   ],
+   "number": 1,
+   "text": "관세 → 자사주 → 로봇 → 전쟁",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    11
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_up",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "관세가 깎은 3조 5,890억",
+   "sub": "1장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "wide",
+   "s": [
+    12,
+    13,
+    14
+   ],
+   "set": "street",
+   "time": "day",
+   "tag": "기아",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 760,
+     "emotion": "calm",
+     "pose": "explain"
+    }
+   ],
+   "props": [
+    {
+     "icon": "car",
+     "x": 1400,
+     "y": 760,
+     "s": 0.8,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "1998년 현대차 인수 (회사 연혁)",
+     "at": "1998년",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 80
+    },
+    {
+     "text": "스포티지 · 쏘렌토 · 셀토스",
+     "at": "스포티지",
+     "color": "cream",
+     "x": 1350,
+     "y": 400,
+     "size": 70
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    15,
+    16,
+    17
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2025년 연간 (DART)",
+     "rows": [
+      [
+       "매출",
+       "114조 1,409억"
+      ],
+      [
+       "증가",
+       "+6.2%"
+      ]
+     ],
+     "text": "역대 최대",
+     "at": "+0.2",
+     "ring_at": "가장"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    18,
+    19
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     126671,
+     90781
+    ],
+    "labels": [
+     "2024년",
+     "2025년"
+    ],
+    "suffix": "억",
+    "title": "기아 영업이익 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-28.3%",
+     "at": "28.3%",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    20
+   ],
+   "value": {
+    "from": 0,
+    "to": 35890,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "1년 새 줄어든 영업이익 (계산)",
+   "icon": "chart_down",
+   "stamp": {
+    "text": "-3조 5,890억",
+    "at": "+1.0",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    21,
+    22
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "손익구조 변경 공시 (DART)",
+     "text": "미국 관세 → 매출원가 상승",
+     "at": "+0.2",
+     "ring_at": "관세"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    23,
+    24
+   ],
+   "places": [
+    {
+     "name": "한국 공장",
+     "x": 1500,
+     "y": 520
+    },
+    {
+     "name": "미국 · 관세 25%",
+     "x": 420,
+     "y": 560
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    25
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "못 올린 관세 = 줄어든 이익",
+     "at": "이익이",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    26
+   ],
+   "text": "첫 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    27
+   ],
+   "value": {
+    "from": 0,
+    "to": 12340,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2025년 3분기 관세 비용 (보도)",
+   "icon": "warning",
+   "stamp": {
+    "text": "한 분기",
+    "at": "+1.2",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    28,
+    29,
+    30
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     25,
+     15
+    ],
+    "labels": [
+     "2025년",
+     "인하 뒤"
+    ],
+    "suffix": "%",
+    "title": "미국 자동차 관세율 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "분기당 7,500억 수준 전망 (보도)",
+     "at": "7,500억",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    31
+   ],
+   "who": "an1",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "bubble": {
+    "who": "an1",
+    "text": "관세 ↓ = 이익 ↑ ?",
+    "at": "+0.2"
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    32,
+    33,
+    34
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 사업계획 (DART)",
+     "rows": [
+      [
+       "매출",
+       "122.3조"
+      ],
+      [
+       "영업이익",
+       "10.2조"
+      ],
+      [
+       "이익률",
+       "8.3%"
+      ]
+     ],
+     "text": "목표",
+     "at": "+0.2",
+     "ring_at": "8.3%"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    35,
+    36
+   ],
+   "icons": [
+    {
+     "name": "car",
+     "text": "335만 대",
+     "label": "2026년 판매 목표 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "building",
+     "text": "56.5만",
+     "label": "국내",
+     "at": "국내"
+    },
+    {
+     "name": "chart_up",
+     "text": "277.5만",
+     "label": "해외",
+     "at": "해외"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "walk",
+   "s": [
+    37,
+    38
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "song",
+     "emotion": "confident",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "다시 10조 원대로",
+     "at": "10조",
+     "color": "gold",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "자사주는 없다고 했는데",
+   "sub": "2장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    39,
+    40,
+    41
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "주주가치 제고 계획 (DART)",
+     "text": "주당 배당 6,800원 · 시가배당률 4.2%",
+     "at": "+0.2",
+     "ring_at": "6,800원"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    42
+   ],
+   "value": {
+    "from": 0,
+    "to": 26425,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "배당금 총액 (DART)",
+   "icon": "coins",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    43,
+    44
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "an1",
+    "title": "배당 성향 35%",
+    "emotion": "calm",
+    "pose": "explain",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "총주주환원율 35%",
+    "emotion": "thinking",
+    "pose": "think",
+    "at": "총주주환원율도"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    45,
+    46
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "공시 마지막 줄 (DART)",
+     "text": "자사주 매입·소각 별도 계획 없음",
+     "at": "+0.2",
+     "stamp": {
+      "text": "없음",
+      "at": "별도"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    47,
+    48,
+    49
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1,
+     0
+    ],
+    "labels": [
+     "2025년 소각 공시",
+     "2026년 계획"
+    ],
+    "suffix": "건",
+    "title": "자사주 소각 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "2025.10.31 주식소각결정 (DART)",
+     "at": "10월 31일",
+     "color": "cream"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    50
+   ],
+   "text": "두 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    51
+   ],
+   "value": {
+    "from": 153500,
+    "to": 149700,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "1월 28일 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "하루 -2.48%",
+    "icon": "warning",
+    "at": "+0.4"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    52
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "계속 떨어졌어야 하는데?",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    53,
+    54
+   ],
+   "board": "white",
+   "chart": {
+    "type": "line",
+    "values": [
+     149700,
+     171800,
+     196100,
+     206000
+    ],
+    "labels": [
+     "1/28",
+     "2/20",
+     "2/25",
+     "2/26"
+    ],
+    "suffix": "원",
+    "title": "기아 종가 (거래소)",
+    "show_values": true,
+    "highlight": 3,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "+37.6% (계산)",
+     "at": "37.6%",
+     "color": "green",
+     "size": 120
+    }
+   ],
+   "stamp": {
+    "text": "+37.6%",
+    "at": "37.6%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    55,
+    56
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "한 달 만에 3분의 1 넘게",
+     "at": "3분의",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    57
+   ],
+   "time": "day",
+   "tag": "2026년 2월",
+   "labels": [
+    {
+     "text": "자동차 밖의 이야기",
+     "at": "+0.2",
+     "color": "gold",
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "20만 원을 넘은 날",
+   "sub": "3장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    58,
+    59
+   ],
+   "value": {
+    "from": 174000,
+    "to": 196100,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2월 25일 종가 (거래소)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "하루 +12.7%",
+    "icon": "chart_up",
+    "at": "+0.5"
+   },
+   "stamp": {
+    "text": "+12.7%",
+    "at": "12.7%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    60,
+    61,
+    62
+   ],
+   "time": "night",
+   "tag": "2026년 2월 25일",
+   "labels": [
+    {
+     "text": "코스피 6,083 (보도)",
+     "at": "6,083",
+     "color": "gold",
+     "size": 110
+    },
+    {
+     "text": "반도체 → 자동차",
+     "at": "자동차로",
+     "color": "cream",
+     "y": 420
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    63,
+    64
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "an1",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "lower_third": {
+    "name": "증권가 분석 (보도)",
+    "sub": "로봇 · 인공지능",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "보스턴다이나믹스",
+     "at": "보스턴다이나믹스입니다",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 95
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    65
+   ],
+   "value": {
+    "from": 0,
+    "to": 17.2,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "보스턴다이나믹스 간접 지분 (보도)",
+   "icon": "handshake",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    66
+   ],
+   "set": "street",
+   "time": "day",
+   "tag": "미국 공장 (보도)",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 600,
+     "emotion": "excited",
+     "pose": "point"
+    }
+   ],
+   "props": [
+    {
+     "icon": "factory",
+     "x": 1350,
+     "y": 720,
+     "s": 0.8,
+     "at": "+0"
+    }
+   ],
+   "labels": [
+    {
+     "text": "걷는 로봇 아틀라스 시험 (보도)",
+     "at": "아틀라스를",
+     "color": "lime",
+     "x": 1300,
+     "y": 250,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    67
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     180000,
+     240000
+    ],
+    "labels": [
+     "이전",
+     "새 목표주가"
+    ],
+    "suffix": "원",
+    "title": "한 증권사 목표주가 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    68,
+    69,
+    70
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "text": "+13.1%",
+     "label": "1월 미국 소매 판매 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "factory",
+     "text": "500만 대",
+     "label": "조지아 공장 누적 생산 (보도)",
+     "at": "조지아"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    71,
+    72
+   ],
+   "value": {
+    "from": 196100,
+    "to": 206000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "2월 26일 종가 · 최고 종가 (거래소)",
+   "icon": "trophy",
+   "stamp": {
+    "text": "20만 돌파",
+    "at": "처음",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    73,
+    74
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "text": "21.25만",
+     "label": "2월 27일 장중 최고 (다음 금융)",
+     "at": "+0.2"
+    },
+    {
+     "name": "calendar",
+     "label": "1년 중 가장 높은 값",
+     "at": "가장"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    75
+   ],
+   "text": "세 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    76,
+    77
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 700,
+     "emotion": "worried",
+     "pose": "idle"
+    },
+    {
+     "id": "cust",
+     "x": 1200,
+     "emotion": "nervous",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "기아 직원들",
+     "at": "직원들",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    78,
+    79
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "우리사주 청약 (보도)",
+     "text": "사상 최고가 부근 · 일부 철회",
+     "at": "+0.2",
+     "ring_at": "철회하는"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    80
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "text": "1년",
+     "label": "직접 산 우리사주 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "lock",
+     "text": "4년",
+     "label": "성과금으로 받은 주식 (보도)",
+     "at": "4년"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    81,
+    82
+   ],
+   "who": "emp",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "잠긴 채로 꼭대기에서",
+     "at": "꼭대기에서",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "검은 화요일, 검은 수요일",
+   "sub": "4장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    83,
+    84
+   ],
+   "time": "night",
+   "tag": "2026년 3월 3일 (보도)",
+   "labels": [
+    {
+     "text": "미국·이란 전쟁 소식",
+     "at": "+0.2",
+     "color": "red",
+     "size": 110
+    },
+    {
+     "text": "코스피 -7.24% (보도)",
+     "at": "7.24%",
+     "color": "red",
+     "y": 420
+    }
+   ],
+   "stamp": {
+    "text": "검은 화요일",
+    "at": "7.24%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    85,
+    86,
+    87
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "line",
+    "values": [
+     6244,
+     5792,
+     5094
+    ],
+    "labels": [
+     "3/2",
+     "3/3",
+     "3/4"
+    ],
+    "suffix": "",
+    "title": "코스피 (보도)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "하루 -12% · 역대 최대 (보도)",
+     "at": "역사상",
+     "color": "red"
+    }
+   ],
+   "stamp": {
+    "text": "검은 수요일",
+    "at": "12%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    88
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    89,
+    90
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     205500,
+     182300,
+     156700
+    ],
+    "labels": [
+     "2/27",
+     "3/3 -11.29%",
+     "3/4 -14.04%"
+    ],
+    "suffix": "원",
+    "title": "기아 종가 (거래소)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "-14.04%",
+    "at": "14.04%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    91
+   ],
+   "text": "네 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    92,
+    93
+   ],
+   "value": {
+    "from": 206000,
+    "to": 156700,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "세 거래일 (거래소)",
+   "icon": "hourglass",
+   "compare": {
+    "text": "-23.9% (계산)",
+    "icon": "chart_down",
+    "at": "23.9%"
+   },
+   "stamp": {
+    "text": "-23.9%",
+    "at": "23.9%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "list",
+   "s": [
+    94,
+    95,
+    96
+   ],
+   "number": 1,
+   "text": "유가 · 원자재 → 원가 ↑",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    97,
+    98,
+    99
+   ],
+   "number": 2,
+   "text": "중동 시장 판매 · 운송",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "sky",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    100
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "실적표에 숫자로",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    101,
+    102
+   ],
+   "value": {
+    "from": 206000,
+    "to": 145200,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "3월 31일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "고점 대비 -29.5% (계산)",
+    "icon": "chart_down",
+    "at": "29.5%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "walk",
+   "s": [
+    103
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "song",
+     "emotion": "worried",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "다시 믿게 만들 이야기",
+     "at": "믿게",
+     "color": "gold",
+     "x": 1350,
+     "y": 260,
+     "size": 95
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "2030년 170조의 약속",
+   "sub": "5장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "wide",
+   "s": [
+    104,
+    105,
+    106
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2026년 4월 9일",
+   "chars": [
+    {
+     "id": "song",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "lower_third": {
+    "name": "송호성",
+    "sub": "기아 사장 · 대표이사 (DART)",
+    "at": "+0.4"
+   },
+   "labels": [
+    {
+     "text": "CEO 인베스터 데이",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    107,
+    108
+   ],
+   "icons": [
+    {
+     "name": "car",
+     "text": "413만 대",
+     "label": "2030년 판매 목표 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "bulb",
+     "text": "100만",
+     "label": "전기차",
+     "at": "전기차가"
+    },
+    {
+     "name": "coins",
+     "text": "115만",
+     "label": "하이브리드",
+     "at": "하이브리드가"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    109,
+    110
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1141,
+     1223,
+     1500,
+     1700
+    ],
+    "labels": [
+     "2025 실제",
+     "2026 목표",
+     "2028 목표",
+     "2030 목표"
+    ],
+    "suffix": "천억",
+    "title": "매출 (DART, 천억 원)",
+    "show_values": true,
+    "highlight": 3,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "영업이익 2030년 17조 (DART)",
+     "at": "17조",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    111,
+    112
+   ],
+   "value": {
+    "from": 0,
+    "to": 49,
+    "suffix": "조 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "2026~2030 투자 계획 (DART)",
+   "icon": "factory",
+   "compare": {
+    "text": "2030년 이익률 10%",
+    "icon": "target",
+    "at": "+0.2"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    113
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "an1",
+    "title": "2025년 이익 9.1조 (DART)",
+    "emotion": "calm",
+    "pose": "hold",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "song",
+    "title": "2030년 목표 17조 (DART)",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "두"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    114
+   ],
+   "text": "다섯 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    115
+   ],
+   "value": {
+    "from": 159200,
+    "to": 150500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "4월 9일 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "하루 -5.46%",
+    "icon": "warning",
+    "at": "+0.4"
+   },
+   "stamp": {
+    "text": "-5.46%",
+    "at": "5.46%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    116,
+    117
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "약속보다 숫자",
+    "at": "약속보다",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    118,
+    119,
+    120
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 1분기 (DART)",
+     "rows": [
+      [
+       "매출",
+       "29조 5,019억 +5.3%"
+      ]
+     ],
+     "text": "4월 24일",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    121,
+    122
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     30086,
+     22051
+    ],
+    "labels": [
+     "2025년 1분기",
+     "2026년 1분기"
+    ],
+    "suffix": "억",
+    "title": "1분기 영업이익 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-26.7%",
+     "at": "26.7%",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "stamp": {
+    "text": "-26.7%",
+    "at": "26.7%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    123
+   ],
+   "who": "an1",
+   "side": "left",
+   "set": "office",
+   "time": "dusk",
+   "emotion": "worried",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "계산이 안 맞았다",
+     "at": "맞지",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 100
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    124,
+    125
+   ],
+   "value": {
+    "from": 158400,
+    "to": 153400,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "4월 24일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "하루 -3.16%",
+    "icon": "chart_down",
+    "at": "+0.4"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "text": "대표 자리가 바뀌다",
+   "sub": "6장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    126,
+    127
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "대표이사 변경 (DART, 5/11)",
+     "text": "송호성 · 최준영 각자 대표",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "wide",
+   "s": [
+    128
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "blue",
+   "time": "day",
+   "chars": [
+    {
+     "id": "choi",
+     "x": 640,
+     "emotion": "calm",
+     "pose": "wave",
+     "exit": "left"
+    },
+    {
+     "id": "song",
+     "x": 1250,
+     "emotion": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "최준영 사임 → 송호성 단독 (DART)",
+     "at": "+0.4",
+     "color": "cream",
+     "x": 960,
+     "y": 230,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    129,
+    130
+   ],
+   "set": "board",
+   "time": "day",
+   "tag": "2026년 7월 8일",
+   "chars": [
+    {
+     "id": "minsoo",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present",
+     "enter": "left"
+    }
+   ],
+   "lower_third": {
+    "name": "송민수",
+    "sub": "새 각자 대표 (DART)",
+    "at": "송민수"
+   },
+   "labels": [
+    {
+     "text": "임시주주총회 (DART)",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    131,
+    132
+   ],
+   "icons": [
+    {
+     "name": "factory",
+     "label": "국내생산담당 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "안전보건 최고책임자 (DART)",
+     "at": "안전보건"
+    },
+    {
+     "name": "building",
+     "label": "전) 화성 공장장 (DART)",
+     "at": "화성"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    133,
+    134
+   ],
+   "who": "minsoo",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "시장의 눈은 이익에",
+     "at": "이익에",
+     "color": "gold",
+     "x": 600,
+     "y": 860,
+     "size": 95
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    135,
+    136,
+    137
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 2분기 (DART)",
+     "rows": [
+      [
+       "매출",
+       "33조 371억 +12.6%"
+      ]
+     ],
+     "text": "분기 최대 (보도)",
+     "at": "+0.2",
+     "ring_at": "역대"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    138,
+    139
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     27648,
+     26286
+    ],
+    "labels": [
+     "2025년 2분기",
+     "2026년 2분기"
+    ],
+    "suffix": "억",
+    "title": "2분기 영업이익 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-4.9% · EV 가격 경쟁 (보도)",
+     "at": "4.9%",
+     "color": "red"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    140
+   ],
+   "text": "여섯 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    141,
+    142
+   ],
+   "value": {
+    "from": 149800,
+    "to": 130500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "7월 24일 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "하루 -12.88%",
+    "icon": "warning",
+    "at": "+0.4"
+   },
+   "stamp": {
+    "text": "-12.88%",
+    "at": "12.88%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    143
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "분기 매출 최대",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "주가 -12.88%",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "두"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    144,
+    145
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     48337,
+     102000
+    ],
+    "labels": [
+     "상반기 실제",
+     "연간 목표"
+    ],
+    "suffix": "억",
+    "title": "영업이익 (DART)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-16.3% · 목표의 절반 못 미침 (계산)",
+     "at": "절반에",
+     "color": "red"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "walk",
+   "s": [
+    146
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "an1",
+     "emotion": "thinking",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "기대는 3분기로",
+     "at": "3분기",
+     "color": "gold",
+     "x": 1350,
+     "y": 260,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "기대보다 25% 낮았던 3분기",
+   "sub": "7장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    147,
+    148
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2026년 3분기 (DART)",
+     "rows": [
+      [
+       "매출",
+       "31조 5,974억 +10.1%"
+      ]
+     ],
+     "text": "10월 30일",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    149,
+    150,
+    151
+   ],
+   "value": {
+    "from": 0,
+    "to": 18183,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "3분기 영업이익 (DART)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "1년 전보다 +24.3%",
+    "icon": "chart_up",
+    "at": "24.3%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    152,
+    153,
+    154
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     8.0,
+     5.8,
+     8.3
+    ],
+    "labels": [
+     "2분기",
+     "3분기",
+     "올해 목표"
+    ],
+    "suffix": "%",
+    "title": "영업이익률 (DART 계산)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "직전 분기보다 -30.8% (DART)",
+     "at": "30.8%",
+     "color": "red"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    155
+   ],
+   "text": "일곱 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    156,
+    157
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     24417,
+     18183
+    ],
+    "labels": [
+     "증권가 기대 (보도)",
+     "실제 (DART)"
+    ],
+    "suffix": "억",
+    "title": "3분기 영업이익",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "-25.5% (보도)",
+     "at": "25.5%",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "stamp": {
+    "text": "-25.5%",
+    "at": "25.5%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    158,
+    159
+   ],
+   "value": {
+    "from": 0,
+    "to": 5300,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "관세 25% → 15% 효과 (보도)",
+   "icon": "coins",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    160,
+    161
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "an1",
+    "title": "관세 아낀 돈 +5,300억",
+    "emotion": "smile",
+    "pose": "explain",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "재료비 3,680억 + 중동 2,090억",
+    "emotion": "worried",
+    "pose": "stressed",
+    "at": "재료비가"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    162,
+    163
+   ],
+   "value": {
+    "from": 0,
+    "to": 5770,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "재료비 + 중동 (계산)",
+   "icon": "warning",
+   "stamp": {
+    "text": "상쇄",
+    "at": "빠져나간",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    164,
+    165
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "전쟁 숙제 + 인센티브 (보도)",
+     "at": "인센티브",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 85
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    166,
+    167
+   ],
+   "value": {
+    "from": 108300,
+    "to": 95600,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "10월 30일 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "하루 -11.73% · 10만 원 아래",
+    "icon": "warning",
+    "at": "+0.4"
+   },
+   "stamp": {
+    "text": "-11.73%",
+    "at": "11.73%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    168,
+    169,
+    170,
+    171
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "text": "36.8%",
+     "label": "국내 점유율 · 분기 최고 (보도)",
+     "at": "+0.2"
+    },
+    {
+     "name": "car",
+     "text": "+118%",
+     "label": "미국 하이브리드 6만 9천 대 (보도)",
+     "at": "하이브리드"
+    },
+    {
+     "name": "bulb",
+     "text": "43.2%",
+     "label": "서유럽 전기차 비중 (보도)",
+     "at": "서유럽에서"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    172
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "worried",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "한 대당 남는 돈 ↓",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    173,
+    174
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "컨퍼런스콜 (보도)",
+     "text": "4분기 이익률도 3분기 수준 · 중동 영향 연말까지",
+     "at": "+0.2",
+     "ring_at": "4분기"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "8만 6,400원의 바닥",
+   "sub": "8장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    175
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "tired",
+   "pose": "stressed",
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    176,
+    177,
+    178,
+    179
+   ],
+   "value": {
+    "from": 95600,
+    "to": 86400,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "11월 23일 · 올해 최저 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "장중 8만 3,800원 · 고점 대비 -60%+ (계산)",
+    "icon": "warning",
+    "at": "장중에는"
+   },
+   "stamp": {
+    "text": "바닥",
+    "at": "가장",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    180
+   ],
+   "text": "여덟 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    181,
+    182
+   ],
+   "value": {
+    "from": 86400,
+    "to": 95600,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "11월 24일 종가 (거래소)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "하루 +10.65% · 10/30 종가와 같은 값",
+    "icon": "calendar",
+    "at": "+0.4"
+   },
+   "stamp": {
+    "text": "+10.65%",
+    "at": "10.65%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    183,
+    184
+   ],
+   "time": "day",
+   "tag": "2026년 11월 24일",
+   "labels": [
+    {
+     "text": "코스피 하루 +6% (보도)",
+     "at": "6%",
+     "color": "green",
+     "size": 110
+    },
+    {
+     "text": "시장 전체가 오른 날",
+     "at": "시장",
+     "color": "cream",
+     "y": 420
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    185,
+    186,
+    187
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "11월 판매 (회사 발표)",
+     "text": "27만 8,180대 · +6.0% · 9개월 연속 증가",
+     "at": "+0.2",
+     "ring_at": "27만"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    188
+   ],
+   "value": {
+    "from": 0,
+    "to": 3048973,
+    "suffix": "대",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "1~11월 누적 판매 +5.2% (회사)",
+   "icon": "car",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    189
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "text": "5만 3,870대",
+     "label": "스포티지 · 11월 (회사)",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    190,
+    191,
+    192,
+    193
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     291219,
+     278180,
+     301027
+    ],
+    "labels": [
+     "10월 실제",
+     "11월 실제",
+     "12월 필요"
+    ],
+    "suffix": "대",
+    "title": "월 판매 (DART·회사, 필요는 계산)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "목표까지 약 30만 1,000대 (계산)",
+     "at": "남은",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    194,
+    195
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "그런데 왜 반토막?",
+    "at": "그런데",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    196
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "답을 숫자로",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "지금 주가에 걸린 변수",
+   "sub": "9장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    197,
+    198
+   ],
+   "value": {
+    "from": 206000,
+    "to": 99400,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2026년 12월 14일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "최고 종가 대비 -51.7% (계산)",
+    "icon": "chart_down",
+    "at": "51.7%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    199
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     120600,
+     206000,
+     86400,
+     99400
+    ],
+    "labels": [
+     "1/2 첫날",
+     "2/26 최고",
+     "11/23 최저",
+     "12/14"
+    ],
+    "suffix": "원",
+    "title": "기아 종가 (거래소)",
+    "show_values": true,
+    "highlight": 3,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "첫 거래일보다 -17.6% (계산)",
+     "at": "17.6%",
+     "color": "red"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    200,
+    201,
+    202
+   ],
+   "icons": [
+    {
+     "name": "moneybag",
+     "text": "38.8조",
+     "label": "시가총액 (계산)",
+     "at": "+0.2"
+    },
+    {
+     "name": "book",
+     "text": "0.63배",
+     "label": "PBR (계산 · 주당순자산 다음 금융)",
+     "at": "PBR은"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    203
+   ],
+   "text": "아홉 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    204,
+    205
+   ],
+   "value": {
+    "from": 0,
+    "to": 6.8,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "지난해 배당 ÷ 12/14 종가 (계산)",
+   "icon": "coins",
+   "compare": {
+    "text": "올해 배당은 미정",
+    "icon": "hourglass",
+    "at": "다만"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    206
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "지난해 일정 (DART)",
+     "text": "1월 28일 배당 공시",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "list",
+   "s": [
+    207
+   ],
+   "number": 1,
+   "text": "4분기 이익",
+   "who": "m1",
+   "emotion": "thinking",
+   "badge": "gold",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    208,
+    209,
+    210
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     22051,
+     26286,
+     18183,
+     35481
+    ],
+    "labels": [
+     "1분기",
+     "2분기",
+     "3분기",
+     "4분기 필요"
+    ],
+    "suffix": "억",
+    "title": "영업이익 (DART · 필요는 계산)",
+    "show_values": true,
+    "highlight": 3,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "4분기에만 3조 5,481억 (계산)",
+     "at": "4분기에만",
+     "color": "red"
+    }
+   ],
+   "stamp": {
+    "text": "3.5조",
+    "at": "4분기에만",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    211,
+    212,
+    213
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#F6C7B6"
+   ],
+   "left": {
+    "who": "an1",
+    "title": "최대 분기 2조 6,286억",
+    "emotion": "calm",
+    "pose": "explain",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "4분기 필요 3조 5,481억",
+    "emotion": "worried",
+    "pose": "stressed",
+    "at": "회사는"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    214,
+    215
+   ],
+   "number": 2,
+   "text": "배당",
+   "who": "m1",
+   "emotion": "worried",
+   "badge": "sky",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    216,
+    217
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "배당 성향 35% (DART)",
+     "rows": [
+      [
+       "이익 ↓",
+       "배당 ↓ 가능"
+      ]
+     ],
+     "text": "1월 결산 공시",
+     "at": "+0.2",
+     "ring_at": "1월"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    218
+   ],
+   "number": 3,
+   "text": "미국 · 중동",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "map",
+   "s": [
+    219,
+    220
+   ],
+   "places": [
+    {
+     "name": "미국 · 관세 15% · 할인 경쟁",
+     "x": 420,
+     "y": 560
+    },
+    {
+     "name": "중동 · 분쟁 영향",
+     "x": 1180,
+     "y": 600
+    },
+    {
+     "name": "한국",
+     "x": 1520,
+     "y": 520
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "title",
+   "s": [
+    221
+   ],
+   "text": "체크할 숫자 3",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    222
+   ],
+   "value": {
+    "from": 0,
+    "to": 35481,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "① 4분기 목표 역산 (계산)",
+   "icon": "target",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    223
+   ],
+   "value": {
+    "from": 0,
+    "to": 6800,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "② 지난해 배당과 비교 (DART)",
+   "icon": "coins",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    224
+   ],
+   "value": {
+    "from": 0,
+    "to": 3350000,
+    "suffix": "대",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "③ 연간 판매 목표 (DART)",
+   "icon": "car",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    225,
+    226,
+    227
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "판매 ↑",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "매출 ↑",
+    "emotion": "smile",
+    "pose": "explain",
+    "at": "매출도"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    228
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "남기는 돈 ↓ · 기대는 꺼졌다",
+     "at": "꺼졌습니다",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 85
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    229
+   ],
+   "places": [
+    {
+     "name": "2026.02.26 20만 6,000원",
+     "x": 520,
+     "y": 560
+    },
+    {
+     "name": "2026.12.14 9만 9,400원",
+     "x": 1350,
+     "y": 620
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    230
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "dusk",
+   "emotion": "calm",
+   "pose": "explain",
+   "stamp": {
+    "text": "많이 남기기",
+    "at": "남기는",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    231,
+    232,
+    233,
+    234,
+    235
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "emp",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "cust",
+    "caption": "20만 원에서 9만 9,400원까지"
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  }
+ ]
+}

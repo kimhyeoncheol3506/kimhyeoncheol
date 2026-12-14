@@ -1,0 +1,40 @@
+{
+ "id": "ceo-ep38-kia-thumb",
+ "created": "2026-12-15",
+ "channel": "월급쟁이 재테크 스킬",
+ "kind": "thumbnail",
+ "count": 2,
+ "aspect": "16:9",
+ "model": "Nano Banana Pro",
+ "account": "Pro 계정 /u/0/",
+ "credits": 0,
+ "prompt": "유튜브 롱폼 썸네일 이미지 2장 (동영상 말고 이미지, 각 1장씩, 가로 16:9). 채널 '월급쟁이 재테크 스킬'. 장면: 밤의 자동차 수출 부두, 줄지어 선 이름 없는 SUV들(특정 브랜드 디자인·엠블럼 없음) 뒤로 거대한 빨간 하락 화살표가 꺾여 내려오고, 반으로 쪼개진 금빛 동전이 바닥에 떨어진 장면. 영화 포스터처럼 극적인 조명, 채도 높게. 글자: 굵은 검은 외곽선의 커다란 한국어 두 줄 \"20만 원 → 9만 원대\"(흰색, 화살표는 빨간색) / \"기아 주가는 왜?\"(노란색, '왜?'만 빨간색). 글자 오탈자 없이 정확히. 채널명·영문·작은 글자·회사 로고·엠블럼·상표·실존 인물 얼굴은 넣지 말 것.",
+ "text_lines": [
+  {
+   "text": "20만 원 → 9만 원대",
+   "color": "white",
+   "red": "→"
+  },
+  {
+   "text": "기아 주가는 왜?",
+   "color": "yellow",
+   "red": "왜?"
+  }
+ ],
+ "output": {
+  "path": "release_upload/ceo_pending/ep38/thumb.png",
+  "size": "1280x720",
+  "max_mb": 2,
+  "pick": "2장 중 나은 것 1장"
+ },
+ "check": [
+  "한글 오탈자 없음(20만 원 → 9만 원대 / 기아 주가는 왜?)",
+  "회사 로고·엠블럼·차량 디자인 재현·실존 인물 얼굴 없음",
+  "워터마크(✦) 지우지 않음",
+  "업로드 때 'AI/변경된 콘텐츠' = 예"
+ ],
+ "video": "release_upload/ceo_pending/ep38/ (빌드 뒤 패키지)",
+ "title": "20만 원 찍고 반토막, 기아 주가는 왜?",
+ "upload": "하지 않음 — thumb.png 생기고 검수 끝난 뒤 release_upload/ceo/ep38 로 옮겨 PC 큐(같은 채널 3시간 간격)에서 예약. 썸네일 없으면 업로드 목록에서 제외",
+ "source": "neural-studio/projects/ceo_kia_v2/upload_meta.json"
+}
