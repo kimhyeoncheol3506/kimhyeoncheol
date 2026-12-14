@@ -47,7 +47,7 @@ sh("versus", ["그래서 생명보험 회사는", "보통은 보험 이익이"],
    right={"who": "an1", "title": "투자 이익", "emotion": "confident", "pose": "point", "at": "다른"})
 sh("closeup", ["그 투자 가운데 아주 큰", "바로 삼성전자 주식입니다"], who="m1", side="left", set="home", time="day", emotion="shocked", pose="point",
    labels=[lab("삼성전자 주식", "삼성전자", "gold", x=1350, y=860, size=110)])
-sh("counter", ["올해 3월, 삼성생명은 삼성전자 주식 4억", "삼성전자 전체 주식의 8.41%"], value={"from": 0, "to": 8.41, "suffix": "%", "at": "+0.3", "color": "gold"}, caption="삼성전자 지분율 · 4억 9,766만 주 (DART)", icon="handshake")
+sh("counter", ["올해 3월, 삼성생명은 삼성전자 주식 4억", "삼성전자 전체 주식의 8.41%"], value={"from": 0, "to": 8.41, "suffix": "%", "at": "+0.3", "color": "gold", "short": True}, caption="삼성전자 지분율 · 4억 9,766만 주 (DART)", icon="handshake")
 sh("counter", "삼성전자 주가가 1만 원", value={"from": 0, "to": 49766, "suffix": "억 원", "at": "+0.3", "color": "green"}, caption="삼성전자 1만 원 오를 때 지분 값 변화 (계산)", icon="coins",
    stamp={"text": "1만 원 = 5조", "at": "+1.2", "color": "gold"})
 hok("첫 번째", "첫 번째 '혹'")
@@ -86,7 +86,7 @@ sh("counter", ["2월 25일, 삼성생명은 하루에 9.82%", "같은 날 삼성
    compare={"text": "하루 +9.82% · 삼성전자 20만 3,500원", "icon": "laptop", "at": "+0.4"})
 sh("skyline", ["그리고 일주일 뒤", "3월 4일 하루에만 코스피는"], time="night", tag="2026년 3월 3~4일 (보도)", labels=[lab("미국·이란 전쟁 소식", "+0.2", "red", size=110), lab("코스피 하루 -12%+ (보도)", "12%", "red", y=420)],
    stamp={"text": "패닉", "at": "12%", "color": "red"})
-sh("chart", ["3월 3일 첫날", "삼성생명도 10.84%"], board="chalk", chart={"type": "bar", "values": [-9.88, -3.7, -11.74, -10.84], "labels": ["3/3 삼성전자", "3/3 삼성생명", "3/4 삼성전자", "3/4 삼성생명"], "suffix": "%", "title": "하루 등락률 (거래소)", "show_values": True, "highlight": 3, "trend": "down", "at": "+0.3"},
+sh("chart", ["3월 3일 첫날", "삼성생명도 10.84%"], board="chalk", chart={"type": "bar", "values": [9.88, 3.7, 11.74, 10.84], "labels": ["3/3 삼성전자", "3/3 삼성생명", "3/4 삼성전자", "3/4 삼성생명"], "suffix": "%", "title": "하루 하락률 (거래소)", "show_values": True, "highlight": 3, "trend": "down", "at": "+0.3"},
    stamp={"text": "-10.84%", "at": "10.84%", "color": "red"})
 hok("세 번째", "세 번째 '혹'")
 sh("versus", ["두 회사가 하루에", "보험 회사가 반도체"], colors=["#F6C7B6", "#F6C7B6"], left={"who": "an1", "title": "삼성전자 -11.74%", "emotion": "shocked", "pose": "facepalm", "at": "+0.3"},
@@ -146,7 +146,7 @@ sh("chart", ["그 사이 삼성전자 주가도", "삼성생명도 7월 30일"],
 hok("여섯 번째", "여섯 번째 '혹'")
 sh("chart", ["7월 31일, 삼성전자는 하루에 26.81%", "보험 회사 주가가 하루에"], board="chalk", chart={"type": "bar", "values": [26.81, 17.99], "labels": ["삼성전자", "삼성생명"], "suffix": "%", "title": "7월 31일 등락률 (거래소)", "show_values": True, "highlight": 1, "trend": "up", "at": "+0.3"},
    stamp={"text": "+17.99%", "at": "17.99%", "color": "green"})
-sh("chart", ["그런데 8월 24일에는", "8월 21일에는"], board="white", chart={"type": "bar", "values": [-7.82, -11.11, 3.87, 10.61, -8.7, -13.09], "labels": ["8/19 전자", "8/19 생명", "8/21 전자", "8/21 생명", "8/24 전자", "8/24 생명"], "suffix": "%", "title": "등락률 (거래소)", "show_values": True, "highlight": 5, "at": "+0.3"},
+sh("chart", ["그런데 8월 24일에는", "8월 21일에는"], board="white", chart={"type": "bar", "values": [7.82, 11.11, 3.87, 10.61, 8.7, 13.09], "labels": ["8/19 전자 ↓", "8/19 생명 ↓", "8/21 전자 ↑", "8/21 생명 ↑", "8/24 전자 ↓", "8/24 생명 ↓"], "suffix": "%", "title": "하루 등락 폭 (거래소)", "show_values": True, "highlight": 5, "at": "+0.3"},
    stamp={"text": "-13.09%", "at": "13.09%", "color": "red"})
 sh("closeup", ["오를 때도, 떨어질 때도", "삼성전자 주가에 지렛대를"], who="m1", side="left", set="home", time="dusk", emotion="shocked", pose="point",
    labels=[lab("지렛대 단 주가", "지렛대를", "gold", x=1350, y=860, size=100)])
@@ -176,7 +176,7 @@ sh("counter", ["다음 공시 예정일은", "올해의 마지막 날"], value={
 sh("icon", ["삼성생명은 3월 기업가치", "지급여력을 보여 주는"], icons=[{"name": "building", "label": "해외 자산운용사 투자 확대 (DART)", "at": "+0.2"}, {"name": "target", "text": "50%", "label": "중장기 주주환원율 (DART)", "at": "주주환원율은"}, {"name": "lock", "text": "180%+", "label": "킥스 비율 유지 (DART)", "at": "킥스"}])
 sh("versus", "해외 투자와 주주환원", colors=["#FFF3D6", "#D8F0D8"], left={"who": "an1", "title": "해외 투자", "emotion": "thinking", "pose": "think", "at": "+0.3"},
    right={"who": "cust", "title": "주주환원", "emotion": "smile", "pose": "hold", "at": "두"})
-sh("chart", ["그리고 11월, 삼성전자가", "삼성전자는 9.87% 떨어졌고"], board="chalk", chart={"type": "bar", "values": [9.78, -10.93], "labels": ["11/24 삼성생명", "11/25 삼성생명"], "suffix": "%", "title": "등락률 (거래소)", "show_values": True, "highlight": 1, "at": "+0.3"},
+sh("chart", ["그리고 11월, 삼성전자가", "삼성전자는 9.87% 떨어졌고"], board="chalk", chart={"type": "bar", "values": [9.78, 10.93], "labels": ["11/24 삼성생명 ↑", "11/25 삼성생명 ↓"], "suffix": "%", "title": "하루 등락 폭 (거래소)", "show_values": True, "highlight": 1, "at": "+0.3"},
    labels=[lab("11/25 코스피 -6.16% (보도) · 삼성전자 -9.87%", "6.16%", "red")], stamp={"text": "-10.93%", "at": "10.93%", "color": "red"})
 sh("counter", ["그리고 닷새 뒤인 11월 30일", "하루 10% 안팎의"], value={"from": 235500, "to": 261500, "suffix": "원", "at": "+0.3", "color": "green"}, caption="11월 30일 종가 (거래소)", icon="chart_up",
    compare={"text": "+11.04% · 일주일 새 세 번", "icon": "warning", "at": "+0.4"})

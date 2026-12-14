@@ -1,0 +1,4268 @@
+{
+ "title": "삼성물산_2배그리고절반_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "삼성물산",
+  "question": "다섯 달 만에 2배, 다시 45% 아래. 삼성물산 주가는 왜?"
+ },
+ "cast": {
+  "an1": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "shirt": "#E8E8E8",
+   "tie": "#C8A040",
+   "hair": "bun",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "cust": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E39A3B",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "emp": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1F4E8C",
+   "shirt": "#F2F2F2",
+   "tie": "#7FA7D9",
+   "hair": "short",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0,
+    1
+   ],
+   "time": "night",
+   "tag": "2026년 · 삼성물산",
+   "labels": [
+    {
+     "text": "다섯 달 만에 2배?",
+     "at": "+0",
+     "color": "gold",
+     "size": 130
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    2,
+    3,
+    4
+   ],
+   "value": {
+    "from": 245000,
+    "to": 535000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "1/2 → 6/4 종가 (거래소)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "2.2배 (계산)",
+    "icon": "trophy",
+    "at": "2.2배가"
+   },
+   "stamp": {
+    "text": "2.2배",
+    "at": "2.2배가",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    5,
+    6
+   ],
+   "value": {
+    "from": 535000,
+    "to": 293500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "12월 14일 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "꼭대기 대비 -45.1% (계산)",
+    "icon": "warning",
+    "at": "45.1%"
+   },
+   "stamp": {
+    "text": "-45.1%",
+    "at": "45.1%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    7
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     86.8,
+     47.6
+    ],
+    "labels": [
+     "6/4",
+     "12/14"
+    ],
+    "suffix": "조",
+    "title": "시가총액 (계산)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "-39조",
+    "at": "39조",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    8,
+    9
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "아파트를 두 배 지었나?",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    10
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "an1",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "다른 회사 주식",
+     "at": "다른",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    11
+   ],
+   "number": 1,
+   "text": "소각 · 약속 · 전쟁 · 꼭대기 · 1조 · 재건축",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    12
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_up",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "건설 회사가 아닌 이유",
+   "sub": "1장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "wide",
+   "s": [
+    13,
+    14
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 640,
+     "emotion": "smile",
+     "pose": "point"
+    },
+    {
+     "id": "emp",
+     "x": 1250,
+     "emotion": "smile",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "아파트 = 삼성물산?",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    15,
+    16
+   ],
+   "icons": [
+    {
+     "name": "building",
+     "label": "건설",
+     "at": "+0.2"
+    },
+    {
+     "name": "handshake",
+     "label": "상사",
+     "at": "상사"
+    },
+    {
+     "name": "shopping",
+     "label": "패션",
+     "at": "패션"
+    },
+    {
+     "name": "gift",
+     "label": "리조트",
+     "at": "리조트"
+    },
+    {
+     "name": "vial",
+     "label": "바이오",
+     "at": "바이오"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    17,
+    18
+   ],
+   "value": {
+    "from": 0,
+    "to": 407422,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "2025년 연결 매출 (DART)",
+   "icon": "money",
+   "compare": {
+    "text": "-3.2%",
+    "icon": "chart_down",
+    "at": "3.2%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    19,
+    20
+   ],
+   "value": {
+    "from": 0,
+    "to": 32927,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2025년 영업이익 +10.4% (DART)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "사유: 사업 수익성 개선 (DART)",
+    "icon": "bulb",
+    "at": "수익성"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    21
+   ],
+   "who": "an1",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "주가는 다른 쪽에",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    22,
+    23
+   ],
+   "value": {
+    "from": 0,
+    "to": 5.11,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold",
+    "short": true
+   },
+   "caption": "삼성전자 보통주 지분 (보도)",
+   "icon": "laptop",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    24
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "label": "삼성생명 최대주주",
+     "at": "+0.2"
+    },
+    {
+     "name": "syringe",
+     "label": "삼성바이오로직스 최대주주",
+     "at": "삼성바이오로직스"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    25,
+    26
+   ],
+   "colors": [
+    "#FFF3D6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "가진 주식 값 ↑",
+    "emotion": "happy",
+    "pose": "point",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "회사 값 ↑",
+    "emotion": "confident",
+    "pose": "point",
+    "at": "가진"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    27
+   ],
+   "text": "첫 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    28,
+    29
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "아파트 수주",
+    "emotion": "calm",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "삼성전자 주가",
+    "emotion": "excited",
+    "pose": "point",
+    "at": "삼성전자"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "text": "1월에 지운 2조 원",
+   "sub": "2장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    30,
+    31
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "1월 28일 이사회",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 100
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    32,
+    33
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "주식 소각 결정 (DART)",
+     "text": "자기 주식 780만 7,563주 · 보통주의 약 4.6%",
+     "at": "+0.2",
+     "ring_at": "780만"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    34
+   ],
+   "value": {
+    "from": 0,
+    "to": 23267,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "소각 예정 금액 (DART)",
+   "icon": "moneybag",
+   "stamp": {
+    "text": "2조 3,267억",
+    "at": "+1.4",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    35,
+    36
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "남은 한 주의 몫 ↑ · 3/13 소각",
+     "at": "+0.3",
+     "color": "green",
+     "x": 1350,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    37,
+    38,
+    39,
+    40
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "2,800원",
+     "label": "주당 배당 (DART)",
+     "at": "+0.2"
+    },
+    {
+     "name": "moneybag",
+     "text": "약 4,582억",
+     "label": "배당금 총액 (DART)",
+     "at": "총액은"
+    },
+    {
+     "name": "chart_up",
+     "text": "1.2%",
+     "label": "시가배당률 (DART)",
+     "at": "시가배당률은"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    41
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "2023~2025 주주환원 정책 (DART)",
+     "text": "이번 소각·배당으로 마무리",
+     "at": "+0.2",
+     "stamp": {
+      "text": "끝",
+      "at": "+1.2"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    42,
+    43,
+    44
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     18.8,
+     19.6,
+     23.5
+    ],
+    "labels": [
+     "2025 목표",
+     "2025 실적",
+     "2026 목표"
+    ],
+    "suffix": "조",
+    "title": "신규 수주 (DART)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "2026 매출 목표 44조 5,000억",
+     "at": "매출",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    45,
+    46
+   ],
+   "value": {
+    "from": 245000,
+    "to": 302000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "1월 28일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "연초보다 +23.3% (계산)",
+    "icon": "chart_up",
+    "at": "23.3%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    47
+   ],
+   "text": "두 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "walk",
+   "s": [
+    48,
+    49
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "an1",
+     "emotion": "thinking",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "다음 3년은?",
+     "at": "+0.3",
+     "color": "red",
+     "x": 1350,
+     "y": 260,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "새 3년의 약속",
+   "sub": "3장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    50,
+    51,
+    52
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "2026~2028 주주환원 정책 (DART)",
+     "text": "관계사 배당 수익의 60~70% 환원",
+     "at": "+0.2",
+     "ring_at": "60~70%"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    53
+   ],
+   "value": {
+    "from": 2000,
+    "to": 2500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "최소 주당 배당금 (DART·보도)",
+   "icon": "coins",
+   "stamp": {
+    "text": "최소 2,500원",
+    "at": "+1.2",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    54,
+    55
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "삼성전자 배당 ↑",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "cust",
+    "title": "삼성물산 주주 ↑",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "주주도"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    56,
+    57,
+    58
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     7.5,
+     1.9
+    ],
+    "labels": [
+     "성장 사업 (에너지·바이오)",
+     "기존 사업"
+    ],
+    "suffix": "조",
+    "title": "3년 투자 계획 · 최대치 (DART)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "6조 5,000억~7조 5,000억",
+     "at": "성장",
+     "color": "lime"
+    },
+    {
+     "text": "1조 5,000억~1조 9,000억",
+     "at": "기존",
+     "color": "cream"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    59,
+    60,
+    61
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "line",
+    "values": [
+     319500,
+     331000,
+     360000
+    ],
+    "labels": [
+     "2/19",
+     "2/20",
+     "2/26"
+    ],
+    "suffix": "원",
+    "title": "삼성물산 종가 (거래소)",
+    "show_values": true,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "2/19 장중 33만 7,500원",
+     "at": "장중",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    62
+   ],
+   "text": "세 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    63,
+    64
+   ],
+   "who": "an1",
+   "side": "right",
+   "set": "office",
+   "time": "dusk",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "배당 = 삼성전자에 달렸다",
+     "at": "+0.3",
+     "color": "red",
+     "x": 560,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    65
+   ],
+   "time": "dusk",
+   "tag": "2026년 3월",
+   "labels": [
+    {
+     "text": "시장 전체가 흔들린다",
+     "at": "+0.2",
+     "color": "red",
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "전쟁의 이틀",
+   "sub": "4장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    66,
+    67
+   ],
+   "places": [
+    {
+     "name": "미국 · 이란 전쟁 소식 (보도)",
+     "x": 520,
+     "y": 520
+    },
+    {
+     "name": "코스피 3/4 -12% 넘게 (보도)",
+     "x": 1460,
+     "y": 560
+    }
+   ],
+   "vehicle": "plane",
+   "at": "+0.3"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    68,
+    69,
+    70,
+    71
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     9.56,
+     9.88,
+     14.2,
+     11.74
+    ],
+    "labels": [
+     "3/3 물산",
+     "3/3 전자",
+     "3/4 물산",
+     "3/4 전자"
+    ],
+    "suffix": "%",
+    "title": "하루 하락률 (거래소)",
+    "show_values": true,
+    "highlight": 2,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "-14.2%",
+    "at": "14.2%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    72,
+    73
+   ],
+   "value": {
+    "from": 350500,
+    "to": 272000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "2/27 → 3/4 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "-22.4% · 3/5 +7.72% 반등",
+    "icon": "warning",
+    "at": "22.4%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    74
+   ],
+   "text": "네 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    75,
+    76
+   ],
+   "colors": [
+    "#FFE0E0",
+    "#E6E6E6"
+   ],
+   "left": {
+    "who": "an1",
+    "title": "삼성물산 -더 크게",
+    "emotion": "shocked",
+    "pose": "facepalm",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "emp",
+    "title": "삼성전자",
+    "emotion": "sad",
+    "pose": "idle",
+    "at": "삼성전자보다"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    77,
+    78,
+    79
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "대표이사 변경 (DART · 3/20)",
+     "rows": [
+      [
+       "변경 전",
+       "오세철 · 정해린 · 이재언"
+      ],
+      [
+       "변경 후",
+       "오세철 · 이재언 · 송규종"
+      ]
+     ],
+     "text": "",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    80
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "새 대표 약력 (DART)",
+     "rows": [
+      [
+       "현재",
+       "리조트부문 사장"
+      ],
+      [
+       "2020~2025",
+       "경영기획실장 (CFO)"
+      ]
+     ],
+     "text": "",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    81,
+    82
+   ],
+   "value": {
+    "from": 350500,
+    "to": 253500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "3월 31일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "2월 말보다 -27.7% (계산)",
+    "icon": "chart_down",
+    "at": "27.7%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "삼성전자가 뛰면",
+   "sub": "5장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    83,
+    84,
+    85
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "1분기 실적 (DART)",
+     "rows": [
+      [
+       "매출",
+       "10조 4,658억 (+7.5%)"
+      ],
+      [
+       "영업이익",
+       "7,204억 (-0.6%)"
+      ]
+     ],
+     "text": "잠정",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    86,
+    87
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     1110,
+     1090
+    ],
+    "labels": [
+     "건설 -30.2%",
+     "상사 +73%"
+    ],
+    "suffix": "억",
+    "title": "1분기 부문 영업이익 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    88,
+    89
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "30만 8,500 → 29만 8,500",
+     "at": "+0.3",
+     "color": "cream",
+     "x": 560,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    90,
+    91,
+    92,
+    93
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     14.41,
+     17.34,
+     8.51,
+     12.96
+    ],
+    "labels": [
+     "5/6 전자",
+     "5/6 물산",
+     "5/21 전자",
+     "5/21 물산"
+    ],
+    "suffix": "%",
+    "title": "하루 상승률 (거래소)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "+17.34%",
+    "at": "17.34%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    94
+   ],
+   "text": "다섯 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    95
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#E6E6E6"
+   ],
+   "left": {
+    "who": "an1",
+    "title": "삼성물산 +더 크게",
+    "emotion": "excited",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "emp",
+    "title": "삼성전자",
+    "emotion": "smile",
+    "pose": "idle",
+    "at": "삼성전자보다"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "wide",
+   "s": [
+    96,
+    97
+   ],
+   "set": "skyline",
+   "time": "day",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "happy",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "압구정4구역 재건축 시공사 선정",
+     "at": "압구정",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    98,
+    99,
+    100
+   ],
+   "value": {
+    "from": 0,
+    "to": 21154,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "공사 예정금액 (DART) · 지난해 매출의 5.19%",
+   "icon": "building",
+   "compare": {
+    "text": "조합 찬성 87.4% (보도)",
+    "icon": "handshake",
+    "at": "87.4%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    101,
+    102
+   ],
+   "value": {
+    "from": 298500,
+    "to": 432500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "4/30 → 5/29 종가 (거래소)",
+   "icon": "chart_up",
+   "compare": {
+    "text": "한 달 +44.9% (계산)",
+    "icon": "trophy",
+    "at": "44.9%"
+   },
+   "stamp": {
+    "text": "+44.9%",
+    "at": "44.9%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "53만 5,000원의 꼭대기",
+   "sub": "6장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    103,
+    104,
+    105,
+    106
+   ],
+   "value": {
+    "from": 485500,
+    "to": 535000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "6월 4일 종가 · 올해 최고 (거래소)",
+   "icon": "trophy",
+   "compare": {
+    "text": "장중 56만 5,000원",
+    "icon": "chart_up",
+    "at": "장중에는"
+   },
+   "stamp": {
+    "text": "꼭대기",
+    "at": "가장 높은",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    107
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "bubble": {
+    "who": "m1",
+    "text": "삼성전자는 -2.5%인데?",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    108,
+    109,
+    110
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     64.5,
+     16.5,
+     11.3,
+     7.7
+    ],
+    "labels": [
+     "삼성전자",
+     "삼성바이오로직스",
+     "삼성생명",
+     "기타"
+    ],
+    "suffix": "%",
+    "title": "가진 주식 값 165조 구성 (보도)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "목표 주가 59만 원 (보도)",
+     "at": "목표",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    111,
+    112,
+    113
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     165,
+     86.8
+    ],
+    "labels": [
+     "가진 주식 값 (보도)",
+     "시가총액 (계산)"
+    ],
+    "suffix": "조",
+    "title": "6월 4일",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "할인 54.6%",
+    "at": "54.6%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    114
+   ],
+   "text": "여섯 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "board": "white",
+   "chart": {
+    "type": "line",
+    "values": [
+     535000,
+     460500,
+     408500
+    ],
+    "labels": [
+     "6/4",
+     "6/5 -13.93%",
+     "6/8 -11.29%"
+    ],
+    "suffix": "원",
+    "title": "삼성물산 종가 (거래소)",
+    "show_values": true,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "-23.6%",
+    "at": "23.6%",
+    "color": "red"
+   },
+   "labels": [
+    {
+     "text": "삼성전자 -6.4%, -10.18%",
+     "at": "그 이틀",
+     "color": "cream"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    120,
+    121
+   ],
+   "icons": [
+    {
+     "name": "chart_up",
+     "text": "+14.58%",
+     "label": "6/15 (거래소)",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "text": "5번",
+     "label": "6월 하루 ±10% 넘는 날 (계산)",
+     "at": "다섯 번"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "처음 넘은 1조, 떨어진 주가",
+   "sub": "7장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    122
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     13.39,
+     10.16
+    ],
+    "labels": [
+     "7/28 전자",
+     "7/28 물산"
+    ],
+    "suffix": "%",
+    "title": "7/28 하루 하락률 (거래소)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    123,
+    124
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "2분기 실적 (DART)",
+     "rows": [
+      [
+       "매출",
+       "11조 9,951억 (+19.7%)"
+      ]
+     ],
+     "text": "잠정",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    125,
+    126
+   ],
+   "value": {
+    "from": 0,
+    "to": 10317,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "2분기 영업이익 +37.1% (DART)",
+   "icon": "trophy",
+   "stamp": {
+    "text": "1조 돌파",
+    "at": "처음으로",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    127
+   ],
+   "text": "일곱 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    128,
+    129,
+    130
+   ],
+   "value": {
+    "from": 535000,
+    "to": 285500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "7월 29일 종가 (거래소) · 삼성전자 -5.23%",
+   "icon": "chart_down",
+   "compare": {
+    "text": "꼭대기 대비 -46.6% (계산)",
+    "icon": "warning",
+    "at": "46.6%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    131,
+    132,
+    133
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "증권사 목표 주가 (보도 · 7/30)",
+     "text": "59만 → 45만 원 · 이유: 삼성전자 주가",
+     "at": "+0.2",
+     "ring_at": "45만"
+    }
+   ],
+   "labels": [
+    {
+     "text": "가진 주식 값 고점 대비 -30.8% (보도)",
+     "at": "30.8%",
+     "color": "red"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    134,
+    135
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     26.81,
+     19.56
+    ],
+    "labels": [
+     "7/31 전자",
+     "7/31 물산"
+    ],
+    "suffix": "%",
+    "title": "하루 상승률 (거래소)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "+19.56%",
+    "at": "19.56%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    136
+   ],
+   "who": "an1",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "1조 이익 < 하루 20%",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 560,
+     "y": 860,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    137,
+    138,
+    139
+   ],
+   "value": {
+    "from": 0,
+    "to": 15330,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "삼성전자 배당 약 30조 × 5.11% (보도 기준 계산)",
+   "icon": "moneybag",
+   "compare": {
+    "text": "60~70% 환원 약속 (DART)",
+    "icon": "coins",
+    "at": "60~70%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "서울 재건축 네 곳",
+   "sub": "8장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    140,
+    141
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "압구정4구역 공사 계약 (보도 · 8/31)",
+     "text": "약 2조 1,154억",
+     "at": "+0.2",
+     "stamp": {
+      "text": "계약",
+      "at": "+1.0"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "places": [
+    {
+     "name": "성수 제3구역 1조 8,275억 (9/19)",
+     "x": 1300,
+     "y": 420
+    },
+    {
+     "name": "여의도 시범 2조 2,685억 (10/16)",
+     "x": 760,
+     "y": 560
+    },
+    {
+     "name": "목동13단지 2조 3,763억 (11/7)",
+     "x": 420,
+     "y": 480
+    },
+    {
+     "name": "압구정4구역 2조 1,154억 (5/23)",
+     "x": 1500,
+     "y": 640
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    148
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     21154,
+     18275,
+     22685,
+     23763
+    ],
+    "labels": [
+     "압구정4",
+     "성수3",
+     "여의도 시범",
+     "목동13"
+    ],
+    "suffix": "억",
+    "title": "공사 예정금액 (DART)",
+    "show_values": true,
+    "highlight": 3,
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "8조 5,877억",
+    "at": "+1.6",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    149
+   ],
+   "text": "여덟 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    150,
+    151,
+    152
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     8.23,
+     9.48
+    ],
+    "labels": [
+     "10/15 물산",
+     "10/15 전자"
+    ],
+    "suffix": "%",
+    "title": "10/15 하루 하락률 (거래소)",
+    "show_values": true,
+    "highlight": 0,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    153,
+    154
+   ],
+   "places": [
+    {
+     "name": "해외 공사 낙찰통지서 (DART · 10/20)",
+     "x": 520,
+     "y": 520
+    },
+    {
+     "name": "금액·발주처 추후 공시",
+     "x": 1450,
+     "y": 560
+    }
+   ],
+   "vehicle": "plane",
+   "at": "+0.3"
+  },
+  {
+   "kind": "table",
+   "s": [
+    155,
+    156,
+    157
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "3분기 실적 (DART)",
+     "rows": [
+      [
+       "매출",
+       "12조 80억 (+18.3%)"
+      ],
+      [
+       "영업이익",
+       "1조 1,428억 (+15%)"
+      ]
+     ],
+     "text": "잠정",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    158
+   ],
+   "value": {
+    "from": 0,
+    "to": 2770,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "3분기 건설부문 영업이익 +149.5% (보도)",
+   "icon": "building",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    159,
+    160
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     23.5,
+     30.1
+    ],
+    "labels": [
+     "1월 목표",
+     "10월 목표"
+    ],
+    "suffix": "조",
+    "title": "2026 신규 수주 목표 (DART)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "사유: 하이테크·주택 수주 증가 (DART)",
+     "at": "하이테크",
+     "color": "lime"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    161,
+    162
+   ],
+   "value": {
+    "from": 0,
+    "to": 87.9,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold",
+    "short": true
+   },
+   "caption": "1~9월 영업이익 2조 8,949억 ÷ 지난해 3조 2,927억 (계산)",
+   "icon": "target",
+   "compare": {
+    "text": "그날 물산 +7.81% · 전자 +9.01%",
+    "icon": "chart_up",
+    "at": "7.81%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "text": "연초보다 낮아진 날",
+   "sub": "9장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    163,
+    164,
+    165,
+    166
+   ],
+   "board": "white",
+   "chart": {
+    "type": "line",
+    "values": [
+     265000,
+     243500
+    ],
+    "labels": [
+     "11/24",
+     "11/25"
+    ],
+    "suffix": "원",
+    "title": "삼성물산 종가 (거래소)",
+    "show_values": true,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "코스피 -6.16% (보도) · 삼성전자 -9.87%",
+     "at": "코스피",
+     "color": "red"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    167
+   ],
+   "value": {
+    "from": 535000,
+    "to": 243500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "11월 25일 · 올해 가장 낮은 종가 (거래소)",
+   "icon": "chart_down",
+   "stamp": {
+    "text": "바닥",
+    "at": "+1.2",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    168
+   ],
+   "text": "아홉 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    169,
+    170
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#FFE0E0"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "1/2 24만 5,000원",
+    "emotion": "calm",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "11/25 24만 3,500원",
+    "emotion": "sad",
+    "pose": "facepalm",
+    "at": "+1.0"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    171
+   ],
+   "value": {
+    "from": 243500,
+    "to": 276000,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "11월 30일 종가 (거래소)",
+   "icon": "chart_up",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "text": "지금 주가에 걸린 변수",
+   "sub": "10장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    172,
+    173
+   ],
+   "value": {
+    "from": 245000,
+    "to": 293500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "12월 14일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "연초 +19.8% · 꼭대기 -45.1% (계산)",
+    "icon": "chart_down",
+    "at": "19.8%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    174,
+    175
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     51.6,
+     45.1
+    ],
+    "labels": [
+     "삼성전자 (6/18→)",
+     "삼성물산 (6/4→)"
+    ],
+    "suffix": "%",
+    "title": "올해 최고 종가 대비 하락률 · 12/14 (계산)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "down",
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    176,
+    177
+   ],
+   "icons": [
+    {
+     "name": "building",
+     "text": "47조 6,000억",
+     "label": "시가총액 (계산)",
+     "at": "+0.2"
+    },
+    {
+     "name": "book",
+     "text": "0.96배",
+     "label": "PBR (계산)",
+     "at": "PBR"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "list",
+   "s": [
+    178,
+    179
+   ],
+   "number": 1,
+   "text": "삼성전자 주가",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    180
+   ],
+   "number": 2,
+   "text": "결산 배당",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    181,
+    182
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     0.95
+    ],
+    "labels": [
+     "지난해 배당 ÷ 지금 주가"
+    ],
+    "suffix": "%",
+    "title": "배당 비율 (계산)",
+    "show_values": true,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "새 약속: 관계사 배당 수익의 60~70%",
+     "at": "새 약속",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    183,
+    184
+   ],
+   "value": {
+    "from": 0,
+    "to": 2800,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "지난해 결산 배당 · 1/28 이사회 (DART)",
+   "icon": "calendar",
+   "stamp": {
+    "text": "첫 성적표",
+    "at": "성적표",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "list",
+   "s": [
+    185
+   ],
+   "number": 3,
+   "text": "건설 · 4분기",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    186,
+    187
+   ],
+   "value": {
+    "from": 0,
+    "to": 100311,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "4분기 필요 매출 = 44조 5,000억 - 34조 4,689억 (계산)",
+   "icon": "target",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    188
+   ],
+   "text": "체크할 숫자 3",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    189
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "삼성전자 주가",
+    "emotion": "thinking",
+    "pose": "point",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "삼성물산 주가",
+    "emotion": "thinking",
+    "pose": "point",
+    "at": "+0.6"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    190
+   ],
+   "value": {
+    "from": 0,
+    "to": 2500,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "② 최소 주당 배당금 (DART)",
+   "icon": "coins",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    191
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "③ 건설 체크 (계산·DART)",
+     "rows": [
+      [
+       "4분기 매출",
+       "10조 311억"
+      ],
+      [
+       "수주 목표",
+       "30조 1,000억"
+      ]
+     ],
+     "text": "",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    192,
+    193,
+    194
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#FFF3D6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "분기 이익 1조 × 2",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "an1",
+    "title": "주가 = 삼성전자",
+    "emotion": "thinking",
+    "pose": "point",
+    "at": "주가를"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    195
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "더 크게 오르고, 더 크게 떨어지고",
+     "at": "+0.3",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    196,
+    197
+   ],
+   "places": [
+    {
+     "name": "1/2 24만 5,000원",
+     "x": 420,
+     "y": 700
+    },
+    {
+     "name": "6/4 53만 5,000원",
+     "x": 960,
+     "y": 380
+    },
+    {
+     "name": "12/14 29만 3,500원",
+     "x": 1500,
+     "y": 600
+    }
+   ],
+   "vehicle": "car",
+   "at": "+0.3"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    198,
+    199,
+    200,
+    201,
+    202
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "emp",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "cust",
+    "caption": "24만 원 → 53만 원 → 29만 원"
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  }
+ ]
+}
