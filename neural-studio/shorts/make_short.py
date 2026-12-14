@@ -27,6 +27,7 @@ from facetube.captions import split_pieces, align_pieces  # noqa: E402
 from facetube.media import prep_frames, ai_issues                  # noqa: E402
 from facetube.textnorm import strip_markup, lint_subtitle, to_speech, COMMON_TYPOS  # noqa: E402
 from facetube.voice import Voice                          # noqa: E402
+from facetube import textnorm as TN                       # noqa: E402
 from render_lib import render_scene                       # noqa: E402
 
 FPS = 30
@@ -73,7 +74,8 @@ def build_timeline(proj, st, work, voice, log):
         t += 0.15
         rows, caps = [], []
         for sent in sentences(b["say"]):
-            key = hashlib.md5(f"{voice.backend}|{voice.voice}|{voice.speed}|{sent}".encode()).hexdigest()[:16]
+            sa = {k: v for k, v in TN.SAY_AS.items() if k in sent}   # 대본 say_as(소리만 바꿔 읽기)가 걸린 문장만 캐시 키가 바뀜
+            key = hashlib.md5(f"{voice.backend}|{voice.voice}|{voice.speed}|{sent}{('|' + json.dumps(sa, ensure_ascii=False, sort_keys=True)) if sa else ''}".encode()).hexdigest()[:16]
             wav = work / "tts" / (key + ".wav")
             meta = Path(str(wav) + ".json")
             if wav.exists() and meta.exists():
@@ -324,6 +326,7 @@ def main():
     t0 = time.time()
     st = load_style()
     proj = yaml.safe_load(open(a.project, encoding="utf-8"))
+    TN.SAY_AS.update(proj.get("say_as") or {})   # {화면 표기: 읽는 소리} — 화면·자막은 그대로
     fmt = proj.get("format", "short")
     name = proj.get("slug") or Path(a.project).stem
     proj["slug"] = name

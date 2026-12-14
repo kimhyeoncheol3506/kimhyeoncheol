@@ -1749,10 +1749,10 @@
   ]
  },
  "구천": {
-  "count": 11,
+  "count": 12,
   "heard": "백",
   "say": null,
-  "sentences": 2,
+  "sentences": 3,
   "status": "manual",
   "updated": "2026-12-14",
   "voices": [
@@ -2475,10 +2475,10 @@
   ]
  },
  "기아": {
-  "count": 4,
+  "count": 5,
   "heard": "하에",
   "say": null,
-  "sentences": 4,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-14",
   "voices": [
@@ -3311,10 +3311,10 @@
   ]
  },
  "넘습니다": {
-  "count": 6,
+  "count": 7,
   "heard": "입",
   "say": "넘슴니다",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -3707,10 +3707,10 @@
   ]
  },
  "늘었습니다": {
-  "count": 7,
-  "heard": "",
+  "count": 10,
+  "heard": "느른",
   "say": "느럳씀니다",
-  "sentences": 7,
+  "sentences": 10,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -5433,6 +5433,17 @@
    "여의도여자"
   ]
  },
+ "록빌": {
+  "count": 2,
+  "heard": "",
+  "say": "록삘",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-14",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "롬바르드인": {
   "count": 4,
   "heard": "대",
@@ -6382,10 +6393,10 @@
   ]
  },
  "모읍니다": {
-  "count": 2,
+  "count": 3,
   "heard": "시",
   "say": "모음니다",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -8142,10 +8153,10 @@
   ]
  },
  "분기": {
-  "count": 34,
+  "count": 35,
   "heard": "본게",
   "say": null,
-  "sentences": 26,
+  "sentences": 27,
   "status": "manual",
   "updated": "2026-12-14",
   "voices": [
@@ -8549,10 +8560,10 @@
   ]
  },
  "비중": {
-  "count": 4,
+  "count": 5,
   "heard": "에",
   "say": null,
-  "sentences": 4,
+  "sentences": 5,
   "status": "manual",
   "updated": "2026-12-14",
   "voices": [
@@ -9214,6 +9225,17 @@
   "say": null,
   "sentences": 2,
   "status": "manual",
+  "updated": "2026-12-14",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "사천구백삼억": {
+  "count": 2,
+  "heard": "백십",
+  "say": "사천구백싸먹",
+  "sentences": 2,
+  "status": "auto",
   "updated": "2026-12-14",
   "voices": [
    "여의도여자"
@@ -12819,10 +12841,10 @@
   ]
  },
  "영업이익률": {
-  "count": 4,
+  "count": 5,
   "heard": "잉율",
   "say": "영어비익률",
-  "sentences": 4,
+  "sentences": 5,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -14226,6 +14248,17 @@
    "여의도여자"
   ]
  },
+ "육만": {
+  "count": 2,
+  "heard": "십",
+  "say": "융만",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-14",
+  "voices": [
+   "여의도여자"
+  ]
+ },
  "육박했다고": {
   "count": 2,
   "heard": "풀따구",
@@ -14406,6 +14439,17 @@
   "count": 2,
   "heard": "백",
   "say": "육천구시보",
+  "sentences": 2,
+  "status": "auto",
+  "updated": "2026-12-14",
+  "voices": [
+   "여의도여자"
+  ]
+ },
+ "육천사백일억": {
+  "count": 2,
+  "heard": "오",
+  "say": "육천사배기럭",
   "sentences": 2,
   "status": "auto",
   "updated": "2026-12-14",
@@ -15338,10 +15382,10 @@
   ]
  },
  "이익률": {
-  "count": 6,
+  "count": 7,
   "heard": "인율",
   "say": "이잉뉼",
-  "sentences": 5,
+  "sentences": 6,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -16185,10 +16229,10 @@
   ]
  },
  "일조": {
-  "count": 69,
+  "count": 70,
   "heard": "주",
   "say": "일쪼",
-  "sentences": 52,
+  "sentences": 53,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -17087,10 +17131,10 @@
   ]
  },
  "점유율": {
-  "count": 12,
+  "count": 13,
   "heard": "정",
   "say": "저뮤율",
-  "sentences": 12,
+  "sentences": 13,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -17505,10 +17549,10 @@
   ]
  },
  "종가": {
-  "count": 160,
+  "count": 161,
   "heard": "과",
   "say": "종까",
-  "sentences": 99,
+  "sentences": 100,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -17527,10 +17571,10 @@
   ]
  },
  "주가": {
-  "count": 342,
+  "count": 343,
   "heard": "과",
   "say": "주까",
-  "sentences": 238,
+  "sentences": 239,
   "status": "auto",
   "updated": "2026-12-14",
   "voices": [
@@ -21126,10 +21170,10 @@
   ]
  },
  "퍼센트": {
-  "count": 42,
+  "count": 43,
   "heard": "",
   "say": null,
-  "sentences": 38,
+  "sentences": 39,
   "status": "manual",
   "updated": "2026-12-14",
   "voices": [
