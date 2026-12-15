@@ -4510,10 +4510,10 @@
   ]
  },
  "대였습니다": {
-  "count": 7,
+  "count": 10,
   "heard": "되었",
   "say": "대엳씀니다",
-  "sentences": 2,
+  "sentences": 3,
   "status": "auto",
   "updated": "2026-12-15",
   "voices": [
@@ -17263,10 +17263,10 @@
   ]
  },
  "일천": {
-  "count": 5,
+  "count": 8,
   "heard": "",
   "say": null,
-  "sentences": 5,
+  "sentences": 6,
   "status": "manual",
   "updated": "2026-12-15",
   "voices": [
