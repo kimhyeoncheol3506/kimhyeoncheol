@@ -171,7 +171,7 @@ sh("wide", ["두 달 뒤인 7월 8일", "이날 이사회는 송민수"], set="b
 sh("icon", ["송민수 대표는 국내 생산을", "그 전에는 화성"], icons=[{"name": "factory", "label": "국내생산담당 (DART)", "at": "+0.2"}, {"name": "warning", "label": "안전보건 최고책임자 (DART)", "at": "안전보건"}, {"name": "building", "label": "전) 화성 공장장 (DART)", "at": "화성"}])
 sh("closeup", ["공장을 가장 잘 아는", "그러나 시장의 눈은"], who="minsoo", side="right", set="office", time="day", emotion="confident", pose="explain",
    labels=[lab("시장의 눈은 이익에", "이익에", "gold", x=600, y=860, size=95)])
-sh("table", ["7월 24일, 기아는 2분기", "분기 기준 역대"], items=[{"type": "receipt", "title": "2026년 2분기 (DART)", "rows": [["매출", "33조 371억"], ["증가", "+12.6%"]], "text": "분기 최대 (보도)", "at": "+0.2", "ring_at": "역대"}])
+sh("table", ["7월 24일, 기아는 2분기", "분기 기준 역대"], items=[{"type": "receipt", "title": "2026년 2분기 (DART)", "rows": [["매출", "33조 371억"], ["증가", "+12.6%"]], "text": "최대 (보도)", "at": "+0.2", "ring_at": "역대"}])
 sh("chart", ["영업이익은 2조 6,286억", "회사는 해외 전기차"], board="chalk", chart={"type": "bar", "values": [27648, 26286], "labels": ["2025년 2분기", "2026년 2분기"], "suffix": "억", "title": "2분기 영업이익 (DART)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"},
    labels=[lab("-4.9% · EV 가격 경쟁 (보도)", "4.9%", "red")])
 hok("여섯 번째", "여섯 번째 '혹'")
@@ -244,7 +244,7 @@ sh("chart", ["올해 목표 영업이익은", "목표를 채우려면 4분기에
 sh("versus", ["올해 가장 많이 번", "목표에 못 미칠"], colors=["#E6E6E6", "#F6C7B6"], left={"who": "an1", "title": "최대 분기 2조 6,286억", "emotion": "calm", "pose": "explain", "at": "+0.3"},
    right={"who": "m1", "title": "4분기 필요 3조 5,481억", "emotion": "worried", "pose": "stressed", "at": "회사는"})
 sh("list", ["두 번째 변수는 배당", "올해 계획에는 자사주"], number=2, text="배당", who="m1", emotion="worried", badge="sky")
-sh("table", ["배당 성향 35%가", "내년 1월 말쯤"], items=[{"type": "receipt", "title": "배당 성향 35% (DART)", "rows": [["이익 ↓", "배당 ↓ 가능"]], "text": "1월 결산 공시", "at": "+0.2", "ring_at": "1월"}])
+sh("table", ["배당 성향 35%가", "내년 1월 말쯤"], items=[{"type": "receipt", "title": "배당 성향 35% (DART)", "rows": [["이익 ↓", "배당 ↓ 가능"]], "text": "1월 공시", "at": "+0.2", "ring_at": "1월"}])
 sh("list", "세 번째 변수는 미국과 중동", number=3, text="미국 · 중동", who="m1", emotion="confident", badge="red")
 sh("map", ["미국 관세는 15%로", "중동 분쟁의 영향은 올해 말까지"], places=[{"name": "미국 · 관세 15% · 할인 경쟁", "x": 420, "y": 560}, {"name": "중동 · 분쟁 영향", "x": 1180, "y": 600}, {"name": "한국", "x": 1520, "y": 520}], vehicle="car", at="+0.3")
 sh("title", "체크할 숫자 세 가지", text="체크할 숫자 3")
