@@ -151,7 +151,7 @@ sh("counter", "그런데 그날 기아 주가는 5.46%", value={"from": 159200, 
    compare={"text": "하루 -5.46%", "icon": "warning", "at": "+0.4"}, stamp={"text": "-5.46%", "at": "5.46%", "color": "red"})
 sh("closeup", ["큰 약속을 들은 날", "약속보다 당장의"], who="m1", side="right", set="home", time="day", emotion="thinking", pose="think",
    bubble={"who": "m1", "text": "약속보다 숫자", "at": "약속보다", "thought": True})
-sh("table", ["그 당장의 숫자는", "매출은 29조"], items=[{"type": "receipt", "title": "2026년 1분기 (DART)", "rows": [["매출", "29조 5,019억 +5.3%"]], "text": "4월 24일", "at": "+0.2"}])
+sh("table", ["그 당장의 숫자는", "매출은 29조"], items=[{"type": "receipt", "title": "2026년 1분기 (DART)", "rows": [["매출", "29조 5,019억"], ["증가", "+5.3%"]], "text": "4월 24일", "at": "+0.2"}])
 sh("chart", ["그런데 영업이익은 2조 2,051억", "1년 전 1분기에는"], board="white", chart={"type": "bar", "values": [30086, 22051], "labels": ["2025년 1분기", "2026년 1분기"], "suffix": "억", "title": "1분기 영업이익 (DART)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"},
    labels=[lab("-26.7%", "26.7%", "red", size=120)], stamp={"text": "-26.7%", "at": "26.7%", "color": "red"})
 sh("closeup", "관세가 줄면 이익이 돌아온다던", who="an1", side="left", set="office", time="dusk", emotion="worried", pose="shrug",
@@ -171,7 +171,7 @@ sh("wide", ["두 달 뒤인 7월 8일", "이날 이사회는 송민수"], set="b
 sh("icon", ["송민수 대표는 국내 생산을", "그 전에는 화성"], icons=[{"name": "factory", "label": "국내생산담당 (DART)", "at": "+0.2"}, {"name": "warning", "label": "안전보건 최고책임자 (DART)", "at": "안전보건"}, {"name": "building", "label": "전) 화성 공장장 (DART)", "at": "화성"}])
 sh("closeup", ["공장을 가장 잘 아는", "그러나 시장의 눈은"], who="minsoo", side="right", set="office", time="day", emotion="confident", pose="explain",
    labels=[lab("시장의 눈은 이익에", "이익에", "gold", x=600, y=860, size=95)])
-sh("table", ["7월 24일, 기아는 2분기", "분기 기준 역대"], items=[{"type": "receipt", "title": "2026년 2분기 (DART)", "rows": [["매출", "33조 371억 +12.6%"]], "text": "분기 최대 (보도)", "at": "+0.2", "ring_at": "역대"}])
+sh("table", ["7월 24일, 기아는 2분기", "분기 기준 역대"], items=[{"type": "receipt", "title": "2026년 2분기 (DART)", "rows": [["매출", "33조 371억"], ["증가", "+12.6%"]], "text": "분기 최대 (보도)", "at": "+0.2", "ring_at": "역대"}])
 sh("chart", ["영업이익은 2조 6,286억", "회사는 해외 전기차"], board="chalk", chart={"type": "bar", "values": [27648, 26286], "labels": ["2025년 2분기", "2026년 2분기"], "suffix": "억", "title": "2분기 영업이익 (DART)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"},
    labels=[lab("-4.9% · EV 가격 경쟁 (보도)", "4.9%", "red")])
 hok("여섯 번째", "여섯 번째 '혹'")
@@ -186,7 +186,7 @@ sh("walk", "남은 기대는 하반기", set="street", time="dusk", chars=[ch("a
 
 # ── 7장
 chap("기대보다 25% 낮았던 3분기", "7장")
-sh("table", ["10월 30일, 기아는 3분기", "매출은 31조"], items=[{"type": "receipt", "title": "2026년 3분기 (DART)", "rows": [["매출", "31조 5,974억 +10.1%"]], "text": "10월 30일", "at": "+0.2"}])
+sh("table", ["10월 30일, 기아는 3분기", "매출은 31조"], items=[{"type": "receipt", "title": "2026년 3분기 (DART)", "rows": [["매출", "31조 5,974억"], ["증가", "+10.1%"]], "text": "10월 30일", "at": "+0.2"}])
 sh("counter", ["영업이익은 1조 8,183억", "숫자만 보면"], value={"from": 0, "to": 18183, "suffix": "억 원", "at": "+0.3", "color": "green"}, caption="3분기 영업이익 (DART)", icon="chart_up",
    compare={"text": "1년 전보다 +24.3%", "icon": "chart_up", "at": "24.3%"})
 sh("chart", ["그런데 바로 앞 2분기와", "올해 목표 8.3%보다"], board="chalk", chart={"type": "bar", "values": [8.0, 5.8, 8.3], "labels": ["2분기", "3분기", "올해 목표"], "suffix": "%", "title": "영업이익률 (DART 계산)", "show_values": True, "highlight": 1, "at": "+0.3"},

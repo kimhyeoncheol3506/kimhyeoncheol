@@ -53,7 +53,7 @@ sh("counter", "삼성전자 주가가 1만 원", value={"from": 0, "to": 49766, 
 hok("첫 번째", "첫 번째 '혹'")
 sh("versus", "삼성생명 주가는 보험 실적보다", colors=["#E6E6E6", "#D8F0D8"], left={"who": "emp", "title": "보험 실적", "emotion": "calm", "pose": "idle", "at": "+0.3"},
    right={"who": "an1", "title": "삼성전자 주가", "emotion": "excited", "pose": "point", "at": "삼성전자"})
-sh("table", ["올해 1월 29일, 삼성생명은 지난해", "2025년 연결 순이익은"], items=[{"type": "receipt", "title": "2025년 (DART)", "rows": [["연결 순이익", "2조 3,028억"]], "text": "잠정", "at": "+0.2"}])
+sh("table", ["올해 1월 29일, 삼성생명은 지난해", "2025년 연결 순이익은"], items=[{"type": "receipt", "title": "2025년 (DART)", "rows": [["연결", "순이익"], ["", "2조 3,028억"]], "text": "잠정", "at": "+0.2"}])
 sh("icon", ["주당 배당금은 5,300원", "배당금 총액은"], icons=[{"name": "coins", "text": "5,300원", "label": "주당 배당 (DART)", "at": "+0.2"}, {"name": "moneybag", "text": "9,517억", "label": "배당금 총액 (DART)", "at": "총액은"}])
 sh("chart", ["1년 전 8,081억", "시가배당률은 3.3%"], board="chalk", chart={"type": "bar", "values": [8081, 9517], "labels": ["2024년", "2025년"], "suffix": "억", "title": "배당금 총액 (DART)", "show_values": True, "highlight": 1, "trend": "up", "at": "+0.3"},
    labels=[lab("+17.8% · 배당 성향 41.3% (DART)", "41.3%", "green")])
@@ -136,7 +136,7 @@ sh("closeup", "그런데 이 꼭대기가", who="m1", side="left", set="home", t
 
 # ── 6장
 chap("1분기 89.5%, 2분기 -9.1%", "6장")
-sh("table", ["8월 13일, 삼성생명은 2분기", "1년 전보다 9.1%"], items=[{"type": "receipt", "title": "2026년 2분기 (DART)", "rows": [["순이익", "6,899억 -9.1%"]], "text": "8월 13일", "at": "+0.2", "ring_at": "9.1%"}])
+sh("table", ["8월 13일, 삼성생명은 2분기", "1년 전보다 9.1%"], items=[{"type": "receipt", "title": "2026년 2분기 (DART)", "rows": [["순이익", "6,899억"], ["감소", "-9.1%"]], "text": "8월 13일", "at": "+0.2", "ring_at": "9.1%"}])
 sh("chart", ["1분기 1조 2,036억 원의 절반", "영업이익은 6,226억"], board="chalk", chart={"type": "bar", "values": [12036, 6899], "labels": ["1분기", "2분기"], "suffix": "억", "title": "분기 순이익 (DART)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"},
    labels=[lab("영업이익 -54.1% (DART)", "54.1%", "red")])
 sh("counter", ["그날 주가는 3.64%", "6월 꼭대기보다 이미"], value={"from": 302500, "to": 291500, "suffix": "원", "at": "+0.3", "color": "red"}, caption="8월 13일 종가 (거래소)", icon="chart_down",
@@ -153,7 +153,7 @@ sh("closeup", ["오를 때도, 떨어질 때도", "삼성전자 주가에 지렛
 
 # ── 7장
 chap("3분기, 배당이 번 돈", "7장")
-sh("table", ["11월 12일, 삼성생명은 3분기", "3분기 순이익은 7,924억"], items=[{"type": "receipt", "title": "2026년 3분기 (DART)", "rows": [["순이익", "7,924억 +9.6%"]], "text": "11월 12일", "at": "+0.2"}])
+sh("table", ["11월 12일, 삼성생명은 3분기", "3분기 순이익은 7,924억"], items=[{"type": "receipt", "title": "2026년 3분기 (DART)", "rows": [["순이익", "7,924억"], ["증가", "+9.6%"]], "text": "11월 12일", "at": "+0.2"}])
 sh("chart", ["1월부터 9월까지 누적", "이미 지난해 1년 치"], board="chalk", chart={"type": "bar", "values": [21171, 26859, 23028], "labels": ["작년 1~9월", "올해 1~9월", "작년 1년"], "suffix": "억", "title": "순이익 (DART)", "show_values": True, "highlight": 1, "trend": "up", "at": "+0.3"},
    labels=[lab("+26.9% · 작년 1년 치 넘음", "넘었습니다", "green")])
 hok("일곱 번째", "일곱 번째 '혹'")

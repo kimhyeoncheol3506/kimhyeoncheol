@@ -111,7 +111,7 @@ sh("counter", [81, 82], value={"from": 350500, "to": 253500, "suffix": "원", "a
 
 # ── 5장
 chap("삼성전자가 뛰면", "5장")
-sh("table", [83, 85], items=[{"type": "receipt", "title": "1분기 실적 (DART)", "rows": [["매출", "10조 4,658억 (+7.5%)"], ["영업이익", "7,204억 (-0.6%)"]], "text": "잠정", "at": "+0.2"}])
+sh("table", [83, 85], items=[{"type": "receipt", "title": "1분기 실적 (DART)", "rows": [["매출", "10조 4,658억"], ["증가", "+7.5%"], ["영업이익", "7,204억"], ["감소", "-0.6%"]], "text": "잠정", "at": "+0.2"}])
 sh("chart", [86, 87], board="chalk", chart={"type": "bar", "values": [1110, 1090], "labels": ["건설 -30.2%", "상사 +73%"], "suffix": "억", "title": "1분기 부문 영업이익 (보도)", "show_values": True, "highlight": 1, "at": "+0.3"})
 sh("closeup", [88, 89], who="m1", side="right", set="home", time="day", emotion="calm", pose="idle",
    labels=[lab("30만 8,500 → 29만 8,500", "+0.3", "cream", x=560, y=860, size=80)])
@@ -144,7 +144,7 @@ sh("icon", [120, 121], icons=[{"name": "chart_up", "text": "+14.58%", "label": "
 # ── 7장
 chap("처음 넘은 1조, 떨어진 주가", "7장")
 sh("chart", 122, board="chalk", chart={"type": "bar", "values": [13.39, 10.16], "labels": ["7/28 전자", "7/28 물산"], "suffix": "%", "title": "7/28 하루 하락률 (거래소)", "show_values": True, "highlight": 1, "trend": "down", "at": "+0.3"})
-sh("table", [123, 124], items=[{"type": "receipt", "title": "2분기 실적 (DART)", "rows": [["매출", "11조 9,951억 (+19.7%)"]], "text": "잠정", "at": "+0.2"}])
+sh("table", [123, 124], items=[{"type": "receipt", "title": "2분기 실적 (DART)", "rows": [["매출", "11조 9,951억"], ["증가", "+19.7%"]], "text": "잠정", "at": "+0.2"}])
 sh("counter", [125, 126], value={"from": 0, "to": 10317, "suffix": "억 원", "at": "+0.3", "color": "green"}, caption="2분기 영업이익 +37.1% (DART)", icon="trophy",
    stamp={"text": "1조 돌파", "at": "처음으로", "color": "gold"})
 hok("일곱 번째", 127)
@@ -169,7 +169,7 @@ sh("chart", 148, board="chalk", chart={"type": "bar", "values": [21154, 18275, 2
 hok("여덟 번째", 149)
 sh("chart", [150, 152], board="white", chart={"type": "bar", "values": [8.23, 9.48], "labels": ["10/15 물산", "10/15 전자"], "suffix": "%", "title": "10/15 하루 하락률 (거래소)", "show_values": True, "highlight": 0, "trend": "down", "at": "+0.3"})
 sh("map", [153, 154], places=[{"name": "해외 공사 낙찰통지서 (DART · 10/20)", "x": 520, "y": 520}, {"name": "금액·발주처 추후 공시", "x": 1450, "y": 560}], vehicle="plane", at="+0.3")
-sh("table", [155, 157], items=[{"type": "receipt", "title": "3분기 실적 (DART)", "rows": [["매출", "12조 80억 (+18.3%)"], ["영업이익", "1조 1,428억 (+15%)"]], "text": "잠정", "at": "+0.2"}])
+sh("table", [155, 157], items=[{"type": "receipt", "title": "3분기 실적 (DART)", "rows": [["매출", "12조 80억"], ["증가", "+18.3%"], ["영업이익", ""], ["", "1조 1,428억"], ["증가", "+15%"]], "text": "잠정", "at": "+0.2"}])
 sh("counter", 158, value={"from": 0, "to": 2770, "suffix": "억 원", "at": "+0.3", "color": "green"}, caption="3분기 건설부문 영업이익 +149.5% (보도)", icon="building")
 sh("chart", [159, 160], board="chalk", chart={"type": "bar", "values": [23.5, 30.1], "labels": ["1월 목표", "10월 목표"], "suffix": "조", "title": "2026 신규 수주 목표 (DART)", "show_values": True, "highlight": 1, "trend": "up", "at": "+0.3"},
    labels=[lab("사유: 하이테크·주택 수주 증가 (DART)", "하이테크", "lime")])
@@ -205,7 +205,7 @@ sh("title", 188, text="체크할 숫자 3")
 sh("versus", 189, colors=["#D8F0D8", "#FFF3D6"], left={"who": "emp", "title": "삼성전자 주가", "emotion": "thinking", "pose": "point", "at": "+0.3"},
    right={"who": "an1", "title": "삼성물산 주가", "emotion": "thinking", "pose": "point", "at": "+0.6"})
 sh("counter", 190, value={"from": 0, "to": 2500, "suffix": "원", "at": "+0.3", "color": "gold"}, caption="② 최소 주당 배당금 (DART)", icon="coins")
-sh("table", 191, items=[{"type": "receipt", "title": "③ 건설 체크 (계산·DART)", "rows": [["4분기 매출", "10조 311억"], ["수주 목표", "30조 1,000억"]], "text": "", "at": "+0.2"}])
+sh("table", 191, items=[{"type": "receipt", "title": "③ 건설 체크 (계산·DART)", "rows": [["4분기 매출", ""], ["", "10조 311억"], ["수주 목표", ""], ["", "30조 1,000억"]], "text": "", "at": "+0.2"}])
 sh("versus", [192, 194], colors=["#D8F0D8", "#FFF3D6"], left={"who": "emp", "title": "분기 이익 1조 × 2", "emotion": "happy", "pose": "celebrate", "at": "+0.3"},
    right={"who": "an1", "title": "주가 = 삼성전자", "emotion": "thinking", "pose": "point", "at": "주가를"})
 sh("closeup", 195, who="m1", side="left", set="home", time="night", emotion="thinking", pose="think",
