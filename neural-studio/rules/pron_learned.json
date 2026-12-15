@@ -4510,7 +4510,7 @@
   ]
  },
  "대였습니다": {
-  "count": 10,
+  "count": 13,
   "heard": "되었",
   "say": "대엳씀니다",
   "sentences": 3,
@@ -15888,10 +15888,10 @@
   ]
  },
  "이백": {
-  "count": 14,
+  "count": 15,
   "heard": "",
   "say": null,
-  "sentences": 5,
+  "sentences": 6,
   "status": "manual",
   "updated": "2026-12-15",
   "voices": [
@@ -17263,10 +17263,10 @@
   ]
  },
  "일천": {
-  "count": 8,
+  "count": 13,
   "heard": "",
   "say": null,
-  "sentences": 6,
+  "sentences": 7,
   "status": "manual",
   "updated": "2026-12-15",
   "voices": [
