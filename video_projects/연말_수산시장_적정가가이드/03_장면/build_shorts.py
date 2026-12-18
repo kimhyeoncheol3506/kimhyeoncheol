@@ -56,8 +56,8 @@ fx = {}
 for x in S:
     for k, f in (x["sig"].get("fx") or {}).items(): fx[k] = round(x["start"] + x["dur"] * f, 3)
 P = "s-"
-body = (f'<div class="bg"></div>{TH.deco_html(TM, "s-", 1080, 1920)}<div style="position:absolute;left:0;right:0;top:110px;text-align:center" class="kick">{MARKET} · 도매 경락가</div>'
-        f'<div id="hk" class="mj" style="position:absolute;left:0;right:0;top:160px;text-align:center;font-size:132px;line-height:1.18">{D["hook"]}</div>')
+body = (f'<div class="bg"></div>{TH.deco_html(TM, "s-", 1080, 1920)}<div style="position:absolute;left:0;right:0;top:110px;text-align:center" class="kick"><span style="background:#000000b3;padding:6px 18px;border-radius:10px">{MARKET} · 도매 경락가</span></div>'
+        f'<div id="hk" class="mj" style="position:absolute;left:0;right:0;top:160px;text-align:center;font-size:132px;line-height:1.18;color:#FFFFFF;text-shadow:0 6px 24px #000000e6,0 0 4px #000">{D["hook"]}</div>')
 for i, (c, t0) in enumerate(marks):
     if c == "fish" and False: body += f'<div id="cfish" style="position:absolute;left:0;top:520px;width:1080px;height:860px;opacity:0">{yieldfx.html(P, 40, 40, 1000, FISH, end_g=ENDG)}</div>'
     else: body += f'<div id="c{c}" class="card" style="left:50px;right:50px;top:700px;text-align:center">{CARDS[c]}</div>'

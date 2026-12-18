@@ -1,0 +1,799 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 1 has 240 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/kimhyeoncheol/video_projects/연말_수산시장_적정가가이드/03_장면/hf/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 28
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 27.841,
+        "selector": "#sc01-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc01 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 27.841,
+        "lastSeen": 27.841,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.841
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 83.522,
+        "selector": "#sc04-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc04 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc04.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 83.522,
+        "lastSeen": 83.522,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          83.522
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 139.203,
+        "selector": "#sc06-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc06 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc06.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 139.203,
+        "lastSeen": 139.203,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          139.203
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 194.884,
+        "selector": "#sc09-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc09 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc09.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 194.884,
+        "lastSeen": 194.884,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          194.884
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 250.566,
+        "selector": "#sc13-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc13 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc13.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 250.566,
+        "lastSeen": 250.566,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          250.566
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 306.247,
+        "selector": "#sc16-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc16 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc16.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 306.247,
+        "lastSeen": 306.247,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          306.247
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 361.928,
+        "selector": "#sc19-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc19 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc19.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 361.928,
+        "lastSeen": 361.928,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          361.928
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 417.609,
+        "selector": "#sc22-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc22 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc22.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 417.609,
+        "lastSeen": 417.609,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          417.609
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 473.29,
+        "selector": "#sc25-wipe",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -1080,
+          "right": 1920,
+          "bottom": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#sc25 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc25.html",
+        "bbox": {
+          "x": 0,
+          "y": -1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 473.29,
+        "lastSeen": 473.29,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          473.29
+        ]
+      }
+    ],
+    "duration": 501.131,
+    "samples": [
+      27.841,
+      83.522,
+      139.203,
+      194.884,
+      250.566,
+      306.247,
+      361.928,
+      417.609,
+      473.29
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.79:1; WCAG AA requires 3:1.",
+        "text": "RECEIPT · 영수증 계산",
+        "fg": "rgb(0,168,107)",
+        "bg": "rgb(107,104,103)",
+        "ratio": 1.79,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(118,208,175)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": 1488.328125,
+          "y": 50,
+          "width": 351.671875,
+          "height": 34
+        },
+        "time": 27.841,
+        "times": [
+          27.841
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.93:1; WCAG AA requires 3:1.",
+        "text": "노량진 경락가 최근 2주 · 적정가 · 주의선은 추정",
+        "fg": "rgb(15,153,104)",
+        "bg": "rgb(75,92,93)",
+        "ratio": 1.93,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(94,187,154)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 666.265625,
+          "height": 34
+        },
+        "time": 27.841,
+        "times": [
+          27.841
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.61:1; WCAG AA requires 3:1.",
+        "text": "도매가의 2배?",
+        "fg": "rgb(255,122,0)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.61,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,113,0)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": 342,
+          "y": 294,
+          "width": 1236,
+          "height": 165
+        },
+        "time": 27.841,
+        "times": [
+          27.841
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.43:1; WCAG AA requires 3:1.",
+        "text": "말에 휩쓸리면 비싸게 삽니다",
+        "fg": "rgb(216,216,216)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 1.43,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(148,148,148)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(4) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc01.html",
+        "bbox": {
+          "x": 771.9375,
+          "y": 572.09375,
+          "width": 376.125,
+          "height": 40
+        },
+        "time": 27.841,
+        "times": [
+          27.841
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.41:1; WCAG AA requires 3:1.",
+        "text": "RECEIPT · 영수증 계산",
+        "fg": "rgb(0,168,107)",
+        "bg": "rgb(158,109,101)",
+        "ratio": 1.41,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(0,56,36)",
+        "large": true,
+        "selector": "div > div:nth-of-type(7) > div > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc06.html",
+        "bbox": {
+          "x": 1488.328125,
+          "y": 50,
+          "width": 351.671875,
+          "height": 34
+        },
+        "time": 139.203,
+        "times": [
+          139.203
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.61:1; WCAG AA requires 3:1.",
+        "text": "\"배꼽살 · 뱃살골고루요\"",
+        "fg": "rgb(255,122,0)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.61,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,113,0)",
+        "large": true,
+        "selector": "div > div:nth-of-type(7) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc06.html",
+        "bbox": {
+          "x": 342,
+          "y": 294,
+          "width": 1236,
+          "height": 242
+        },
+        "time": 139.203,
+        "times": [
+          139.203
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.43:1; WCAG AA requires 3:1.",
+        "text": "→ 함정 3가지 확인",
+        "fg": "rgb(216,216,216)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 1.43,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(148,148,148)",
+        "large": true,
+        "selector": "div > div:nth-of-type(14) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(4) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc13.html",
+        "bbox": {
+          "x": 833.5625,
+          "y": 572.09375,
+          "width": 252.875,
+          "height": 40
+        },
+        "time": 250.566,
+        "times": [
+          250.566
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.57:1; WCAG AA requires 3:1.",
+        "text": "값 부담 ↓",
+        "fg": "rgb(255,122,0)",
+        "bg": "rgb(253,253,253)",
+        "ratio": 2.57,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(235,112,0)",
+        "large": true,
+        "selector": "div > div:nth-of-type(20) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc19.html",
+        "bbox": {
+          "x": 342,
+          "y": 294.22650146484375,
+          "width": 1236,
+          "height": 176
+        },
+        "time": 361.928,
+        "times": [
+          361.928
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.93:1; WCAG AA requires 3:1.",
+        "text": "RECEIPT · 영수증 계산",
+        "fg": "rgb(0,168,107)",
+        "bg": "rgb(63,74,86)",
+        "ratio": 2.93,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(5,170,110)",
+        "large": true,
+        "selector": "div > div:nth-of-type(26) > div > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc25.html",
+        "bbox": {
+          "x": 1488.328125,
+          "y": 50,
+          "width": 351.671875,
+          "height": 34
+        },
+        "time": 473.29,
+        "times": [
+          473.29
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.52:1; WCAG AA requires 3:1.",
+        "text": "노량진 경락가 최근 2주 · 적정가 · 주의선은 추정",
+        "fg": "rgb(13,148,100)",
+        "bg": "rgb(63,69,71)",
+        "ratio": 2.52,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(42,161,119)",
+        "large": true,
+        "selector": "div > div:nth-of-type(26) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc25.html",
+        "bbox": {
+          "x": 70,
+          "y": 54,
+          "width": 666.265625,
+          "height": 34
+        },
+        "time": 473.29,
+        "times": [
+          473.29
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      27.841,
+      139.203,
+      250.566,
+      361.928,
+      473.29
+    ],
+    "checked": 31,
+    "passed": 21
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 is covered by #br0: an opaque element over the canvas hides every other clip, and the first frame is the thumbnail on social players. Move it below the content; see canvas_covered.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"노량진 경락가 최근 2주(12/5~18) · 대방어 16,700원 · 킹크랩 74,200원 · 대게 3...\" (20 words) is on screen 4.03 s (±0.03 s), under its 4.88 s floor: hold it about 0.5 s + 0.3 s a word (6.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "노량진 경락가 최근 2주(12/5~18) · 대방어 16,700원 · 킹크랩 74,200원 · 대게 34,800원",
+        "selector": "#sc24-ft",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sc24.html",
+        "bbox": {
+          "x": 421.08,
+          "y": 868,
+          "width": 1077.84,
+          "height": 36
+        },
+        "time": 462.804,
+        "words": 20,
+        "seconds": 4.026,
+        "floorSeconds": 4.875
+      }
+    ],
+    "enabled": true,
+    "step": 0.8369999999999891,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "4b50ed10-c815-440b-b15d-ac0ed77679cd",
+    "revision": null,
+    "report": "/home/user/kimhyeoncheol/video_projects/연말_수산시장_적정가가이드/03_장면/hf/.hyperframes/artifacts/checks/4b50ed10-c815-440b-b15d-ac0ed77679cd.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.8.214",
+    "latestVersion": "0.10.46",
+    "updateAvailable": true
+  }
+}
