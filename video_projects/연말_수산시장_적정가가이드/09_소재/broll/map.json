@@ -1,0 +1,108 @@
+{
+ "hook": [
+  "clip_k2.mp4",
+  "clip_f1.mp4"
+ ],
+ "intro": [
+  "clip_m1.mp4",
+  "clip_m2.mp4",
+  "clip_m5.mp4"
+ ],
+ "bang1": [
+  "clip_f1.mp4",
+  "clip_m3.mp4"
+ ],
+ "bang2": [
+  "clip_f2.mp4",
+  "clip_f3.mp4"
+ ],
+ "bang3": [
+  "clip_f1.mp4",
+  "clip_m8.mp4"
+ ],
+ "bang4": [
+  "clip_m9.mp4",
+  "clip_f3.mp4"
+ ],
+ "bang5": [
+  "clip_f2.mp4",
+  "clip_f1.mp4"
+ ],
+ "king1": [
+  "clip_k2.mp4",
+  "clip_k1.mp4"
+ ],
+ "king2": [
+  "clip_k1.mp4",
+  "clip_k3.mp4"
+ ],
+ "king3": [
+  "clip_k3.mp4",
+  "clip_k4.mp4"
+ ],
+ "king4": [
+  "clip_k1.mp4",
+  "clip_k2.mp4"
+ ],
+ "king5": [
+  "clip_k4.mp4",
+  "clip_k3.mp4"
+ ],
+ "dg1": [
+  "clip_k3.mp4",
+  "clip_m4.mp4"
+ ],
+ "dg2": [
+  "clip_m6.mp4",
+  "clip_m7.mp4"
+ ],
+ "dg3": [
+  "clip_m10.mp4",
+  "clip_k4.mp4"
+ ],
+ "dg4": [
+  "clip_k1.mp4",
+  "clip_m11.mp4"
+ ],
+ "dg5": [
+  "clip_k2.mp4",
+  "clip_k3.mp4"
+ ],
+ "hoe1": [
+  "clip_m2.mp4",
+  "clip_f3.mp4"
+ ],
+ "hoe2": [
+  "clip_m3.mp4",
+  "clip_m9.mp4"
+ ],
+ "hoe3": [
+  "clip_f1.mp4",
+  "clip_f2.mp4"
+ ],
+ "trick1": [
+  "clip_m5.mp4",
+  "clip_m6.mp4"
+ ],
+ "trick2": [
+  "clip_m5.mp4",
+  "clip_m8.mp4"
+ ],
+ "trick3": [
+  "clip_k1.mp4",
+  "clip_m10.mp4"
+ ],
+ "faq": [
+  "clip_m1.mp4",
+  "clip_m7.mp4",
+  "clip_m4.mp4"
+ ],
+ "sum": [
+  "clip_m2.mp4",
+  "clip_k2.mp4"
+ ],
+ "outro": [
+  "clip_m11.mp4",
+  "clip_f1.mp4"
+ ]
+}
