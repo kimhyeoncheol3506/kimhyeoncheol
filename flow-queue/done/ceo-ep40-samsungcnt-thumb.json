@@ -36,5 +36,12 @@
  "video": "release_upload/ceo_pending/ep40/ (빌드 뒤 패키지)",
  "title": "2배 올랐다가 45% 뚝, 삼성물산 주가는 왜?",
  "upload": "하지 않음 — thumb.png 생기고 검수 끝난 뒤 release_upload/ceo/ep40 로 옮겨 PC 큐(같은 채널 3시간 간격)에서 예약. 썸네일 없으면 업로드 목록에서 제외",
- "source": "neural-studio/projects/ceo_samsungcnt_v2/upload_meta.json"
+ "source": "neural-studio/projects/ceo_samsungcnt_v2/upload_meta.json",
+ "done": {
+  "date": "2026-12-21",
+  "picked": "flow-queue/out/ep40_cnt_2.png",
+  "thumb": "release_upload/ceo/ep40/thumb.png",
+  "why": "글자가 더 큰 2번",
+  "check": "한글 오탈자 없음·로고/엠블럼/실존 인물 없음 확인(클라우드 눈 검수)"
+ }
 }

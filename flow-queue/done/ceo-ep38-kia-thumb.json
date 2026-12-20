@@ -36,5 +36,12 @@
  "video": "release_upload/ceo_pending/ep38/ (빌드 뒤 패키지)",
  "title": "20만 원 찍고 반토막, 기아 주가는 왜?",
  "upload": "하지 않음 — thumb.png 생기고 검수 끝난 뒤 release_upload/ceo/ep38 로 옮겨 PC 큐(같은 채널 3시간 간격)에서 예약. 썸네일 없으면 업로드 목록에서 제외",
- "source": "neural-studio/projects/ceo_kia_v2/upload_meta.json"
+ "source": "neural-studio/projects/ceo_kia_v2/upload_meta.json",
+ "done": {
+  "date": "2026-12-21",
+  "picked": "flow-queue/out/ep38_kia_r2_1.png",
+  "thumb": "release_upload/ceo/ep38/thumb.png",
+  "why": "1차 2장은 비트코인·엔화 기호 동전, 차 앞모습이 특정 브랜드와 닮아 제외 → 뒷모습 실루엣·무늬 없는 동전으로 다시 생성",
+  "check": "한글 오탈자 없음·로고/엠블럼/실존 인물 없음 확인(클라우드 눈 검수)"
+ }
 }
