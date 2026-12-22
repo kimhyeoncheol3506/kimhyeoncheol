@@ -1,0 +1,3321 @@
+{
+ "title": "아시아나_11조와주주_v2",
+ "mood": "dramatic",
+ "pattern": 4,
+ "pattern_info": {
+  "name": "아시아나항공",
+  "question": "대한항공이 11조를 떠안았는데, 아시아나 주주는 왜?"
+ },
+ "cast": {
+  "an1": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#5A4A3A",
+   "shirt": "#E8E8E8",
+   "tie": "#C8A040",
+   "hair": "bun",
+   "hair_col": "#2A2420",
+   "glasses": true
+  },
+  "m1": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#5E8C6A",
+   "hair": "curly",
+   "hair_col": "#3A2C22"
+  },
+  "cust": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#E39A3B",
+   "hair": "long",
+   "hair_col": "#2A2420"
+  },
+  "emp": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1F4E8C",
+   "shirt": "#F2F2F2",
+   "tie": "#7FA7D9",
+   "hair": "short",
+   "hair_col": "#3A2C22"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0,
+    1
+   ],
+   "time": "night",
+   "tag": "2026년 12월 · 아시아나항공",
+   "labels": [
+    {
+     "text": "11조를 떠안았는데?",
+     "at": "+0",
+     "color": "gold",
+     "size": 130
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    2,
+    3,
+    4
+   ],
+   "value": {
+    "from": 7860,
+    "to": 8610,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "12월 11일 종가 · 마지막 거래일 (거래소)",
+   "icon": "lock",
+   "stamp": {
+    "text": "거래 정지",
+    "at": "사고팔",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    5,
+    6
+   ],
+   "value": {
+    "from": 33050,
+    "to": 29650,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "대한항공 12/14 → 12/21 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "-10.3% (계산)",
+    "icon": "warning",
+    "at": "10.3%"
+   },
+   "stamp": {
+    "text": "-10.3%",
+    "at": "10.3%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    7,
+    8
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#FFE0E0"
+   ],
+   "left": {
+    "who": "m1",
+    "title": "팔 수 없다",
+    "emotion": "sad",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "emp",
+    "title": "받을 주식 값은 움직인다",
+    "emotion": "thinking",
+    "pose": "point",
+    "at": "받을"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "도대체 무슨 계산이지?",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    10
+   ],
+   "number": 1,
+   "text": "빚 · 감자 · 심사 · 0.2736 · 7,030원 · 3주",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    11
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "지금 주가에 걸린 변수",
+     "at": "+0.2"
+    },
+    {
+     "name": "chart_up",
+     "label": "숫자로 정리",
+     "at": "숫자로"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "text": "11조 원의 짐",
+   "sub": "1장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    12,
+    13
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "an1",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "합병 공시 · 아시아나 재무",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    14
+   ],
+   "value": {
+    "from": 0,
+    "to": 113586,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "아시아나 부채 · 2025년 말 연결 (공시)",
+   "icon": "moneybag",
+   "stamp": {
+    "text": "11조",
+    "at": "+1.4",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    15,
+    16,
+    17
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     113586,
+     8290
+    ],
+    "labels": [
+     "부채",
+     "자본"
+    ],
+    "suffix": "억",
+    "title": "아시아나 2025년 말 연결 (공시)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "1,370.2%",
+    "at": "1,370.2%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    18
+   ],
+   "who": "an1",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "9월 말 2,427.4% (보도·연결)",
+     "at": "+0.3",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    19
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "아시아나 2025년 (공시)",
+     "rows": [
+      [
+       "매출",
+       "7조 2,668억"
+      ],
+      [
+       "영업손실",
+       "3,452억"
+      ]
+     ],
+     "text": "연결",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    20
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "합병 = 포괄 승계",
+     "text": "빚과 계약 전부 → 대한항공",
+     "at": "+0.2",
+     "stamp": {
+      "text": "승계",
+      "at": "+1.0"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    21,
+    22
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     209.6,
+     358.8
+    ],
+    "labels": [
+     "2023년",
+     "2026년 9월 말"
+    ],
+    "suffix": "%",
+    "title": "대한항공 연결 부채비율 (보도)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    23
+   ],
+   "value": {
+    "from": 47720,
+    "to": 182691,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "대한항공 순차입금 · 인수 전 → 9월 말 (보도)",
+   "icon": "money",
+   "compare": {
+    "text": "3.8배 (보도)",
+    "icon": "warning",
+    "at": "3.8배"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    24
+   ],
+   "text": "첫 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    25,
+    26,
+    27
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     48.9,
+     9.5
+    ],
+    "labels": [
+     "대한항공 1/2→12/14",
+     "아시아나 1/2→12/11"
+    ],
+    "suffix": "%",
+    "title": "올해 상승률 (거래소 종가·계산)",
+    "show_values": true,
+    "highlight": 0,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "2만 2,200 → 3만 3,050원",
+     "at": "2만 2,200원",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    28
+   ],
+   "colors": [
+    "#D8F0D8",
+    "#E6E6E6"
+   ],
+   "left": {
+    "who": "emp",
+    "title": "짐을 진 쪽 +48.9%",
+    "emotion": "happy",
+    "pose": "celebrate",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "아시아나 +9.5%",
+    "emotion": "calm",
+    "pose": "idle",
+    "at": "+0.8"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "walk",
+   "s": [
+    29
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "m1",
+     "emotion": "thinking",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "6년 전으로",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 260,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "3주가 1주로",
+   "sub": "2장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    30,
+    31
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2020년 11월 (보도)",
+     "text": "대한항공, 아시아나 인수 공시",
+     "at": "+0.2",
+     "ring_at": "인수"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    32,
+    33
+   ],
+   "value": {
+    "from": 3,
+    "to": 1,
+    "suffix": "주",
+    "at": "+0.3",
+    "color": "red",
+    "short": true
+   },
+   "caption": "3대 1 무상감자 · 보상 없음 (보도)",
+   "icon": "warning",
+   "stamp": {
+    "text": "3 → 1",
+    "at": "3주를",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    34,
+    35
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "text": "2020.12",
+     "label": "임시 주총 통과",
+     "at": "+0.2"
+    },
+    {
+     "name": "clock",
+     "text": "2021.1.15",
+     "label": "거래 재개 (보도)",
+     "at": "2021년"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    36,
+    37
+   ],
+   "who": "an1",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "재무는 깔끔 · 주식 수는 1/3",
+     "at": "+0.3",
+     "color": "red",
+     "x": 560,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    38
+   ],
+   "text": "두 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    39
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "내 주식이 줄었네...",
+    "at": "+0.2",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    40
+   ],
+   "time": "dusk",
+   "tag": "2021 → 2024",
+   "labels": [
+    {
+     "text": "생각보다 오래 걸린다",
+     "at": "+0.2",
+     "color": "gold",
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "4년의 심사, 1조 5,000억",
+   "sub": "3장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "map",
+   "s": [
+    41,
+    42,
+    43,
+    44
+   ],
+   "places": [
+    {
+     "name": "필수 신고국 14곳 (보도)",
+     "x": 520,
+     "y": 480
+    },
+    {
+     "name": "유럽연합 최종 승인 2024.11.28 (보도)",
+     "x": 1400,
+     "y": 560
+    }
+   ],
+   "vehicle": "plane",
+   "at": "+0.3"
+  },
+  {
+   "kind": "table",
+   "s": [
+    45,
+    46,
+    47,
+    48
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "조건: 화물 사업 매각 (보도 · 2024.8.7)",
+     "text": "에어인천 · 4,700억 원",
+     "at": "+0.2",
+     "stamp": {
+      "text": "매각",
+      "at": "4,700억"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    49
+   ],
+   "icons": [
+    {
+     "name": "handshake",
+     "label": "겹치는 노선 운항 권리 이전",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    50,
+    51,
+    52
+   ],
+   "value": {
+    "from": 0,
+    "to": 15000,
+    "suffix": "억 원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "제3자 배정 유상증자 · 2024년 12월 (보도)",
+   "icon": "moneybag",
+   "compare": {
+    "text": "1억 3,157만 8,947주 · 주당 1만 1,400원 (계산)",
+    "icon": "coins",
+    "at": "1만 1,400원"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    53
+   ],
+   "value": {
+    "from": 0,
+    "to": 63.88,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "gold",
+    "short": true
+   },
+   "caption": "대한항공의 아시아나 지분 (공시)",
+   "icon": "trophy",
+   "stamp": {
+    "text": "최대주주",
+    "at": "+1.2",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    54
+   ],
+   "text": "세 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    55
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     63.88,
+     36.12
+    ],
+    "labels": [
+     "대한항공",
+     "나머지 주주"
+    ],
+    "suffix": "%",
+    "title": "아시아나 지분 (공시·계산)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    56,
+    57
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "나는 몇 주 받지?",
+    "at": "+0.4",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "0.2736이라는 숫자",
+   "sub": "4장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    58,
+    59
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "emp",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "5/13 합병 결정 · 12/17 출범",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 240,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    60,
+    61
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "text": "0.2736432주",
+     "label": "아시아나 1주당 대한항공 주식 (공시)",
+     "at": "+0.2"
+    }
+   ],
+   "stamp": {
+    "text": "합병 비율",
+    "at": "0.2736432",
+    "color": "gold"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    62,
+    63,
+    64
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "합병 비율 = 법이 정한 공식 (공시)",
+     "text": "기준시가 · 기준일 5월 12일",
+     "at": "+0.2",
+     "ring_at": "5월 12일"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    65,
+    66
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     25409,
+     6953
+    ],
+    "labels": [
+     "대한항공",
+     "아시아나"
+    ],
+    "suffix": "원",
+    "title": "합병가액 (공시)",
+    "show_values": true,
+    "highlight": 1,
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "6,953 ÷ 25,409 = 0.2736",
+     "at": "나누면",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    67,
+    68
+   ],
+   "icons": [
+    {
+     "name": "coins",
+     "text": "약 3.65주",
+     "label": "= 대한항공 1주 (계산)",
+     "at": "+0.2"
+    },
+    {
+     "name": "money",
+     "label": "1주 미만 = 현금",
+     "at": "현금"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "s": [
+    69
+   ],
+   "text": "네 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70
+   ],
+   "who": "an1",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "아시아나 = 대한항공 × 0.2736",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    71,
+    72
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     6.0,
+     16.9
+    ],
+    "labels": [
+     "대한항공",
+     "아시아나"
+    ],
+    "suffix": "%",
+    "title": "5월 14일 하루 상승률 (거래소)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "+16.9%",
+    "at": "16.9%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    73
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "m1",
+    "title": "아시아나 적자",
+    "emotion": "calm",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "emp",
+    "title": "대한항공 주가",
+    "emotion": "excited",
+    "pose": "point",
+    "at": "대한항공의"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "title",
+   "text": "7,030원을 고르지 않은 사람들",
+   "sub": "5장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    74,
+    75
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "m1",
+     "x": 640,
+     "emotion": "thinking",
+     "pose": "think"
+    },
+    {
+     "id": "cust",
+     "x": 1250,
+     "emotion": "smile",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "주식매수청구권",
+     "at": "주식매수청구권",
+     "color": "gold",
+     "x": 960,
+     "y": 230,
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    76,
+    77
+   ],
+   "value": {
+    "from": 0,
+    "to": 7030,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "매수청구 가격 · 기산일 5월 12일 (공시)",
+   "icon": "coins",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    78,
+    79
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "text": "8월 12일",
+     "label": "임시 주총 합병 통과 (공시)",
+     "at": "+0.2"
+    },
+    {
+     "name": "clock",
+     "text": "9월 1일",
+     "label": "청구 마감 (공시)",
+     "at": "9월 1일"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "chart",
+   "s": [
+    80,
+    81,
+    82
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     7030,
+     7710
+    ],
+    "labels": [
+     "청구 가격",
+     "9/1 종가"
+    ],
+    "suffix": "원",
+    "title": "어느 쪽이 더 받나 (공시·거래소)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "+9.7%",
+    "at": "9.7%",
+    "color": "green"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    83,
+    84
+   ],
+   "value": {
+    "from": 0,
+    "to": 62187,
+    "suffix": "주",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "실제 청구 · 680명 (보도)",
+   "icon": "book",
+   "compare": {
+    "text": "약 4억 3,717만 원 (계산)",
+    "icon": "moneybag",
+    "at": "4억"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    85
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "합병 계약 조항 (공시)",
+     "text": "청구 1조 원 넘으면 계약 해제 가능",
+     "at": "+0.2",
+     "ring_at": "1조"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    86
+   ],
+   "text": "다섯 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    87,
+    88,
+    89
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "대한항공 주식을 받는다",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 1350,
+     "y": 860,
+     "size": 90
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "대한항공이 쥐고 있던 아시아나의 빚",
+   "sub": "6장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    90,
+    91,
+    92
+   ],
+   "who": "an1",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "전환사채 = 주식으로 바꿀 수 있는 빚",
+     "at": "+0.3",
+     "color": "gold",
+     "x": 560,
+     "y": 860,
+     "size": 70
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    93,
+    94
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "아시아나 전환사채 (공시)",
+     "rows": [
+      [
+       "발행",
+       "2025년 11월"
+      ],
+      [
+       "금액",
+       "3,000억"
+      ],
+      [
+       "전환 가격",
+       "8,860원"
+      ]
+     ],
+     "text": "",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    95,
+    96
+   ],
+   "value": {
+    "from": 8860,
+    "to": 32378,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "합병 뒤 전환 가격 · 926만 5,550주 (공시)",
+   "icon": "calendar",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    97
+   ],
+   "colors": [
+    "#FFE0E0",
+    "#E6E6E6"
+   ],
+   "left": {
+    "who": "cust",
+    "title": "남의 손에 넘어가면",
+    "emotion": "thinking",
+    "pose": "point",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "내 몫 ↓",
+    "emotion": "sad",
+    "pose": "idle",
+    "at": "기존"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    98
+   ],
+   "items": [
+    {
+     "type": "contract",
+     "title": "대한항공 이사회 (공시 · 12월 2일)",
+     "text": "승계 후 지체 없이 소각",
+     "at": "+0.2",
+     "stamp": {
+      "text": "소각",
+      "at": "+1.0"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    99
+   ],
+   "text": "여섯 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "icon",
+   "s": [
+    100,
+    101
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "희석 길 하나 차단",
+     "at": "+0.2"
+    },
+    {
+     "name": "warning",
+     "label": "남은 것: 합병 신주",
+     "at": "남은"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "팔 수 없는 3주",
+   "sub": "7장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "map",
+   "s": [
+    102,
+    103,
+    104,
+    105
+   ],
+   "places": [
+    {
+     "name": "12/14 매매 거래 정지",
+     "x": 420,
+     "y": 640
+    },
+    {
+     "name": "1/3 정지 끝",
+     "x": 960,
+     "y": 460
+    },
+    {
+     "name": "1/4 신주 상장 예정 (공시)",
+     "x": 1500,
+     "y": 600
+    }
+   ],
+   "vehicle": "plane",
+   "at": "+0.3"
+  },
+  {
+   "kind": "chart",
+   "s": [
+    106,
+    107,
+    108,
+    109
+   ],
+   "board": "white",
+   "chart": {
+    "type": "bar",
+    "values": [
+     8610,
+     8784
+    ],
+    "labels": [
+     "아시아나 종가",
+     "대한항공 3만 2,100 × 0.2736"
+    ],
+    "suffix": "원",
+    "title": "12월 11일 · 마지막 거래일 (거래소·계산)",
+    "show_values": true,
+    "highlight": 0,
+    "at": "+0.3"
+   },
+   "stamp": {
+    "text": "-2.0%",
+    "at": "2.0%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    110,
+    111
+   ],
+   "value": {
+    "from": 32100,
+    "to": 33050,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "green"
+   },
+   "caption": "12월 14일 · 올해 최고 종가 (거래소)",
+   "icon": "trophy",
+   "compare": {
+    "text": "아시아나 1주 몫 약 9,044원 (계산)",
+    "icon": "coins",
+    "at": "9,044원"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    112,
+    113
+   ],
+   "value": {
+    "from": 33050,
+    "to": 30700,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "12월 15일 종가 (거래소)",
+   "icon": "chart_down",
+   "compare": {
+    "text": "외국인 122만 주 순매도 (보도)",
+    "icon": "warning",
+    "at": "122만"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    114,
+    115,
+    116
+   ],
+   "value": {
+    "from": 8610,
+    "to": 8114,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "caption": "아시아나 1주 몫 · 대한항공 12/21 종가 2만 9,650원 기준 (계산)",
+   "icon": "chart_down",
+   "stamp": {
+    "text": "-5.8%",
+    "at": "5.8%",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    117
+   ],
+   "text": "일곱 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    118
+   ],
+   "value": {
+    "from": 29650,
+    "to": 31464,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "본전 대한항공 주가 = 8,610 ÷ 0.2736432 (계산)",
+   "icon": "target",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    119
+   ],
+   "who": "m1",
+   "side": "right",
+   "set": "home",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "think",
+   "bubble": {
+    "who": "m1",
+    "text": "기다리는 것뿐...",
+    "at": "+0.3",
+    "thought": true
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "title",
+   "text": "12월 17일, 새 대한항공",
+   "sub": "8장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    120
+   ],
+   "time": "day",
+   "tag": "2026년 12월 17일",
+   "labels": [
+    {
+     "text": "통합 대한항공 출범",
+     "at": "+0.2",
+     "color": "gold",
+     "size": 110
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "chart",
+   "s": [
+    121,
+    122,
+    123
+   ],
+   "board": "chalk",
+   "chart": {
+    "type": "bar",
+    "values": [
+     36822,
+     38854
+    ],
+    "labels": [
+     "합병 전",
+     "합병 뒤"
+    ],
+    "suffix": "만 주",
+    "title": "대한항공 보통주 (공시)",
+    "show_values": true,
+    "highlight": 1,
+    "trend": "up",
+    "at": "+0.3"
+   },
+   "labels": [
+    {
+     "text": "새 주식 2,032만 1,549주 · 약 5.2% (계산)",
+     "at": "2,032만",
+     "color": "gold"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    124
+   ],
+   "value": {
+    "from": 26.13,
+    "to": 24.76,
+    "suffix": "%",
+    "at": "+0.3",
+    "color": "red",
+    "short": true
+   },
+   "caption": "한진칼 보유 지분 (공시)",
+   "icon": "chart_down",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    125,
+    126,
+    127
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "합병 뒤 덩치 · 9월 말 추정 (보도)",
+     "rows": [
+      [
+       "자산",
+       "52조 4,086억"
+      ],
+      [
+       "부채",
+       "40조 8,533억"
+      ],
+      [
+       "통합 비용",
+       "9,000억~1조"
+      ],
+      [
+       "아시아나 1~9월",
+       "영업손실 5,755억"
+      ]
+     ],
+     "text": "",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    128
+   ],
+   "text": "여덟 번째 '혹'",
+   "stamp": {
+    "text": "혹",
+    "at": "+0.3",
+    "color": "red"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "versus",
+   "s": [
+    129,
+    130
+   ],
+   "colors": [
+    "#E6E6E6",
+    "#D8F0D8"
+   ],
+   "left": {
+    "who": "m1",
+    "title": "적자 회사 주주",
+    "emotion": "sad",
+    "pose": "idle",
+    "at": "+0.3"
+   },
+   "right": {
+    "who": "m1",
+    "title": "대한항공 주주",
+    "emotion": "thinking",
+    "pose": "point",
+    "at": "큰"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "text": "지금 주가에 걸린 변수",
+   "sub": "9장",
+   "hold": 1.6,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "counter",
+   "s": [
+    131,
+    132,
+    133
+   ],
+   "value": {
+    "from": 33050,
+    "to": 29650,
+    "suffix": "원",
+    "at": "+0.3",
+    "color": "gold"
+   },
+   "caption": "대한항공 12월 21일 종가 (거래소)",
+   "icon": "calendar",
+   "compare": {
+    "text": "올해 최고 종가 대비 -10.3% (계산)",
+    "icon": "chart_down",
+    "at": "10.3%"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    134,
+    135,
+    136
+   ],
+   "number": 1,
+   "text": "1월 4일 · 새 주식 2,032만 주",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "list",
+   "s": [
+    137,
+    138
+   ],
+   "number": 2,
+   "text": "통합 비용 9,000억~1조",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    139,
+    140
+   ],
+   "number": 3,
+   "text": "부채비율 358.8%",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "list",
+   "s": [
+    141,
+    142,
+    143
+   ],
+   "number": 4,
+   "text": "마일리지 · 저비용 항공사 통합",
+   "who": "m1",
+   "emotion": "confident",
+   "badge": "red",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "title",
+   "s": [
+    144
+   ],
+   "text": "체크할 숫자 3",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      1010,
+      560
+     ],
+     [
+      910,
+      530
+     ]
+    ],
+    "rot": -1.2
+   },
+   "whip": true
+  },
+  {
+   "kind": "table",
+   "s": [
+    145,
+    146,
+    147
+   ],
+   "items": [
+    {
+     "type": "receipt",
+     "title": "체크 (공시·계산)",
+     "rows": [
+      [
+       "교환 비율",
+       "0.2736432"
+      ],
+      [
+       "본전 주가",
+       "약 3만 1,464원"
+      ],
+      [
+       "신주 상장",
+       "1월 4일"
+      ]
+     ],
+     "text": "",
+     "at": "+0.2"
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.0,
+     1.11
+    ],
+    "focus": [
+     [
+      910,
+      560
+     ],
+     [
+      1010,
+      530
+     ]
+    ],
+    "rot": 1.2
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    148,
+    149
+   ],
+   "who": "m1",
+   "side": "left",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "11조의 무게를 매일 재는 사람들",
+     "at": "+0.3",
+     "color": "red",
+     "x": 1350,
+     "y": 860,
+     "size": 80
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      880,
+      560
+     ],
+     [
+      1020,
+      520
+     ]
+    ],
+    "rot": -1.6
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    150,
+    151,
+    152
+   ],
+   "set": "office",
+   "era": "modern",
+   "wall": "cream",
+   "time": "day",
+   "chars": [
+    {
+     "id": "cust",
+     "x": 600,
+     "emotion": "smile",
+     "pose": "wave"
+    },
+    {
+     "id": "m1",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    },
+    {
+     "id": "emp",
+     "x": 1320,
+     "emotion": "smile",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "구독 · 좋아요",
+     "at": "구독과",
+     "color": "lime",
+     "x": 960,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "text": "출처는 설명란",
+     "at": "출처는",
+     "color": "cream",
+     "x": 960,
+     "y": 420
+    }
+   ],
+   "polaroid": {
+    "at": "출처는",
+    "who": "m1",
+    "caption": "8,610원 → 0.2736 → ?"
+   },
+   "cam": {
+    "zoom": [
+     1.04,
+     1.2
+    ],
+    "focus": [
+     [
+      1040,
+      560
+     ],
+     [
+      900,
+      520
+     ]
+    ],
+    "rot": 1.6
+   }
+  }
+ ]
+}
