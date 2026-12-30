@@ -1,0 +1,39 @@
+{
+ "id": "series-samsungbio-2-thumb",
+ "created": "2026-12-30",
+ "channel": "월급쟁이 재테크 스킬",
+ "kind": "thumbnail",
+ "count": 2,
+ "aspect": "9:16",
+ "model": "Nano Banana Pro",
+ "account": "Pro 계정 /u/0/",
+ "credits": 0,
+ "prompt": "유튜브 쇼츠 썸네일 이미지 2장 (동영상 말고 이미지, 각 1장씩, 세로 9:16). 채널 '월급쟁이 재테크 스킬'. 장면: 인쇄기에서 쏟아지는 주식 증서와 유리 실험실 건물. 영화 포스터처럼 극적인 조명, 채도 높게. 글자: 굵은 검은 외곽선의 커다란 한국어 두 줄 \"2조 6,650억\"(흰색) / \"왜 주식을 더 찍었나?\"(노란색, '주식'만 빨간색). 글자 오탈자 없이 정확히. 채널명·영문·작은 글자·회사 로고·상표·실존 인물 얼굴은 넣지 말 것.",
+ "text_lines": [
+  {
+   "text": "2조 6,650억",
+   "color": "white"
+  },
+  {
+   "text": "왜 주식을 더 찍었나?",
+   "color": "yellow",
+   "red": "주식"
+  }
+ ],
+ "output": {
+  "path": "series/samsungbio-2/thumb.png",
+  "size": "1080x1920",
+  "max_mb": 2,
+  "pick": "2장 중 나은 것 1장"
+ },
+ "check": [
+  "한글 오탈자 없음(2조 6,650억 / 왜 주식을 더 찍었나?)",
+  "회사 로고·상표·실존 인물 얼굴 없음",
+  "워터마크(✦) 지우지 않음",
+  "업로드 때 'AI/변경된 콘텐츠' = 예"
+ ],
+ "video": "series/samsungbio-2/video.mp4",
+ "title": "2조 6,650억, 삼성바이오는 왜 주식을 더 찍었나?",
+ "upload": "하지 않음 — thumb.png 생기고 검수 끝난 뒤 PC 큐(하루 1편, 같은 채널 3시간 간격)에서 예약",
+ "source": "series/samsungbio-2/FLOW_요청.txt"
+}
