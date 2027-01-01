@@ -390,6 +390,9 @@ class PsychRenderer:
         d = ImageDraw.Draw(ov)
         k = ease_out_cubic(clamp((t - s.start - 0.1) / 0.6))
         cy = self.H * (0.40 if not self.short else 0.52)
+        if self.short and (v.get("title") or v.get("sub")):  # 쌓인 카톡 위에 글자가 겹치지 않게 카드 배경
+            d.rounded_rectangle((70, cy - 170, self.W - 70, cy + 150), 36, fill=NAVY + (int(238 * k),),
+                                outline=AMBER + (int(255 * k),), width=4)
         if v.get("sub"):
             d.text((self.W / 2, cy - 90), v["sub"], font=font("semi", 48), fill=AMBER + (int(255 * k),), anchor="mm")
         f = font("bold", 80 if not self.short else 72)
@@ -450,7 +453,7 @@ class PsychRenderer:
             panel = self.chat_panel(x, tt, (pw, ph), dim=dim)
             k = ease_out_cubic(clamp((t - x.start) / 0.35)) if x.idx == s.idx else 1.0
             frame.alpha_composite(panel, (60, int(y + (1 - k) * 40)))
-            self.draw_stamp(frame, x, tt, (820, y + ph - 90), 0.8)
+            self.draw_stamp(frame, x, tt, (300, y + 230), 0.8)  # 메시지는 우하단 → 도장은 비어 있는 좌상단
 
     def render_frame(self, t):
         if self.short and t < COVER_SEC:
@@ -482,8 +485,8 @@ class PsychRenderer:
             f = font("bold", 104)
             img = rich_block(lines, f, IVORY, AMBER, stroke=6, stroke_fill=NAVY, line_gap=1.18)
             paste_scaled(frame, img, (self.W / 2, 760), min(1.0, 980 / img.width))
-            paste_scaled(frame, self.stamp_img("bad"), (self.W / 2 - 230, 1250), 0.9)
-            paste_scaled(frame, self.stamp_img("good"), (self.W / 2 + 230, 1250), 0.9)
+            paste_scaled(frame, self.stamp_img("bad"), (self.W / 2 - 265, 1250), 0.8)
+            paste_scaled(frame, self.stamp_img("good"), (self.W / 2 + 265, 1250), 0.8)
             d = ImageDraw.Draw(frame)
             d.text((self.W / 2, 1250), "vs", font=font("bold", 64), fill=IVORY, anchor="mm")
             self._img["cover"] = frame
