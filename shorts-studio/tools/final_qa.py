@@ -71,6 +71,9 @@ def main():
     if script["format"] == "short":
         from studio.short import load
         r = load(proj)
+    elif script.get("concept") == "psych":
+        from studio.psych import PsychRenderer
+        r = PsychRenderer(proj)
     else:
         from studio.long import LongRenderer
         r = LongRenderer(proj)

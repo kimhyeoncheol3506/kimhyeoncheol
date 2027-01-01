@@ -109,7 +109,31 @@ def sfx_tick():
     return _rng.standard_normal(len(t)) * np.exp(-t * 200) * 0.25
 
 
+def sfx_ping():
+    """메시지 도착 '띵' (두 음 사인파)."""
+    a = _t(0.09)
+    b = _t(0.16)
+    x1 = np.sin(2 * np.pi * 1568 * a) * np.exp(-a * 30)
+    x2 = np.sin(2 * np.pi * 2093 * b) * np.exp(-b * 18)
+    return np.concatenate([x1 * 0.32, x2 * 0.36])
+
+
+def sfx_typing(sec=0.6):
+    """자판 두드리는 소리 (짧은 클릭 묶음)."""
+    n = int(SR * sec)
+    out = np.zeros(n)
+    rng = np.random.default_rng(7)
+    t = 0.0
+    while t < sec - 0.05:
+        c = rng.standard_normal(int(SR * 0.012)) * np.exp(-_t(0.012) * 400) * 0.22
+        i = int(SR * t)
+        out[i:i + len(c)] += c[: max(0, n - i)]
+        t += rng.uniform(0.06, 0.13)
+    return out
+
+
 SFX = {
+    "ping": sfx_ping, "typing": sfx_typing,
     "whoosh": sfx_whoosh, "pop": sfx_pop, "boom": sfx_boom, "ding": sfx_ding,
     "stamp": sfx_stamp, "scratch": sfx_scratch, "marker": sfx_marker,
     "riser": sfx_riser, "tick": sfx_tick,
@@ -197,6 +221,35 @@ def bgm_tension(duration, bpm=100):
         _add(out, st, pad)
         t += beat * 4
         bar_i += 1
+    return out[: int(SR * duration)].astype(np.float32)
+
+
+def bgm_rainpiano(duration, bpm=66):
+    """심야 로파이 피아노 + 빗소리 (관계의 심리 포맷). Am7 - Fmaj7 - Cmaj7 - G."""
+    beat = 60 / bpm
+    bar = beat * 4
+    chords = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]]
+    n = int(SR * (duration + bar))
+    out = np.zeros(n)
+    t, i = 0.0, 0
+    rng = np.random.default_rng(11)
+    while t < duration:
+        ch = chords[i % 4]
+        for k, m in enumerate(ch):  # 천천히 굴리는 아르페지오
+            s = _note(_midi(m), bar * 0.95) * 0.07
+            _add(out, int(SR * (t + k * beat * 0.5)), s)
+        _add(out, int(SR * t), _note(_midi(ch[0] - 24), bar, "ep") * 0.08)
+        if i % 2 == 1:  # 가끔 높은 음 한 방울
+            _add(out, int(SR * (t + beat * 2.5)), _note(_midi(ch[rng.integers(0, 4)] + 12), beat * 2) * 0.04)
+        t += bar
+        i += 1
+    # 빗소리: 저역 통과 노이즈 + 랜덤 빗방울
+    rain = _lowpass(rng.standard_normal(n), 0.08) * 0.05
+    for _ in range(int(duration * 14)):
+        j = int(rng.uniform(0, n - 400))
+        d = rng.standard_normal(300) * np.exp(-np.arange(300) / 40) * rng.uniform(0.01, 0.04)
+        rain[j:j + 300] += d
+    out += rain
     return out[: int(SR * duration)].astype(np.float32)
 
 

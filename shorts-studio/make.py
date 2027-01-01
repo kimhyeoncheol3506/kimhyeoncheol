@@ -41,6 +41,9 @@ def main():
     if script["format"] == "short":
         from studio.short import load
         r = load(proj)
+    elif script.get("concept") == "psych":
+        from studio.psych import PsychRenderer
+        r = PsychRenderer(proj)
     else:
         from studio.long import LongRenderer
         r = LongRenderer(proj)
@@ -53,6 +56,8 @@ def main():
     r.render(out / "video.mp4")
     if script["format"] == "short":
         r.cover().convert("RGB").save(out / "thumbnail.jpg", quality=95)  # = 영상 0초 프레임
+    elif script.get("concept") == "psych":
+        r.thumbnail(out / "thumbnail.jpg")
     else:
         from studio.long import thumbnail
         thumbnail(r, out / "thumbnail.jpg")

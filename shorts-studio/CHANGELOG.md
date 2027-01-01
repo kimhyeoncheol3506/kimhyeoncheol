@@ -1,5 +1,11 @@
 # 스킬 변경 이력 (yeonae-shorts-studio)
 
+## v1.26.0 — 2027-01-01
+- 현철님 리셋 전략 승인: 채널 주력 = '관계의 심리' 포맷 (롱폼 5분 본편 + 쇼츠 32초 Bad/Good 카톡 펌프), 이 포맷에 한해 롱폼 재개 (스킬 ★★ 절)
+- `studio/psych.py` PsychRenderer (16:9·9:16): 실사 무드 컷(1.0→1.05 줌) · 카톡 라이브 시뮬레이션(타이핑·'1' 사라짐·BAD/GOOD 도장) · 심리 게이지 · 한 줄 인용 · CTA, 네이비/앰버/아이보리/코랄, Pretendard 52/68px 자막, 롱폼 썸네일(실사+좌측 글자)
+- audio: `bgm_rainpiano`(로파이 피아노+빗소리), 효과음 ping·typing / illust.py: `illust_kind: photo`, 장면별 `illust_size`, `thumb_prompt` / make.py·final_qa·short.load: concept psych 라우팅
+- 파일럿: long_011_avoidant(회피형 연인 3단계 심리) + short_098_avoidant
+
 ## v1.25.1 — 2026-11-28
 - Aside 업데이트(main 91af8e5) merge: ko-tts-pronounce(발음 사전·ko_tts.normalize·voices.py) + 더빙 스크립트 5개 패치. voice/qwen_local.py·tools/local_queue.py 가 TTS 입력 직전에만 `ko_tts.normalize` 적용(QA 기준·자막은 원문). 목소리: 여의도여자(기본)·마포남자·여의도남자(없으면 마포남자)
 

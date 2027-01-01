@@ -67,16 +67,23 @@ def ensure_server():
 OBJ_STYLE = ("flat 2d anime illustration, korean webtoon background art, bold clean line art, cel shading, "
              "vivid pastel colors, still life, empty scene, no text")
 OBJ_NEG = "person, people, man, woman, girl, boy, face, human, hands, " + NEG
+# 실사 무드 컷 (관계의 심리 포맷 v1.26): "illust_kind": "photo" — 사람 없는 장소·소품, 영화 같은 심야 감성
+PHOTO_STYLE = ("cinematic photograph, moody late-night korean city mood, film grain, shallow depth of field, "
+               "soft warm amber bokeh, deep navy shadows, emotional calm atmosphere, empty scene, no people, no text")
+PHOTO_NEG = ("person, people, man, woman, girl, boy, face, human, hands, anime, cartoon, illustration, drawing, "
+             "text, letters, watermark, logo, signature, nsfw, gore, deformed, lowres, blurry")
 
 
-def workflow(prompt, seed, kind=None):
+def workflow(prompt, seed, kind=None, size=(SIZE, SIZE)):
+    style = {"object": OBJ_STYLE, "photo": PHOTO_STYLE}.get(kind, STYLE)
+    neg = {"object": OBJ_NEG, "photo": PHOTO_NEG}.get(kind, NEG)
     return {
         "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": CKPT}},
         "2": {"class_type": "LoraLoader", "inputs": {"model": ["1", 0], "clip": ["1", 1], "lora_name": LORA,
                                                      "strength_model": 1.0, "strength_clip": 1.0}},
-        "3": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 1], "text": f"{OBJ_STYLE if kind == 'object' else STYLE}, {prompt}"}},
-        "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 1], "text": OBJ_NEG if kind == "object" else NEG}},
-        "5": {"class_type": "EmptyLatentImage", "inputs": {"width": SIZE, "height": SIZE, "batch_size": 1}},
+        "3": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 1], "text": f"{style}, {prompt}"}},
+        "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 1], "text": neg}},
+        "5": {"class_type": "EmptyLatentImage", "inputs": {"width": size[0], "height": size[1], "batch_size": 1}},
         "6": {"class_type": "KSampler", "inputs": {"model": ["2", 0], "positive": ["3", 0], "negative": ["4", 0],
                                                    "latent_image": ["5", 0], "seed": seed, "steps": 6, "cfg": 2.0,
                                                    "sampler_name": "lcm", "scheduler": "sgm_uniform", "denoise": 1.0}},
@@ -85,8 +92,8 @@ def workflow(prompt, seed, kind=None):
     }
 
 
-def generate(prompt, out: Path, seed, kind=None):
-    pid = json.loads(_req("/prompt", {"prompt": workflow(prompt, seed, kind)}))["prompt_id"]
+def generate(prompt, out: Path, seed, kind=None, size=(SIZE, SIZE)):
+    pid = json.loads(_req("/prompt", {"prompt": workflow(prompt, seed, kind, tuple(size))}))["prompt_id"]
     for _ in range(600):
         time.sleep(2)
         h = json.loads(_req(f"/history/{pid}"))
@@ -105,7 +112,11 @@ def main(proj):
     import urllib.parse  # noqa: F401  (generate 에서 사용)
     proj = Path(proj)
     script = json.loads((proj / "script.json").read_text(encoding="utf-8"))
-    todo = [s for s in script.get("scenes", []) if s.get("illust_prompt")
+    items = list(script.get("scenes", []))
+    if script.get("thumb_prompt"):  # 롱폼 썸네일 배경 (글자는 렌더러가 얹음)
+        items.append({"id": "thumb", "illust_prompt": script["thumb_prompt"], "illust_kind": "photo",
+                      "illust_size": script.get("thumb_size", [1024, 576])})
+    todo = [s for s in items if s.get("illust_prompt")
             and not (proj / "illust" / f"{s['id']}.png").exists()]
     if not todo:
         print("삽화: 생성할 것 없음")
@@ -115,7 +126,8 @@ def main(proj):
     base = random.Random(proj.name).randrange(1, 10**9)
     for s in todo:
         t0 = time.time()
-        generate(s["illust_prompt"], proj / "illust" / f"{s['id']}.png", base + int(s.get("illust_seed", 0)), s.get("illust_kind"))
+        generate(s["illust_prompt"], proj / "illust" / f"{s['id']}.png", base + int(s.get("illust_seed", 0)),
+                 s.get("illust_kind"), s.get("illust_size", script.get("illust_size", [SIZE, SIZE])))
         print(f"삽화 {s['id']} ({time.time() - t0:.0f}s)")
 
 
