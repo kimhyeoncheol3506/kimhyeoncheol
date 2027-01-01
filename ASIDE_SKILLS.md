@@ -31,6 +31,7 @@
 | 몽따 글쓰기 | mongtta-blog | 초안까지 |
 | 쿠팡 글 써줘, 쿠팡파트너스 글 | coupang-partners-blog | 초안까지 |
 | 글쓰기 세팅법, 티스토리 예약 | tistory-writing-setup | 초안까지 |
+| 이슈아이템 글쓰기, 이슈 블로그 써줘, 나솔 글 써줘, 예능 이슈 글, 스타 아이템 글 | issue-item-blog (네이버 3번째 블로그, 클라우드에서 추가) | 초안까지 |
 | 쓰레드 댓글, 대댓글 제안, 댓글방 | threads-reply-room | Aside 전용(참고용) |
 | 쓰레드 자동글 | threads-auto-post | 오라클 서버 봇으로 이전됨(참고용) |
 | X 풀 수집 | x-pool-collect | Aside 전용(참고용) |
@@ -48,7 +49,7 @@
 | 개그 쇼츠 만들기 | 하하크크하하 | wadda-shorts, shorts-upload, fabric |
 | 하꼬스타 연예인 영상 | (구 하꼬에서 스타까지) | star-story-video, star-compilation-video |
 | 쇼핑쇼츠 자동 제작 시스템 | 쇼핑쇼츠 | shopping-shorts, coupang-partners-blog |
-| 네이버 블로그 글쓰기 스킬 | 네이버 no4angel / 몽따 / 티스토리 | 블로그 스킬 9개 전부 |
+| 네이버 블로그 글쓰기 스킬 | 네이버 no4angel / 몽따 / 이슈아이템(새 블로그) / 티스토리 | 블로그 스킬 9개 + issue-item-blog |
 | 해외유튜버 리스트 10개 | - | fabric, mystery-cartoon, neogul-edit |
 
 ## Aside 도구 → Claude Code 대체
