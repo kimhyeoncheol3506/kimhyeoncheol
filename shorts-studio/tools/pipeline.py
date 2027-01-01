@@ -61,7 +61,12 @@ def voices(p):
         m = missing(p)
         if not m:
             break
-        tts(p, m)
+        r = tts(p, m)
+        if r.returncode:
+            log(p, "TTS 실패:", (r.stderr or r.stdout).strip().splitlines()[-1:] )
+    if missing(p):  # TTS가 끝내 안 되면 무음 영상을 만들지 않고 멈춘다
+        log(p, "TTS MISSING:", ",".join(missing(p)), "→ 렌더 중단")
+        raise SystemExit(1)
     bad, _ = qa(p)
     log(p, "QA BAD:", bad)
     still = []

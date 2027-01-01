@@ -14,7 +14,7 @@ MODELS="Base CustomVoice"
 [ -f "$(dirname "$0")/assets/voices/여의도남자_기준음성.wav" ] || MODELS="$MODELS VoiceDesign"  # 기준음성이 있으면 설계 모델(4.3GB) 불필요
 for m in $MODELS; do
   d="$BASE/models/$(echo $m | tr 'A-Z' 'a-z' | sed 's/customvoice/custom/;s/voicedesign/design/')"
-  [ -f "$d/config.json" ] || "$BASE/venv/bin/hf" download "Qwen/Qwen3-TTS-12Hz-1.7B-$m" --local-dir "$d" >/dev/null
+  [ -f "$d/model.safetensors" ] || "$BASE/venv/bin/hf" download "Qwen/Qwen3-TTS-12Hz-1.7B-$m" --local-dir "$d" >/dev/null
 done
 echo "TTS_PYTHON=$BASE/venv/bin/python"
 echo "QWEN_TTS_MODELS=$BASE/models"

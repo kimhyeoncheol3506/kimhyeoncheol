@@ -505,15 +505,16 @@ class PsychRenderer:
         frame.alpha_composite(Image.fromarray(arr, "RGBA"))
         d = ImageDraw.Draw(frame)
         t1, t2 = (self.script.get("thumb_text") or ["", ""])[:2]
-        f1, f2 = font("bold", 92), font("bold", 100)
-        y = 250
-        for ln in wrap(t1, f1, 700):
-            d.text((70, y), ln, font=f1, fill=IVORY, stroke_width=4, stroke_fill=NAVY)
-            y += 112
-        y += 14
-        for ln in wrap(t2, f2, 720):
-            d.text((70, y), ln, font=f2, fill=AMBER, stroke_width=4, stroke_fill=NAVY)
-            y += 118
+        def fit(text, size, maxw=780):  # 한 줄에 들어가도록 글자 크기를 줄인다 (단어 하나만 다음 줄로 넘어가는 것 방지)
+            while size > 56 and d.textlength(text, font=font("bold", size)) > maxw:
+                size -= 4
+            return font("bold", size), size
+        f1, s1 = fit(t1, 92)
+        f2, s2 = fit(t2, 104)
+        y = (H - (s1 * 1.2 + 24 + s2 * 1.2)) // 2
+        d.text((70, y), t1, font=f1, fill=IVORY, stroke_width=4, stroke_fill=NAVY)
+        y += int(s1 * 1.2) + 24
+        d.text((70, y), t2, font=f2, fill=AMBER, stroke_width=4, stroke_fill=NAVY)
         frame.convert("RGB").save(path, quality=95)
 
     def render(self, out: Path, preview_only_frames=None):
